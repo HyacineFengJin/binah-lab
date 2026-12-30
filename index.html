@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="《蔚蓝档案》历史版比纳 INS 六人排轴工具。模拟费用与补牌，逐段复核未花 EX，比较实战与平均伤害。可离线使用。">
+<meta name="theme-color" content="#112d45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='9' fill='%23112d45'/%3E%3Cpath fill='%2390e6ce' d='M15 6h8L10 39H2zm12 0h8L22 39h-8z'/%3E%3Cpath fill='%2365a9ff' d='M31 17h9l-9 22h-9z'/%3E%3C/svg%3E">
+<title>Binah Lab · 六人排轴与逐段复核</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><div class="wrap top">
+<div class="brand"><svg viewBox="0 0 44 40" width="41" aria-hidden="true"><path fill="#90e6ce" d="M15 3h8L10 37H2zm12 0h8L22 37h-8z"/><path fill="#65a9ff" d="M31 15h9l-9 22h-9z"/></svg> BINAH<span>LAB</span><em>09</em></div>
+<div class="toptools"><button id="load">导入方案</button><input id="file" type="file" accept="application/json,.json" hidden><button id="save">保存方案</button></div>
+</div></header>
+<main class="wrap">
+<div class="hero"><div><div class="eyebrow">TOTAL ASSAULT　 /　 INSANE</div>
+<h1>大蛇实战排轴</h1><div id="caption"></div></div>
+<div class="presets" id="presets"><button data-p="hestia">专二 · 六面板</button><button data-p="otogi">专三 · 六面板</button><button data-p="snow">踏雪 · 借未花</button><button data-p="yumi">佑米子 · 五面板</button><button data-p="field">S39 野外</button><button data-p="city">S55 市街</button><button data-p="auto">S39 全自动</button><button data-p="jp">日服市街</button><button data-p="wild">S39 复核</button><button data-p="note">日服文字轴</button><button data-p="yeming">夜明绘师 · 独立验证</button></div></div>
+<div class="box planner">
+<div class="row title"><h2>六人编队</h2><div class="tools"><button id="deckBtn">换人与牌序</button><button id="cfgBtn">战斗参数</button><button id="restore">恢复预设</button></div></div>
+<div id="crew"></div>
+<div id="entryPoint" class="reviewEntry"></div>
+<div id="deck" hidden></div>
+<div id="settings" hidden></div>
+<div class="plan">
+<div class="edit"><label for="plan">出牌顺序</label><textarea spellcheck="false" id="plan" rows="4" maxlength="4000"></textarea>
+<div id="syntax" class="minor">空格分隔　·　忧@3 表示至少 3 费　·　未花:29 表示开战 29 秒后　·　费用不足会等</div><div id="loopTools"><label>循环末尾 <input id="loopCount" type="number" value="4" min="1" max="450"> 步</label><button id="loopBtn">重复到时限</button><span id="handHint"></span></div></div>
+<div class="actions"><div class="duo"><button class="soft" id="play">回放输入</button><button class="primary" id="auto">自动排轴</button></div>
+<div class="row"><label>保留前 <input type="number" id="keep" min="0" max="450" value="0"> 步</label><button id="undo" disabled>撤回改轴</button></div><div class="row options"><select aria-label="优化目标" id="objective"><option value="time">最快击杀</option><option value="steady">限时达标率</option></select><label><input id="carry" type="checkbox" checked>未击杀时续排</label></div></div>
+</div>
+<div id="info" role="status"></div>
+</div>
+<div id="results">
+<section class="box timeline">
+<div class="row title"><h2>战斗时间线</h2><div class="tools"><button id="span">全长 180 秒</button><button id="csv">导出记录</button></div></div>
+<div id="stats"></div><div id="benchmark" hidden></div>
+<div id="legend"></div>
+<div class="scroll" id="graphArea"><div id="plot"><svg id="chart" viewBox="0 0 1080 356" role="img" aria-label="战斗时间、血量与技能覆盖"></svg></div></div>
+<div class="cursor"><button id="prev" aria-label="前一个事件">‹</button><input type="range" id="scrub" min="0" max="5400" value="0" aria-label="查看时间线"><button id="next" aria-label="下一个事件">›</button></div>
+<div class="readout" id="readout"></div>
+<div id="explain" class="minor"></div>
+</section>
+<section class="box study">
+<div id="tabs" class="tabs"><button data-page="scope">逐段复核</button><button data-page="parts">未花分段</button><button data-page="routine">全场牌序</button><button data-page="teams">六队比较</button><button data-page="compare">录像对照</button><button data-page="actors">伤害构成</button><button data-page="events">事件日志</button><button data-page="mc">随机试算</button></div>
+<div id="scope" class="panel" hidden></div><div id="parts" class="panel"></div><div id="routine" class="panel" hidden></div><div id="teams" class="panel" hidden></div><div id="compare" class="panel" hidden></div><div id="actors" class="panel" hidden></div>
+<div id="events" class="panel" hidden><div class="row"><label>显示 <select id="filter"><option value="key">操作与状态</option><option value="cast">只看出牌</option><option value="mika">未花 EX</option><option value="aa">普攻</option><option value="ns">自动技能</option><option value="all">全部事件</option></select></label><span class="minor">点击时间可以定位到上方时间线</span></div><div id="table"></div></div>
+<div id="mc" class="panel" hidden></div>
+</section>
+</div>
+<section class="box docs"><h2>模型与证据</h2>
+<details><summary>如何使用与理解结果</summary>
+<p>选一套录像预设，点击时间线或拖动滑块查看牌槽。切换到「录像对照」可查看血量误差。修改轴或参数后点击「回放输入」。六个位置分别显示四名前排和两名后援。点「换人与牌序」，可以更换首位前排和第一位后援，保留其余四个位置及牌序。其他学生暂未建模。顺序是模型的角色编号，实际站位只通过参数近似。牌序沿用手三张、队列三张的简化规则。@ 后用最低费用，: 后用最早经过秒数，两个写法不能在同一步同时使用。# 至行尾为备注。循环可以写为「（未花 茜 亚子 日鞠）×3」，其中 :秒数 始终是从开战计算的绝对时间。也可以按「重复到时限」自动展开输入末尾的指定步数。每一步都检查手牌，若有一步不合法，输入会保持不变。</p>
+<p>在「全场牌序」展开起手检查。工具将起手三人的左右顺序合并，按角色手动点牌，共有 20 组起手、每组 6 种后续顺序。牌序不合法时，也能在「换人与牌序」中点「按出牌推荐起手」。<a href="https://bluearchive.wikiru.jp/?よくある質問">日服 Wiki 的 EX 出牌说明</a>记载，首三张的左右顺序随编队而定，打出的卡放回队尾。<a href="https://bluearchive.jp/news/newsJump/660">日服 2026 年 5 月 27 日更新</a>后可多指定第 4、5 张。能否指定请以所玩版本为准。旧录像的后续顺序按画面推断。检查起手只能解决缺牌或补牌时差，不能证明 AUTO 会选择这些技能或目标。</p>
+<p>「六队比较」可在同一关卡下，查看直接换人后原轴的结局，也可对六个组合分别从头搜轴。搜索过程不会改写输入，点「采用新轴」才会替换。换队后首位攻击、装备、普攻间隔与第一后援技能延迟采用示例值，请按自己的面板复核。</p>
+<p>自动排轴在选定初始牌序下搜索。填入保留步数可以锁住自己的开局。留空出牌框且保留 0 步，可从头排到时限。先用束搜索比较候选，再用包含普攻的模型复算并调整触发点，「最快击杀」优先时限内击杀，再比时间、末击余量和出牌数，没击杀则比扣血。搜索保留合法原轴作为候选。「限时达标率」对一批候选各抽样 192 次，用独立于展示试算的种子比较达标次数，同次数再比目标时的平均剩血。两种方法都属于启发式搜索，不保证全局最优。</p>
+<p>打开「未击杀时续排」，会为平均路径击杀后仍存活的随机局继续安排操作，直至费用或时间不足。续排每次向前试三步，只在目标仍存活时执行。若开局已锁定，锁定范围内的操作全部保留。切换至「全场牌序」可核对每次费用、实际手牌与备用步骤。</p>
+<p>本地离线计算。保存的 JSON 包含队伍、牌序、参数、技能轴和随机种子。CSV 为当前期望回放的完整事件。修改后的参数不会上传，切换预设会重置当前输入。</p></details>
+<details><summary>已核对的机制与数据</summary>
+<p>采用 <a href="https://schaledb.com/data/en/students.json">Schale DB 技能数值</a>、<a href="https://schaledb.com/data/en/equipment.json">装备</a>、<a href="https://schaledb.com/data/en/enemies.json">敌方数据</a> 与 <a href="https://bluearchive.wikiru.jp/?総力戦/シーズン67">日服历史战报</a>。旧版 INS 为 700 万血、5,000 防御、80% 暴伤抵抗。调整版采用 770 万血和新的转阶段阈值。两版本均为重甲，未混用 Torment 的 6,800 防御。</p>
+<p><a href="https://bluearchive.wikiru.jp/?ミカ">未花</a> 满级 EX 6 费，10 × 5% + 50%，本工具按历史 Schale DB 计算方式在各段重读剩余血量。单凭本批录像无法排除分批重读。<a href="https://bluearchive.wikiru.jp/?マキ">真纪</a> NS 基础间隔 25 秒，标记 15 秒，满级降防 34.89%。<a href="https://bluearchive.wikiru.jp/?アカネ">茜</a> EX 降防 37.75% 持续 30 秒，按加算处理。同时覆盖时 5,000 防御降至 1,368。</p>
+<p><a href="https://bluearchive.wikiru.jp/?ウイ">忧</a> 减两次费用，攻击提升 16.13% 与日鞠后生效者覆盖前者。日鞠攻击 +105.03%，默认专二持续约 15.47 秒。亚子暴伤系数 +73.36%，持续 16 秒。<a href="https://note.com/takoyakiak47/n/nfe0f914f730d">日鞠、亚子和春风华的生效延迟</a> 在旧版分别按 1、1、2 秒。复核版按支付和命中窗口尝试不同延迟。<a href="https://schaledb.com/student/fuuka_newyear">春风华</a> 减一次费用，暴伤系数 +32.11%，持续 35 秒。<a href="https://schaledb.com/student/ui_swimsuit">水忧</a> EX 提供 70.1 个百分点贯通特效，另估算线索与自动技能。忧与春风华给同一前排的减费按后生效者覆盖次数处理，此组合未用实战验证。单体辅助默认给未花，可用「春风华&gt;真纪」「日鞠&gt;水星野」指定前排，也可写成「忧&gt;真纪@5」。<a href="https://kamigame.jp/bluearchive/page/254579993307299167.html">自身、队友和领域的攻击增益</a>分开计算。同一类队友增益后生效者覆盖前者。</p>
+<p><a href="https://schaledb.com/student/hoshino_swimsuit">水星野</a> EX 持续 50 秒，圈内攻击提升 38.52%。领域有效时，<a href="https://bluearchive.hatenablog.com/entry/2023/02/12/135645">回费按增加 684</a> 计算，参考 6 人基础值 4,200，重复开启不叠层。圈外设置影响该前排的攻击增益，回费仍按领域持续时间计算。未模拟水星野连续移动。</p>
+</details>
+<details><summary>公式、计时与未模拟的部分</summary>
+<p>先<a href="https://bluearchive.hatenablog.com/entry/2022/11/16/001643">分开固定值与百分比</a>，把已含装备的面板除以（1 + 装备攻击比例），再加前排支援。伤害约为这个值 ×（1 + <a href="https://note.com/huge_pika2054/n/n926a1872d331">装备攻击比例 + 常驻攻击增益 + 技能攻击增益</a>）× 技能倍率 × 分段 × 地形 × 克制与特效 × 增伤 × 暴击修正 × 稳定浮动 ÷（1 + 0.0006 × 有效防御）。未花 EX 额外乘（1 + 当前 HP / 最大 HP），默认专二贯通特效加 0.494，满级增伤乘 1.2426。暴击倍率按基础暴伤 ×（1 + 暴伤系数之和）− 0.8 计算。未花命中后必暴，仍可能未命中。</p>
+<p>参考<a href="https://news.17173.com/z/blda/content/03232023/230951802.shtml">战斗公式整理</a>与<a href="https://bluearchive.wikiru.jp/?ステータス/戦闘場所評価">属性计算</a>。旧沙暴的稳定下限按稳定值 ÷（稳定值 + 1000）+ 0.1，命中值乘 0.8，关闭沙暴时改为 +0.2 和原命中。其他学生暴击概率由会心和抵抗的差值估算。按 T7 / T8 估算手套与手表，茜的鞋和项链合并计入攻击。旧忧示例取被动满级、NS 7 级，水忧线索增攻取 4 级。启用逐人面板后优先用各人装备档位。平均路径直接逐段取期望，随机试算按命中、暴击、稳定下限至 1 的均匀分布抽样。</p>
+<p>模型每秒 30 个刻度。展示时间会四舍五入。同刻度先记出牌、再应用增益、结算伤害，茜的降防在自身伤害之后。增益左闭右开。技能数据与机内倒计时依据不同，开局回费偏移、补牌、逐段弹时、真纪首次命中和普攻间隔是可调估计值。面板、后援转移、装备、技能等级和命中范围只近似录像。真纪 EX 支持 1～5 级，取 <a href="https://github.com/SchaleDB/SchaleDB/blob/98fc5f8a15e20e90a3ceec33aeb23195e3d6dcb9/data/en/students.json#L3982-L4067">历史技能表的倍率与自身攻击增益</a>。<a href="https://bluearchive.wikiru.jp/?マキ">攻略 Wiki</a>记为 11 Hit，<a href="https://schaledb.com/data/en/students.json">数据库</a>也列出 11 个权重。启用逐人装备时将总倍率按 11 段均分，未启用时保留旧版 10 段假设。另可试算每段 10%，只用于检验上神片尾的 22,197 和 22,180，来源与权重尚未确认。其他学生普攻按轮合并。未花可在「情景对比」试用「普攻逐枪」。该模式按 S39 起手和五笔血差估时，练度会影响单发数值。未单独模拟茜的随机降回避和水星野专二的固定攻击力。忧的满级副技能攻速可试算。未花 NS 每 5 轮普攻一次，每 3 次追加陨石。自动技能与 EX 冲突、弹道以及实际取消时机仍可能有偏差。</p>
+<p>以<a href="https://bluearchive.gg/binah-insane-overview/">大蛇旧版机制</a>为参考。虚弱按克制伤害累计，虚弱期间 10 秒不再累积。图中 P2、P3 虚线表示越过血线，实际转场取决于动作和虚弱。可手填转场，期间照常回费，对敌 EX 等待。<a href="https://bluearchive.wikiru.jp/?総力戦/シーズン67">P2 潜地</a>时已出手的未花 EX 可继续命中，但不累计虚弱值。P3 切场中断之前的攻击 EX。普通停火区间只跳过区间内的命中。默认沿用原录像的转场时间表。改轴后实际转场可能提前、推迟或跳过。</p>
+<p>选「战斗参数 → 转场方式 → 按血线估算」可试验自动分阶段。参考<a href="https://bluearchive.wikiru.jp/?総力戦/シーズン67">日服 Wiki 关于动作结束、虚弱和跳阶段的说明</a>，先按期望伤害求出血线，加入可选等待，虚弱时推迟移动，再重算下一阶段。P2 前已到 P3 血线时直接切场。默认等待 12 / 0.5 秒、移动 11.5 / 2 秒是根据录像设置的示例，无法取代真实 Boss 动作表。估算模式下自动排轴至多尝试三套转场时段，每个候选都按自己打出的血量重新验证。随机试算则固定沿用选中轴的期望转场。设定的标记时刻和圈外时段仍按原值生效。没有还原走位、掩体、敌方输出、阵亡、主动重开和游戏评分。随机结果仅表示本模型内的时限达标率。AUTO 预设来自录像推断的出牌顺序。点击自动排轴会搜索新的手动方案，游戏中的自动模式未必会如此选牌或选人。</p>
+</details>
+<details><summary>录像与公开项目</summary>
+<p>第七局取<a href="https://www.bilibili.com/video/BV1VF411S7ZT/?t=108">夜明绘师</a>，先确定前六局参数，再核对新片。面板和结算已知，前三发的逐段读数独立检查，详见「逐段复核 → 第七局验证」。</p>
+<p>09 新增 <a href="https://www.bilibili.com/video/BV1Vu4y167GG/?t=113">专二六人面板</a>、<a href="https://www.bilibili.com/video/BV1pF411S7v1/">恋结御伽专三六人面板</a>、<a href="https://www.bilibili.com/video/BV16zwne9En4/?p=1&t=77">踏雪五人面板</a>和<a href="https://www.bilibili.com/video/BV1qk4y1F7G4/">佑米子五人面板</a>，另见<a href="https://www.bilibili.com/video/BV1nH4y1S7WX/">妄想kira 文字练度</a>。逐段权重和自动技能参考<a href="https://bluearchive.wikiru.jp/?ミカ">未花技能说明</a>与<a href="https://github.com/SchaleDB/SchaleDB/blob/98fc5f8a15e20e90a3ceec33aeb23195e3d6dcb9/js/common.js#L2596-L2626">同期伤害计算</a>。可以从预设进入「录像对照」，点击视频进度回到附近。原片来自
+<a href="https://www.bilibili.com/video/BV13vwJeBEt4/">S39 野外手动</a>、
+<a href="https://www.bilibili.com/video/BV11D421p7MY/">国际服 S55 市街</a>、
+<a href="https://www.bilibili.com/video/BV1Q5cZekEre/">S39 野外全自动</a>、
+<a href="https://www.bilibili.com/video/BV1NV411c72p/">日服市街</a>、<a href="https://www.bilibili.com/video/BV1QGwEeeEGo/">另一局 S39 野外</a>。另有<a href="https://note.com/oyooyoririri/n/n4fbe86df224c">日服文字轴</a>。前五段共有 104 个血量点、58 个费用或手牌时点，另取 5 个动画画面单列检查，部分时刻重叠。「S39 复核」沿用第一段野外的面板和时序参数，另录本局出牌。进入「录像对照」后还能使用第一段的完整原操作检验跨局差别。没有收录原视频或游戏素材。</p>
+<p>参考项目包括
+<a href="https://github.com/enigma-ex/Blue-Archive-Damage-Calculator">Blue Archive Damage Calculator</a>（<a href="https://github.com/enigma-ex/Blue-Archive-Damage-Calculator/blob/main/LICENSE">MIT</a>）、
+<a href="https://github.com/kur-3dcg/blue-archive-tl-tool">日文 TL 编辑工具</a>、
+<a href="https://github.com/dicogi/BlueArchiveTacticAnalyzer">战术分析与蒙特卡洛试算</a>、
+<a href="https://github.com/tnlong2203/BlueArchive-Timeline-Tool">从录屏提取技能轴</a>和
+<a href="https://github.com/IAmHeratic/ba-boss-timeline-viewer">增益时间线</a>。后四个仓库的复用许可未确认。本工具独立实现，录像读数来自人工核对。</p></details>
+</section>
+<footer>BINAH LAB　·　非官方模拟工具　·　计算和方案导入均在本机完成
+<nav aria-label="项目资料"><a href="https://github.com/HyacineFengJin/binah-lab" target="_blank" rel="noopener noreferrer">GitHub 源码</a>　·　<a href="https://github.com/HyacineFengJin/binah-lab/blob/main/逐段核对.md" target="_blank" rel="noopener noreferrer">实战报告</a>　·　<a href="" download="BinahLab09.html">下载离线版</a></nav></footer>
+</main>
+<script id="core">/*ENGINE*/</script>
+<script>const observations=/*OBS*/, records9=/*READINGS*/;/*APP*/</script>
+</body></html>

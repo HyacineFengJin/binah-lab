@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+node_modules/
+public/
+ui-review/
+ui-checks/
+.wrangler/
+.env
+.env.*
+.DS_Store
+*.log

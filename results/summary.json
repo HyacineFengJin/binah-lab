@@ -1,0 +1,929 @@
+{
+  "results": {
+    "field": {
+      "name": "S39 · 野外",
+      "goal": 68,
+      "seed": 39,
+      "draws": 5000,
+      "observed": 67.6,
+      "score": 26031808,
+      "roleTotals": [
+        48309,
+        6120685,
+        124780,
+        685308,
+        0,
+        20918
+      ],
+      "expectedTotals": [
+        55481,
+        5930264,
+        155942,
+        828439,
+        0,
+        29874
+      ],
+      "hpCount": 12,
+      "mae": 141710,
+      "maxError": 418175,
+      "covered": 6,
+      "handCount": 4,
+      "handPass": 4,
+      "hpAtFinish": 413396,
+      "atNeeded": 6260,
+      "autoPhase": 86.467,
+      "replay": {
+        "kill": 86.433,
+        "actions": 11,
+        "backup": 0,
+        "bursts": 3,
+        "last": 63.333,
+        "damage": 7000000,
+        "hpAtGoal": 413396,
+        "median": 86.433,
+        "wins": 5,
+        "kills": 5000
+      },
+      "time": {
+        "kill": 80.567,
+        "actions": 14,
+        "backup": 16,
+        "bursts": 4,
+        "last": 174.233,
+        "damage": 7000000,
+        "hpAtGoal": 446791,
+        "median": 80.567,
+        "wins": 1,
+        "kills": 5000,
+        "pilot": null,
+        "examined": 8512
+      },
+      "steady": {
+        "kill": 81.967,
+        "actions": 11,
+        "backup": 18,
+        "bursts": 3,
+        "last": 174.233,
+        "damage": 7000000,
+        "hpAtGoal": 266161,
+        "median": 81.967,
+        "wins": 179,
+        "kills": 5000,
+        "pilot": {
+          "wins": 10,
+          "samples": 192,
+          "n": 43
+        },
+        "examined": 12230
+      }
+    },
+    "city": {
+      "name": "S55 · 市街",
+      "goal": 93,
+      "seed": 39,
+      "draws": 5000,
+      "observed": 92.666,
+      "score": 25983681,
+      "roleTotals": [
+        201067,
+        5641307,
+        229902,
+        861379,
+        0,
+        66345
+      ],
+      "expectedTotals": [
+        230466,
+        5475333,
+        250632,
+        991174,
+        0,
+        52395
+      ],
+      "hpCount": 14,
+      "mae": 165610,
+      "maxError": 360276,
+      "covered": 4,
+      "handCount": 3,
+      "handPass": 3,
+      "hpAtFinish": 350722,
+      "atNeeded": 6544,
+      "autoPhase": 176.533,
+      "replay": {
+        "kill": 111.633,
+        "actions": 16,
+        "backup": 0,
+        "bursts": 4,
+        "last": 83.7,
+        "damage": 7000000,
+        "hpAtGoal": 347746,
+        "median": 111.6,
+        "wins": 4,
+        "kills": 4999
+      },
+      "time": {
+        "kill": 91.567,
+        "actions": 16,
+        "backup": 16,
+        "bursts": 4,
+        "last": 176.767,
+        "damage": 7000000,
+        "hpAtGoal": 0,
+        "median": 90.533,
+        "wins": 3605,
+        "kills": 5000,
+        "pilot": null,
+        "examined": 10911
+      },
+      "steady": {
+        "kill": 91.833,
+        "actions": 16,
+        "backup": 16,
+        "bursts": 4,
+        "last": 176.767,
+        "damage": 7000000,
+        "hpAtGoal": 0,
+        "median": 90.533,
+        "wins": 3545,
+        "kills": 5000,
+        "pilot": {
+          "wins": 150,
+          "samples": 192,
+          "n": 43
+        },
+        "examined": 12765
+      }
+    },
+    "auto": {
+      "name": "S39 · 野外 AUTO",
+      "goal": 145,
+      "seed": 39,
+      "draws": 5000,
+      "observed": 142.866,
+      "score": 25887298,
+      "roleTotals": [
+        256573,
+        4021282,
+        280361,
+        2385173,
+        0,
+        56611
+      ],
+      "expectedTotals": [
+        166900,
+        4014666,
+        274254,
+        2491979,
+        0,
+        52201
+      ],
+      "hpCount": 32,
+      "mae": 67917,
+      "maxError": 176996,
+      "covered": 24,
+      "handCount": 9,
+      "handPass": 9,
+      "hpAtFinish": 3877,
+      "atNeeded": 5455,
+      "autoPhase": 137.533,
+      "replay": {
+        "kill": 143.533,
+        "actions": 24,
+        "backup": 0,
+        "bursts": 3,
+        "last": 141.367,
+        "damage": 7000000,
+        "hpAtGoal": 0,
+        "median": 142.233,
+        "wins": 4182,
+        "kills": 5000
+      },
+      "time": {
+        "kill": 89.467,
+        "actions": 17,
+        "backup": 16,
+        "bursts": 4,
+        "last": 177.733,
+        "damage": 7000000,
+        "hpAtGoal": 0,
+        "median": 89.467,
+        "wins": 5000,
+        "kills": 5000,
+        "pilot": null,
+        "examined": 11626
+      },
+      "steady": {
+        "kill": 89.467,
+        "actions": 17,
+        "backup": 16,
+        "bursts": 4,
+        "last": 177.733,
+        "damage": 7000000,
+        "hpAtGoal": 0,
+        "median": 89.467,
+        "wins": 5000,
+        "kills": 5000,
+        "pilot": {
+          "wins": 192,
+          "samples": 192,
+          "n": 43
+        },
+        "examined": 11590
+      }
+    },
+    "jp": {
+      "name": "日服 · 市街",
+      "goal": 88,
+      "seed": 39,
+      "draws": 5000,
+      "observed": 87.5,
+      "score": 25993600,
+      "expectedTotals": [
+        220699,
+        5521553,
+        244733,
+        960620,
+        0,
+        52395
+      ],
+      "hpCount": 28,
+      "mae": 176054,
+      "maxError": 596819,
+      "covered": 9,
+      "handCount": 22,
+      "handPass": 22,
+      "hpAtFinish": 448252,
+      "atNeeded": 6690,
+      "autoPhase": 106.433,
+      "replay": {
+        "kill": 107.733,
+        "actions": 16,
+        "backup": 0,
+        "bursts": 4,
+        "last": 83.133,
+        "damage": 7000000,
+        "hpAtGoal": 428765,
+        "median": 107.733,
+        "wins": 0,
+        "kills": 4999
+      },
+      "time": {
+        "kill": 89.5,
+        "actions": 16,
+        "backup": 16,
+        "bursts": 4,
+        "last": 176.2,
+        "damage": 7000000,
+        "hpAtGoal": 100348,
+        "median": 89.5,
+        "wins": 1110,
+        "kills": 5000,
+        "pilot": null,
+        "examined": 11471
+      },
+      "steady": {
+        "kill": 89.5,
+        "actions": 16,
+        "backup": 16,
+        "bursts": 4,
+        "last": 176.3,
+        "damage": 7000000,
+        "hpAtGoal": 86349,
+        "median": 89.5,
+        "wins": 1244,
+        "kills": 5000,
+        "pilot": {
+          "wins": 52,
+          "samples": 192,
+          "n": 43
+        },
+        "examined": 13892
+      }
+    },
+    "wild": {
+      "name": "S39 · 野外复核",
+      "goal": 68,
+      "seed": 39,
+      "draws": 5000,
+      "observed": 67.6,
+      "score": 26031808,
+      "expectedTotals": [
+        51937,
+        6000519,
+        148162,
+        769508,
+        0,
+        29874
+      ],
+      "hpCount": 18,
+      "mae": 158634,
+      "maxError": 366974,
+      "covered": 7,
+      "handCount": 20,
+      "handPass": 20,
+      "hpAtFinish": 357302,
+      "atNeeded": 6166,
+      "autoPhase": 84.533,
+      "replay": {
+        "kill": 84.533,
+        "actions": 11,
+        "backup": 0,
+        "bursts": 3,
+        "last": 63.333,
+        "damage": 7000000,
+        "hpAtGoal": 353719,
+        "median": 83.233,
+        "wins": 32,
+        "kills": 5000
+      },
+      "time": {
+        "kill": 80.567,
+        "actions": 14,
+        "backup": 16,
+        "bursts": 4,
+        "last": 174.233,
+        "damage": 7000000,
+        "hpAtGoal": 446791,
+        "median": 80.567,
+        "wins": 1,
+        "kills": 5000,
+        "pilot": null,
+        "examined": 8510
+      },
+      "steady": {
+        "kill": 80.633,
+        "actions": 11,
+        "backup": 18,
+        "bursts": 3,
+        "last": 174.233,
+        "damage": 7000000,
+        "hpAtGoal": 220071,
+        "median": 80.633,
+        "wins": 362,
+        "kills": 5000,
+        "pilot": {
+          "wins": 12,
+          "samples": 192,
+          "n": 43
+        },
+        "examined": 12227
+      }
+    },
+    "note": {
+      "name": "日服文字轴",
+      "goal": 68,
+      "seed": 39,
+      "draws": 5000,
+      "replay": {
+        "kill": 83.233,
+        "actions": 11,
+        "backup": 0,
+        "bursts": 3,
+        "last": 63.333,
+        "damage": 7000000,
+        "hpAtGoal": 316260,
+        "median": 82.933,
+        "wins": 69,
+        "kills": 5000
+      },
+      "time": {
+        "kill": 78.867,
+        "actions": 11,
+        "backup": 18,
+        "bursts": 3,
+        "last": 174.233,
+        "damage": 7000000,
+        "hpAtGoal": 177381,
+        "median": 78.833,
+        "wins": 628,
+        "kills": 5000,
+        "pilot": null,
+        "examined": 8690
+      },
+      "steady": {
+        "kill": 79.333,
+        "actions": 11,
+        "backup": 18,
+        "bursts": 3,
+        "last": 174.233,
+        "damage": 7000000,
+        "hpAtGoal": 180158,
+        "median": 78.833,
+        "wins": 636,
+        "kills": 5000,
+        "pilot": {
+          "wins": 34,
+          "samples": 192,
+          "n": 43
+        },
+        "examined": 12352
+      }
+    },
+    "hestia": {
+      "name": "专二 · 六张面板",
+      "goal": 82,
+      "seed": 39,
+      "draws": 5000,
+      "observed": 81.166,
+      "score": 26005759,
+      "roleTotals": [
+        59214,
+        5926214,
+        139318,
+        855250,
+        0,
+        20004
+      ],
+      "expectedTotals": [
+        53671,
+        5877659,
+        150379,
+        896159,
+        0,
+        22132
+      ],
+      "hpCount": 46,
+      "mae": 92236,
+      "maxError": 836514,
+      "covered": 36,
+      "handCount": 39,
+      "handPass": 39,
+      "hpAtFinish": 161898,
+      "atNeeded": 5626,
+      "autoPhase": 89.8,
+      "replay": {
+        "kill": 90.267,
+        "actions": 13,
+        "backup": 0,
+        "bursts": 3,
+        "last": 80.1,
+        "damage": 7000000,
+        "hpAtGoal": 147456,
+        "median": 89.8,
+        "wins": 876,
+        "kills": 5000
+      },
+      "time": {
+        "kill": 80.933,
+        "actions": 13,
+        "backup": 16,
+        "bursts": 3,
+        "last": 174.233,
+        "damage": 7000000,
+        "hpAtGoal": 0,
+        "median": 80.933,
+        "wins": 3774,
+        "kills": 5000,
+        "pilot": null,
+        "examined": 8721
+      },
+      "steady": {
+        "kill": 81.1,
+        "actions": 14,
+        "backup": 15,
+        "bursts": 4,
+        "last": 174.233,
+        "damage": 7000000,
+        "hpAtGoal": 0,
+        "median": 81.1,
+        "wins": 4560,
+        "kills": 5000,
+        "pilot": {
+          "wins": 176,
+          "samples": 192,
+          "n": 43
+        },
+        "examined": 9547
+      }
+    },
+    "snow": {
+      "name": "踏雪 · 野外 P1",
+      "goal": 68,
+      "seed": 39,
+      "draws": 5000,
+      "observed": 67.6,
+      "score": 26031808,
+      "roleTotals": null,
+      "expectedTotals": [
+        40629,
+        6060066,
+        141242,
+        727685,
+        0,
+        30378
+      ],
+      "hpCount": 26,
+      "mae": 82115,
+      "maxError": 178261,
+      "covered": 19,
+      "handCount": 23,
+      "handPass": 23,
+      "hpAtFinish": 178261,
+      "atNeeded": 5920,
+      "autoPhase": 79.7,
+      "replay": {
+        "kill": 78.867,
+        "actions": 11,
+        "backup": 0,
+        "bursts": 3,
+        "last": 63.367,
+        "damage": 7000000,
+        "hpAtGoal": 178261,
+        "median": 76.867,
+        "wins": 742,
+        "kills": 5000
+      },
+      "time": {
+        "kill": 74.033,
+        "actions": 11,
+        "backup": 17,
+        "bursts": 3,
+        "last": 174.2,
+        "damage": 7000000,
+        "hpAtGoal": 123672,
+        "median": 72.967,
+        "wins": 1234,
+        "kills": 5000,
+        "pilot": null,
+        "examined": 7989
+      },
+      "steady": {
+        "kill": 76.433,
+        "actions": 12,
+        "backup": 18,
+        "bursts": 3,
+        "last": 178.167,
+        "damage": 7000000,
+        "hpAtGoal": 119656,
+        "median": 76.2,
+        "wins": 1204,
+        "kills": 5000,
+        "pilot": {
+          "wins": 53,
+          "samples": 192,
+          "n": 43
+        },
+        "examined": 10350
+      }
+    },
+    "yumi": {
+      "name": "佑米子 · 国际服",
+      "goal": 68,
+      "seed": 39,
+      "draws": 5000,
+      "observed": 67.866,
+      "score": 26031295,
+      "roleTotals": [
+        50382,
+        6079876,
+        148643,
+        694095,
+        0,
+        27004
+      ],
+      "expectedTotals": [
+        44914,
+        5982765,
+        160503,
+        779878,
+        0,
+        31940
+      ],
+      "hpCount": 66,
+      "mae": 75373,
+      "maxError": 358517,
+      "covered": 42,
+      "handCount": 135,
+      "handPass": 135,
+      "hpAtFinish": 311970,
+      "atNeeded": 6136,
+      "autoPhase": 83.167,
+      "replay": {
+        "kill": 83,
+        "actions": 11,
+        "backup": 0,
+        "bursts": 3,
+        "last": 63.633,
+        "damage": 7000000,
+        "hpAtGoal": 311970,
+        "median": 82.267,
+        "wins": 92,
+        "kills": 5000
+      },
+      "time": {
+        "kill": 69.9,
+        "actions": 11,
+        "backup": 19,
+        "bursts": 3,
+        "last": 174.233,
+        "damage": 7000000,
+        "hpAtGoal": 54753,
+        "median": 69.267,
+        "wins": 1933,
+        "kills": 5000,
+        "pilot": null,
+        "examined": 7914
+      },
+      "steady": {
+        "kill": 70.367,
+        "actions": 11,
+        "backup": 19,
+        "bursts": 3,
+        "last": 176.2,
+        "damage": 7000000,
+        "hpAtGoal": 53323,
+        "median": 69.267,
+        "wins": 1948,
+        "kills": 5000,
+        "pilot": {
+          "wins": 88,
+          "samples": 192,
+          "n": 43
+        },
+        "examined": 9180
+      }
+    },
+    "otogi": {
+      "name": "专三 · 六张面板",
+      "goal": 76,
+      "seed": 39,
+      "draws": 5000,
+      "observed": 75.066,
+      "score": 26017471,
+      "roleTotals": null,
+      "expectedTotals": [
+        73682,
+        5952384,
+        151283,
+        793361,
+        0,
+        29290
+      ],
+      "hpCount": 46,
+      "mae": 158960,
+      "maxError": 905820,
+      "covered": 29,
+      "handCount": 117,
+      "handPass": 117,
+      "hpAtFinish": 253447,
+      "atNeeded": 5874,
+      "autoPhase": 84.8,
+      "replay": {
+        "kill": 82.067,
+        "actions": 12,
+        "backup": 0,
+        "bursts": 3,
+        "last": 73.467,
+        "damage": 7000000,
+        "hpAtGoal": 216523,
+        "median": 82.067,
+        "wins": 398,
+        "kills": 5000
+      },
+      "time": {
+        "kill": 80.7,
+        "actions": 12,
+        "backup": 17,
+        "bursts": 3,
+        "last": 174.233,
+        "damage": 7000000,
+        "hpAtGoal": 169613,
+        "median": 80.7,
+        "wins": 714,
+        "kills": 5000,
+        "pilot": null,
+        "examined": 8671
+      },
+      "steady": {
+        "kill": 82,
+        "actions": 12,
+        "backup": 17,
+        "bursts": 3,
+        "last": 174.233,
+        "damage": 7000000,
+        "hpAtGoal": 180773,
+        "median": 81.8,
+        "wins": 612,
+        "kills": 5000,
+        "pilot": {
+          "wins": 30,
+          "samples": 192,
+          "n": 43
+        },
+        "examined": 12519
+      }
+    }
+  },
+  "decks": {
+    "field": {
+      "current": "未花 忧 真纪",
+      "legal": 2,
+      "same": 1,
+      "alternate": "未花 忧 日鞠",
+      "alternateLegal": 6,
+      "alternateSame": 2,
+      "pinned": 6
+    },
+    "city": {
+      "current": "水忧 茜 春风华",
+      "legal": 6,
+      "same": 6,
+      "alternate": "水忧 茜 春风华",
+      "alternateLegal": 6,
+      "alternateSame": 6,
+      "pinned": 6
+    },
+    "auto": {
+      "current": "水星野 真纪 春风华",
+      "legal": 6,
+      "same": 6,
+      "alternate": "水星野 真纪 春风华",
+      "alternateLegal": 6,
+      "alternateSame": 6,
+      "pinned": 6
+    },
+    "jp": {
+      "current": "水忧 茜 春风华",
+      "legal": 6,
+      "same": 6,
+      "alternate": "水忧 茜 春风华",
+      "alternateLegal": 6,
+      "alternateSame": 6,
+      "pinned": 6
+    },
+    "wild": {
+      "current": "未花 忧 真纪",
+      "legal": 2,
+      "same": 1,
+      "alternate": "未花 忧 日鞠",
+      "alternateLegal": 6,
+      "alternateSame": 2,
+      "pinned": 6
+    },
+    "note": {
+      "current": "忧 未花 亚子",
+      "legal": 6,
+      "same": 4,
+      "alternate": "忧 未花 亚子",
+      "alternateLegal": 6,
+      "alternateSame": 4,
+      "pinned": 4
+    },
+    "hestia": {
+      "current": "未花 忧 真纪",
+      "legal": 2,
+      "same": 1,
+      "alternate": "未花 忧 日鞠",
+      "alternateLegal": 6,
+      "alternateSame": 2,
+      "pinned": 2
+    },
+    "snow": {
+      "current": "未花 忧 真纪",
+      "legal": 2,
+      "same": 1,
+      "alternate": "未花 忧 日鞠",
+      "alternateLegal": 6,
+      "alternateSame": 4,
+      "pinned": 4
+    },
+    "yumi": {
+      "current": "未花 忧 亚子",
+      "legal": 6,
+      "same": 6,
+      "alternate": "未花 忧 亚子",
+      "alternateLegal": 6,
+      "alternateSame": 6,
+      "pinned": 6
+    },
+    "otogi": {
+      "current": "未花 忧 亚子",
+      "legal": 6,
+      "same": 4,
+      "alternate": "未花 忧 亚子",
+      "alternateLegal": 6,
+      "alternateSame": 4,
+      "pinned": 4
+    }
+  },
+  "teams": {
+    "field": [
+      {
+        "team": "field",
+        "kill": 80.567,
+        "wins": 1,
+        "direct": 86.433,
+        "directHP": 0
+      },
+      {
+        "team": "hoshiAko",
+        "kill": 84.167,
+        "wins": 0,
+        "direct": null,
+        "directHP": 551311
+      },
+      {
+        "team": "swimAko",
+        "kill": 85.033,
+        "wins": 0,
+        "direct": null,
+        "directHP": 496491
+      },
+      {
+        "team": "city",
+        "kill": 85.067,
+        "wins": 0,
+        "direct": null,
+        "directHP": 146327
+      },
+      {
+        "team": "auto",
+        "kill": 87.133,
+        "wins": 0,
+        "direct": null,
+        "directHP": 260748
+      },
+      {
+        "team": "uiFuuka",
+        "kill": 93.067,
+        "wins": 0,
+        "direct": null,
+        "directHP": 315594
+      }
+    ],
+    "city": [
+      {
+        "team": "city",
+        "kill": 91.567,
+        "wins": 3605,
+        "direct": 111.633,
+        "directHP": 0
+      },
+      {
+        "team": "auto",
+        "kill": 105.833,
+        "wins": 0,
+        "direct": null,
+        "directHP": 83924
+      },
+      {
+        "team": "field",
+        "kill": 108.967,
+        "wins": 0,
+        "direct": null,
+        "directHP": 631934
+      },
+      {
+        "team": "swimAko",
+        "kill": 109.367,
+        "wins": 0,
+        "direct": null,
+        "directHP": 432888
+      },
+      {
+        "team": "hoshiAko",
+        "kill": 111.733,
+        "wins": 0,
+        "direct": null,
+        "directHP": 834634
+      },
+      {
+        "team": "uiFuuka",
+        "kill": 115.6,
+        "wins": 0,
+        "direct": null,
+        "directHP": 598043
+      }
+    ]
+  },
+  "across": {
+    "copiedHand": 16,
+    "copiedMae": 274307,
+    "n": 20
+  },
+  "split": [
+    {
+      "support": 640,
+      "fitRmse": 101877,
+      "lateRmse": 329426,
+      "jpRmse": 241661,
+      "train": 87132,
+      "late": 327475,
+      "jp": 176054
+    },
+    {
+      "support": 700,
+      "fitRmse": 94854,
+      "lateRmse": 261904,
+      "jpRmse": 203071,
+      "train": 91936,
+      "late": 259649,
+      "jp": 142591
+    }
+  ],
+  "window": {
+    "start": 55.033,
+    "end": 57.533,
+    "count": 76
+  }
+}

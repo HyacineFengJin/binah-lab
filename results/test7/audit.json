@@ -1,0 +1,2364 @@
+{
+  "yeming": {
+    "duration": 67.633,
+    "video": "BV1VF411S7ZT",
+    "review": "事先约定 · T777",
+    "fee": {
+      "ok": 109,
+      "total": 109
+    },
+    "swaps": {
+      "ok": 11,
+      "total": 11,
+      "early": 2
+    },
+    "cases": [
+      {
+        "name": "事先约定 · T777",
+        "why": "仅按费用与手牌取可行出手的最早一组。未花攻击 5,669 和 T777 均属假设。其他五人有面板，支援为 758。未使用该片的掉血结果校准。",
+        "config": "plans/yeming-00.json",
+        "budget": {
+          "known": 27,
+          "total": 33,
+          "min": 4026111,
+          "max": 5219604,
+          "conditional": [
+            4388099,
+            5214925
+          ],
+          "capOnly": 5236045,
+          "nonExFloor": 891861,
+          "lethal": true,
+          "otherObserved": [
+            908302,
+            2101795
+          ],
+          "otherConditional": [
+            912981,
+            1739807
+          ],
+          "ex": 4949948,
+          "other": 929601,
+          "n": 33
+        },
+        "kill": 83.233,
+        "remaining": 270526,
+        "delta": 15.6,
+        "timing": {
+          "n": 33,
+          "strict": 32,
+          "one": 33,
+          "two": 33,
+          "fitTotal": 33,
+          "fit": 32,
+          "fitOne": 33,
+          "fitTwo": 33,
+          "old": 1,
+          "oldOne": 2,
+          "oldTwo": 6
+        },
+        "amount": [
+          27,
+          27
+        ],
+        "hand": [
+          109,
+          109
+        ],
+        "fee": {
+          "idx": 10,
+          "price": 3,
+          "t": 1902,
+          "paid": 1901,
+          "ready": 1767,
+          "sale": 0,
+          "other": 1902,
+          "reason": "手填时间"
+        },
+        "simultaneous": [
+          39986,
+          5879549,
+          124314,
+          658779,
+          0,
+          26846
+        ],
+        "cleanup": {
+          "aa": 254161,
+          "ns": 16365
+        },
+        "effects": [
+          {
+            "id": "base",
+            "label": "原期望",
+            "remain": 270526,
+            "last": 2028,
+            "tailPre": 944581,
+            "tailPost": 270526,
+            "kill": 2497,
+            "substituted": 0,
+            "capped": 0,
+            "over": 13539,
+            "mika": 4949948,
+            "others": 1779526
+          },
+          {
+            "id": "front",
+            "label": "仅代前十段",
+            "remain": 234580,
+            "last": 2028,
+            "tailPre": 905302,
+            "tailPost": 234580,
+            "kill": 2475,
+            "substituted": 24,
+            "capped": 0,
+            "over": 2410,
+            "mika": 4985894,
+            "others": 1779526
+          },
+          {
+            "id": "tail",
+            "label": "仅代尾击",
+            "remain": 82790,
+            "last": 2028,
+            "tailPre": 807505,
+            "tailPost": 82790,
+            "kill": 2267,
+            "substituted": 3,
+            "capped": 0,
+            "over": 740,
+            "mika": 5137684,
+            "others": 1779526
+          },
+          {
+            "id": "read",
+            "label": "代入全部可读段",
+            "remain": 23094,
+            "last": 2028,
+            "tailPre": 747809,
+            "tailPost": 23094,
+            "kill": 2152,
+            "substituted": 27,
+            "capped": 0,
+            "over": 1970,
+            "mika": 5197380,
+            "others": 1779526
+          },
+          {
+            "id": "capped",
+            "label": "再限制混伤上界",
+            "remain": 36014,
+            "last": 2028,
+            "tailPre": 760729,
+            "tailPost": 36014,
+            "kill": 2187,
+            "substituted": 27,
+            "capped": 4,
+            "over": 1858,
+            "mika": 5184460,
+            "others": 1779526
+          },
+          {
+            "id": "narrow",
+            "label": "再扣候选小字",
+            "remain": 49664,
+            "last": 2028,
+            "tailPre": 774379,
+            "tailPost": 49664,
+            "kill": 2195,
+            "substituted": 27,
+            "capped": 5,
+            "over": 201,
+            "mika": 5170810,
+            "others": 1779526
+          }
+        ],
+        "outside": [
+          {
+            "type": "mark",
+            "no": 1,
+            "v0": 50.2323,
+            "t0": 28.6,
+            "h0": 6769829,
+            "v1": 50.3184,
+            "t1": 28.634,
+            "h1": 6769829,
+            "raw": null,
+            "note": "瞄准框遮住图标，首次露出短蓝边。t29.167 才清楚看到完整单盾。蓝边出现时刻仅用作候选，不等于效果开始。",
+            "when": 855,
+            "inside": false,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "akane",
+            "no": 1,
+            "v0": 54.9883,
+            "t0": 31.034,
+            "h0": 6525959,
+            "v1": 55.0209,
+            "t1": 31.067,
+            "h1": 6508205,
+            "raw": 17754,
+            "note": "蓝盾从单层变为 ×2，同窗独立减 17,754。归于茜仅按出手先后推测。",
+            "when": 932,
+            "inside": true,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 17754
+          },
+          {
+            "type": "mark",
+            "no": 2,
+            "v0": 76.67,
+            "t0": 53.8,
+            "h0": 4015529,
+            "v1": 76.691,
+            "t1": 53.834,
+            "h1": 4015529,
+            "raw": null,
+            "note": "一层蓝盾变为两层。漆弹横幅先前出现，图标未直接标明来源。",
+            "when": 1605,
+            "inside": false,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "meteor",
+            "no": 3,
+            "v0": 86.152,
+            "t0": 63.3,
+            "h0": 1762630,
+            "v1": 86.224,
+            "t1": 63.367,
+            "h1": 1510982,
+            "raw": null,
+            "note": "多字重叠。此时费用 3，尚未扣除第三发 EX。按窗口合计记上界。",
+            "when": 1900,
+            "inside": true,
+            "high": 312141,
+            "low": 211983,
+            "amountOk": null,
+            "dealt": 262062,
+            "drop": 251648
+          }
+        ],
+        "trial": {
+          "count": 100000,
+          "seed": 39,
+          "wins": 3775,
+          "atEnd": {
+            "n": 100000,
+            "p05": 17120,
+            "median": 261088,
+            "p95": 531985,
+            "mean": 273142.64232
+          },
+          "killTicks": {
+            "n": 100000,
+            "p05": 2150,
+            "median": 2497,
+            "p95": 2834,
+            "mean": 2507.08662
+          },
+          "extraTicks": {
+            "at": 2028,
+            "serial": 3,
+            "direct": 3775,
+            "delay": {
+              "n": 96225,
+              "p05": 200,
+              "median": 469,
+              "p95": 812,
+              "mean": 497.88165237724087
+            },
+            "bins": [
+              {
+                "upper": 0,
+                "n": 3775,
+                "delay": {
+                  "n": 3775,
+                  "p05": 0,
+                  "median": 0,
+                  "p95": 0,
+                  "mean": 0
+                }
+              },
+              {
+                "upper": 50000,
+                "n": 4233,
+                "delay": {
+                  "n": 4233,
+                  "p05": 32,
+                  "median": 150,
+                  "p95": 167,
+                  "mean": 128.79777935270494
+                }
+              },
+              {
+                "upper": 150000,
+                "n": 15802,
+                "delay": {
+                  "n": 15802,
+                  "p05": 214,
+                  "median": 306,
+                  "p95": 369,
+                  "mean": 305.600050626503
+                }
+              },
+              {
+                "upper": 300000,
+                "n": 35908,
+                "delay": {
+                  "n": 35908,
+                  "p05": 378,
+                  "median": 444,
+                  "p95": 508,
+                  "mean": 440.49749359474214
+                }
+              },
+              {
+                "upper": 500000,
+                "n": 33155,
+                "delay": {
+                  "n": 33155,
+                  "p05": 508,
+                  "median": 547,
+                  "p95": 699,
+                  "mean": 573.9236012667773
+                }
+              },
+              {
+                "upper": null,
+                "n": 7127,
+                "delay": {
+                  "n": 7127,
+                  "p05": 755,
+                  "median": 890,
+                  "p95": 1936,
+                  "mean": 1078.791637435106
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "跨版本 · T877",
+        "why": "当期国际服装备上限 T7。仅作跨版本对照，试同羁绊的 T8 帽。对照第三发第 2 段的 58,993。",
+        "config": "plans/yeming-01.json",
+        "budget": {
+          "known": 27,
+          "total": 33,
+          "min": 4026111,
+          "max": 5219604,
+          "conditional": null,
+          "capOnly": 5236045,
+          "nonExFloor": 891861,
+          "lethal": true,
+          "otherObserved": [
+            908302,
+            2101795
+          ],
+          "otherConditional": null,
+          "ex": 5056153,
+          "other": 958254,
+          "n": 33
+        },
+        "kill": 79.333,
+        "remaining": 135668,
+        "delta": 11.7,
+        "timing": {
+          "n": 33,
+          "strict": 32,
+          "one": 33,
+          "two": 33,
+          "fitTotal": 33,
+          "fit": 32,
+          "fitOne": 33,
+          "fitTwo": 33,
+          "old": 1,
+          "oldOne": 2,
+          "oldTwo": 6
+        },
+        "amount": [
+          26,
+          27
+        ],
+        "hand": [
+          109,
+          109
+        ],
+        "fee": {
+          "idx": 10,
+          "price": 3,
+          "t": 1902,
+          "paid": 1901,
+          "ready": 1767,
+          "sale": 0,
+          "other": 1902,
+          "reason": "手填时间"
+        },
+        "simultaneous": [
+          39986,
+          6014407,
+          124314,
+          658779,
+          0,
+          26846
+        ],
+        "cleanup": {
+          "aa": 135668
+        },
+        "effects": [
+          {
+            "id": "base",
+            "label": "原期望",
+            "remain": 135668,
+            "last": 2028,
+            "tailPre": 818084,
+            "tailPost": 135668,
+            "kill": 2380,
+            "substituted": 0,
+            "capped": 0,
+            "over": 1594,
+            "mika": 5056153,
+            "others": 1808179
+          },
+          {
+            "id": "front",
+            "label": "仅代前十段",
+            "remain": 132951,
+            "last": 2028,
+            "tailPre": 815107,
+            "tailPost": 132951,
+            "kill": 2380,
+            "substituted": 24,
+            "capped": 0,
+            "over": 4311,
+            "mika": 5058870,
+            "others": 1808179
+          },
+          {
+            "id": "tail",
+            "label": "仅代尾击",
+            "remain": 0,
+            "last": 2028,
+            "tailPre": 721444,
+            "tailPost": 0,
+            "kill": 2028,
+            "substituted": 3,
+            "capped": 0,
+            "over": 3271,
+            "mika": 5191821,
+            "others": 1808179
+          },
+          {
+            "id": "read",
+            "label": "代入全部可读段",
+            "remain": 0,
+            "last": 2028,
+            "tailPre": 706348,
+            "tailPost": 0,
+            "kill": 2028,
+            "substituted": 27,
+            "capped": 0,
+            "over": 18367,
+            "mika": 5191821,
+            "others": 1808179
+          },
+          {
+            "id": "capped",
+            "label": "再限制混伤上界",
+            "remain": 2632,
+            "last": 2028,
+            "tailPre": 727347,
+            "tailPost": 2632,
+            "kill": 2054,
+            "substituted": 27,
+            "capped": 4,
+            "over": 600,
+            "mika": 5189189,
+            "others": 1808179
+          },
+          {
+            "id": "narrow",
+            "label": "再扣候选小字",
+            "remain": 17956,
+            "last": 2028,
+            "tailPre": 742671,
+            "tailPost": 17956,
+            "kill": 2150,
+            "substituted": 27,
+            "capped": 5,
+            "over": 4983,
+            "mika": 5173865,
+            "others": 1808179
+          }
+        ],
+        "outside": [
+          {
+            "type": "mark",
+            "no": 1,
+            "v0": 50.2323,
+            "t0": 28.6,
+            "h0": 6769829,
+            "v1": 50.3184,
+            "t1": 28.634,
+            "h1": 6769829,
+            "raw": null,
+            "note": "瞄准框遮住图标，首次露出短蓝边。t29.167 才清楚看到完整单盾。蓝边出现时刻仅用作候选，不等于效果开始。",
+            "when": 855,
+            "inside": false,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "akane",
+            "no": 1,
+            "v0": 54.9883,
+            "t0": 31.034,
+            "h0": 6525959,
+            "v1": 55.0209,
+            "t1": 31.067,
+            "h1": 6508205,
+            "raw": 17754,
+            "note": "蓝盾从单层变为 ×2，同窗独立减 17,754。归于茜仅按出手先后推测。",
+            "when": 932,
+            "inside": true,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 17754
+          },
+          {
+            "type": "mark",
+            "no": 2,
+            "v0": 76.67,
+            "t0": 53.8,
+            "h0": 4015529,
+            "v1": 76.691,
+            "t1": 53.834,
+            "h1": 4015529,
+            "raw": null,
+            "note": "一层蓝盾变为两层。漆弹横幅先前出现，图标未直接标明来源。",
+            "when": 1605,
+            "inside": false,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "meteor",
+            "no": 3,
+            "v0": 86.152,
+            "t0": 63.3,
+            "h0": 1762630,
+            "v1": 86.224,
+            "t1": 63.367,
+            "h1": 1510982,
+            "raw": null,
+            "note": "多字重叠。此时费用 3，尚未扣除第三发 EX。按窗口合计记上界。",
+            "when": 1900,
+            "inside": true,
+            "high": 321126,
+            "low": 218085,
+            "amountOk": null,
+            "dealt": 269605,
+            "drop": 251648
+          }
+        ],
+        "trial": {
+          "count": 100000,
+          "seed": 39,
+          "wins": 21208,
+          "atEnd": {
+            "n": 100000,
+            "p05": 0,
+            "median": 124832,
+            "p95": 401272,
+            "mean": 152792.84832
+          },
+          "killTicks": {
+            "n": 100000,
+            "p05": 2028,
+            "median": 2380,
+            "p95": 2614,
+            "mean": 2334.90499
+          },
+          "extraTicks": {
+            "at": 2028,
+            "serial": 3,
+            "direct": 21208,
+            "delay": {
+              "n": 78792,
+              "p05": 122,
+              "median": 391,
+              "p95": 607,
+              "mean": 389.51288201847905
+            },
+            "bins": [
+              {
+                "upper": 0,
+                "n": 21208,
+                "delay": {
+                  "n": 21208,
+                  "p05": 0,
+                  "median": 0,
+                  "p95": 0,
+                  "mean": 0
+                }
+              },
+              {
+                "upper": 50000,
+                "n": 10621,
+                "delay": {
+                  "n": 10621,
+                  "p05": 26,
+                  "median": 150,
+                  "p95": 162,
+                  "mean": 125.39186517277092
+                }
+              },
+              {
+                "upper": 150000,
+                "n": 24457,
+                "delay": {
+                  "n": 24457,
+                  "p05": 200,
+                  "median": 300,
+                  "p95": 366,
+                  "mean": 293.24348857177904
+                }
+              },
+              {
+                "upper": 300000,
+                "n": 29490,
+                "delay": {
+                  "n": 29490,
+                  "p05": 372,
+                  "median": 430,
+                  "p95": 492,
+                  "mean": 429.1400474737199
+                }
+              },
+              {
+                "upper": 500000,
+                "n": 12033,
+                "delay": {
+                  "n": 12033,
+                  "p05": 508,
+                  "median": 532,
+                  "p95": 664,
+                  "mean": 551.632843015042
+                }
+              },
+              {
+                "upper": null,
+                "n": 2191,
+                "delay": {
+                  "n": 2191,
+                  "p05": 755,
+                  "median": 1390,
+                  "p95": 1891,
+                  "mean": 1320.7293473299862
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "跨版本 · T8 帽专武 48",
+        "why": "仅作数值对照。相同支援与满技能，试专武 48 级、T877。用全部可拆段检验，不能从单段推断装备。",
+        "config": "plans/yeming-02.json",
+        "budget": {
+          "known": 27,
+          "total": 33,
+          "min": 4026111,
+          "max": 5219604,
+          "conditional": [
+            4397651,
+            5219604
+          ],
+          "capOnly": 5236045,
+          "nonExFloor": 891861,
+          "lethal": true,
+          "otherObserved": [
+            908302,
+            2101795
+          ],
+          "otherConditional": [
+            908302,
+            1730255
+          ],
+          "ex": 5040391,
+          "other": 954240,
+          "n": 33
+        },
+        "kill": 80,
+        "remaining": 155444,
+        "delta": 12.367,
+        "timing": {
+          "n": 33,
+          "strict": 32,
+          "one": 33,
+          "two": 33,
+          "fitTotal": 33,
+          "fit": 32,
+          "fitOne": 33,
+          "fitTwo": 33,
+          "old": 1,
+          "oldOne": 2,
+          "oldTwo": 6
+        },
+        "amount": [
+          27,
+          27
+        ],
+        "hand": [
+          109,
+          109
+        ],
+        "fee": {
+          "idx": 10,
+          "price": 3,
+          "t": 1902,
+          "paid": 1901,
+          "ready": 1767,
+          "sale": 0,
+          "other": 1902,
+          "reason": "手填时间"
+        },
+        "simultaneous": [
+          39986,
+          5994631,
+          124314,
+          658779,
+          0,
+          26846
+        ],
+        "cleanup": {
+          "aa": 155444
+        },
+        "effects": [
+          {
+            "id": "base",
+            "label": "原期望",
+            "remain": 155444,
+            "last": 2028,
+            "tailPre": 836595,
+            "tailPost": 155444,
+            "kill": 2400,
+            "substituted": 0,
+            "capped": 0,
+            "over": 470,
+            "mika": 5040391,
+            "others": 1804165
+          },
+          {
+            "id": "front",
+            "label": "仅代前十段",
+            "remain": 147870,
+            "last": 2028,
+            "tailPre": 828300,
+            "tailPost": 147870,
+            "kill": 2397,
+            "substituted": 24,
+            "capped": 0,
+            "over": 2809,
+            "mika": 5047965,
+            "others": 1804165
+          },
+          {
+            "id": "tail",
+            "label": "仅代尾击",
+            "remain": 9135,
+            "last": 2028,
+            "tailPre": 733850,
+            "tailPost": 9135,
+            "kill": 2111,
+            "substituted": 3,
+            "capped": 0,
+            "over": 5013,
+            "mika": 5186700,
+            "others": 1804165
+          },
+          {
+            "id": "read",
+            "label": "代入全部可读段",
+            "remain": 0,
+            "last": 2028,
+            "tailPre": 712166,
+            "tailPost": 0,
+            "kill": 2028,
+            "substituted": 27,
+            "capped": 0,
+            "over": 12549,
+            "mika": 5195835,
+            "others": 1804165
+          },
+          {
+            "id": "capped",
+            "label": "再限制混伤上界",
+            "remain": 7361,
+            "last": 2028,
+            "tailPre": 732076,
+            "tailPost": 7361,
+            "kill": 2101,
+            "substituted": 27,
+            "capped": 4,
+            "over": 48,
+            "mika": 5188474,
+            "others": 1804165
+          },
+          {
+            "id": "narrow",
+            "label": "再扣候选小字",
+            "remain": 22431,
+            "last": 2028,
+            "tailPre": 747146,
+            "tailPost": 22431,
+            "kill": 2150,
+            "substituted": 27,
+            "capped": 5,
+            "over": 508,
+            "mika": 5173404,
+            "others": 1804165
+          }
+        ],
+        "outside": [
+          {
+            "type": "mark",
+            "no": 1,
+            "v0": 50.2323,
+            "t0": 28.6,
+            "h0": 6769829,
+            "v1": 50.3184,
+            "t1": 28.634,
+            "h1": 6769829,
+            "raw": null,
+            "note": "瞄准框遮住图标，首次露出短蓝边。t29.167 才清楚看到完整单盾。蓝边出现时刻仅用作候选，不等于效果开始。",
+            "when": 855,
+            "inside": false,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "akane",
+            "no": 1,
+            "v0": 54.9883,
+            "t0": 31.034,
+            "h0": 6525959,
+            "v1": 55.0209,
+            "t1": 31.067,
+            "h1": 6508205,
+            "raw": 17754,
+            "note": "蓝盾从单层变为 ×2，同窗独立减 17,754。归于茜仅按出手先后推测。",
+            "when": 932,
+            "inside": true,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 17754
+          },
+          {
+            "type": "mark",
+            "no": 2,
+            "v0": 76.67,
+            "t0": 53.8,
+            "h0": 4015529,
+            "v1": 76.691,
+            "t1": 53.834,
+            "h1": 4015529,
+            "raw": null,
+            "note": "一层蓝盾变为两层。漆弹横幅先前出现，图标未直接标明来源。",
+            "when": 1605,
+            "inside": false,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "meteor",
+            "no": 3,
+            "v0": 86.152,
+            "t0": 63.3,
+            "h0": 1762630,
+            "v1": 86.224,
+            "t1": 63.367,
+            "h1": 1510982,
+            "raw": null,
+            "note": "多字重叠。此时费用 3，尚未扣除第三发 EX。按窗口合计记上界。",
+            "when": 1900,
+            "inside": true,
+            "high": 319774,
+            "low": 217166,
+            "amountOk": null,
+            "dealt": 268470,
+            "drop": 251648
+          }
+        ],
+        "trial": {
+          "count": 100000,
+          "seed": 39,
+          "wins": 17633,
+          "atEnd": {
+            "n": 100000,
+            "p05": 0,
+            "median": 144667,
+            "p95": 419789,
+            "mean": 167994.28399
+          },
+          "killTicks": {
+            "n": 100000,
+            "p05": 2028,
+            "median": 2394,
+            "p95": 2614,
+            "mean": 2358.47248
+          },
+          "extraTicks": {
+            "at": 2028,
+            "serial": 3,
+            "direct": 17633,
+            "delay": {
+              "n": 82367,
+              "p05": 122,
+              "median": 391,
+              "p95": 625,
+              "mean": 401.2195175252225
+            },
+            "bins": [
+              {
+                "upper": 0,
+                "n": 17633,
+                "delay": {
+                  "n": 17633,
+                  "p05": 0,
+                  "median": 0,
+                  "p95": 0,
+                  "mean": 0
+                }
+              },
+              {
+                "upper": 50000,
+                "n": 9897,
+                "delay": {
+                  "n": 9897,
+                  "p05": 26,
+                  "median": 150,
+                  "p95": 162,
+                  "mean": 126.10851773264626
+                }
+              },
+              {
+                "upper": 150000,
+                "n": 23841,
+                "delay": {
+                  "n": 23841,
+                  "p05": 200,
+                  "median": 300,
+                  "p95": 366,
+                  "mean": 294.7282412650476
+                }
+              },
+              {
+                "upper": 300000,
+                "n": 31740,
+                "delay": {
+                  "n": 31740,
+                  "p05": 375,
+                  "median": 430,
+                  "p95": 492,
+                  "mean": 430.74127284183993
+                }
+              },
+              {
+                "upper": 500000,
+                "n": 14502,
+                "delay": {
+                  "n": 14502,
+                  "p05": 508,
+                  "median": 532,
+                  "p95": 664,
+                  "mean": 554.8134050475796
+                }
+              },
+              {
+                "upper": null,
+                "n": 2387,
+                "delay": {
+                  "n": 2387,
+                  "p05": 755,
+                  "median": 1330,
+                  "p95": 1891,
+                  "mean": 1279.8089652283202
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "两次标记按图标",
+        "why": "用首次可见蓝边与次轮上标时刻试算。第一层被瞄准框遮挡，直到 29.167 秒才完整看清。此为事后对照，真实生效时刻未确认。",
+        "config": "plans/yeming-03.json",
+        "budget": {
+          "known": 27,
+          "total": 33,
+          "min": 4026111,
+          "max": 5219604,
+          "conditional": [
+            4388099,
+            5214925
+          ],
+          "capOnly": 5236045,
+          "nonExFloor": 891861,
+          "lethal": true,
+          "otherObserved": [
+            908302,
+            2101795
+          ],
+          "otherConditional": [
+            912981,
+            1739807
+          ],
+          "ex": 4955602,
+          "other": 927847,
+          "n": 33
+        },
+        "kill": 83.567,
+        "remaining": 293472,
+        "delta": 15.933,
+        "timing": {
+          "n": 33,
+          "strict": 32,
+          "one": 33,
+          "two": 33,
+          "fitTotal": 33,
+          "fit": 32,
+          "fitOne": 33,
+          "fitTwo": 33,
+          "old": 1,
+          "oldOne": 2,
+          "oldTwo": 6
+        },
+        "amount": [
+          27,
+          27
+        ],
+        "hand": [
+          109,
+          109
+        ],
+        "fee": {
+          "idx": 10,
+          "price": 3,
+          "t": 1902,
+          "paid": 1901,
+          "ready": 1767,
+          "sale": 0,
+          "other": 1902,
+          "reason": "手填时间"
+        },
+        "simultaneous": [
+          39986,
+          5883449,
+          123134,
+          633113,
+          0,
+          26846
+        ],
+        "cleanup": {
+          "aa": 277107,
+          "ns": 16365
+        },
+        "effects": [
+          {
+            "id": "base",
+            "label": "原期望",
+            "remain": 293472,
+            "last": 2028,
+            "tailPre": 969654,
+            "tailPost": 293472,
+            "kill": 2507,
+            "substituted": 0,
+            "capped": 0,
+            "over": 17481,
+            "mika": 4955602,
+            "others": 1750926
+          },
+          {
+            "id": "front",
+            "label": "仅代前十段",
+            "remain": 258405,
+            "last": 2028,
+            "tailPre": 931336,
+            "tailPost": 258405,
+            "kill": 2472,
+            "substituted": 24,
+            "capped": 0,
+            "over": 429,
+            "mika": 4990669,
+            "others": 1750926
+          },
+          {
+            "id": "tail",
+            "label": "仅代尾击",
+            "remain": 110109,
+            "last": 2028,
+            "tailPre": 834824,
+            "tailPost": 110109,
+            "kill": 2277,
+            "substituted": 3,
+            "capped": 0,
+            "over": 309,
+            "mika": 5138965,
+            "others": 1750926
+          },
+          {
+            "id": "read",
+            "label": "代入全部可读段",
+            "remain": 51602,
+            "last": 2028,
+            "tailPre": 776317,
+            "tailPost": 51602,
+            "kill": 2160,
+            "substituted": 27,
+            "capped": 0,
+            "over": 350,
+            "mika": 5197472,
+            "others": 1750926
+          },
+          {
+            "id": "capped",
+            "label": "再限制混伤上界",
+            "remain": 64574,
+            "last": 2028,
+            "tailPre": 789289,
+            "tailPost": 64574,
+            "kill": 2187,
+            "substituted": 27,
+            "capped": 4,
+            "over": 186,
+            "mika": 5184500,
+            "others": 1750926
+          },
+          {
+            "id": "narrow",
+            "label": "再扣候选小字",
+            "remain": 78249,
+            "last": 2028,
+            "tailPre": 802964,
+            "tailPost": 78249,
+            "kill": 2238,
+            "substituted": 27,
+            "capped": 5,
+            "over": 5243,
+            "mika": 5170825,
+            "others": 1750926
+          }
+        ],
+        "outside": [
+          {
+            "type": "mark",
+            "no": 1,
+            "v0": 50.2323,
+            "t0": 28.6,
+            "h0": 6769829,
+            "v1": 50.3184,
+            "t1": 28.634,
+            "h1": 6769829,
+            "raw": null,
+            "note": "瞄准框遮住图标，首次露出短蓝边。t29.167 才清楚看到完整单盾。蓝边出现时刻仅用作候选，不等于效果开始。",
+            "when": 859,
+            "inside": true,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "akane",
+            "no": 1,
+            "v0": 54.9883,
+            "t0": 31.034,
+            "h0": 6525959,
+            "v1": 55.0209,
+            "t1": 31.067,
+            "h1": 6508205,
+            "raw": 17754,
+            "note": "蓝盾从单层变为 ×2，同窗独立减 17,754。归于茜仅按出手先后推测。",
+            "when": 932,
+            "inside": true,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 17754
+          },
+          {
+            "type": "mark",
+            "no": 2,
+            "v0": 76.67,
+            "t0": 53.8,
+            "h0": 4015529,
+            "v1": 76.691,
+            "t1": 53.834,
+            "h1": 4015529,
+            "raw": null,
+            "note": "一层蓝盾变为两层。漆弹横幅先前出现，图标未直接标明来源。",
+            "when": 1615,
+            "inside": true,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "meteor",
+            "no": 3,
+            "v0": 86.152,
+            "t0": 63.3,
+            "h0": 1762630,
+            "v1": 86.224,
+            "t1": 63.367,
+            "h1": 1510982,
+            "raw": null,
+            "note": "多字重叠。此时费用 3，尚未扣除第三发 EX。按窗口合计记上界。",
+            "when": 1900,
+            "inside": true,
+            "high": 312141,
+            "low": 211983,
+            "amountOk": null,
+            "dealt": 262062,
+            "drop": 251648
+          }
+        ],
+        "trial": {
+          "count": 100000,
+          "seed": 39,
+          "wins": 2689,
+          "atEnd": {
+            "n": 100000,
+            "p05": 38069,
+            "median": 283294,
+            "p95": 554514,
+            "mean": 294240.06031
+          },
+          "killTicks": {
+            "n": 100000,
+            "p05": 2121,
+            "median": 2490,
+            "p95": 2832,
+            "mean": 2505.5601
+          },
+          "extraTicks": {
+            "at": 2028,
+            "serial": 3,
+            "direct": 2689,
+            "delay": {
+              "n": 97311,
+              "p05": 162,
+              "median": 479,
+              "p95": 804,
+              "mean": 490.7565434534636
+            },
+            "bins": [
+              {
+                "upper": 0,
+                "n": 2689,
+                "delay": {
+                  "n": 2689,
+                  "p05": 0,
+                  "median": 0,
+                  "p95": 0,
+                  "mean": 0
+                }
+              },
+              {
+                "upper": 50000,
+                "n": 3235,
+                "delay": {
+                  "n": 3235,
+                  "p05": 2,
+                  "median": 26,
+                  "p95": 132,
+                  "mean": 49.98979907264297
+                }
+              },
+              {
+                "upper": 150000,
+                "n": 13410,
+                "delay": {
+                  "n": 13410,
+                  "p05": 153,
+                  "median": 249,
+                  "p95": 362,
+                  "mean": 257.7505592841163
+                }
+              },
+              {
+                "upper": 300000,
+                "n": 34821,
+                "delay": {
+                  "n": 34821,
+                  "p05": 362,
+                  "median": 440,
+                  "p95": 479,
+                  "mean": 423.4640016082249
+                }
+              },
+              {
+                "upper": 500000,
+                "n": 36789,
+                "delay": {
+                  "n": 36789,
+                  "p05": 479,
+                  "median": 532,
+                  "p95": 668,
+                  "mean": 555.5594063442877
+                }
+              },
+              {
+                "upper": null,
+                "n": 9056,
+                "delay": {
+                  "n": 9056,
+                  "p05": 674,
+                  "median": 812,
+                  "p95": 1901,
+                  "mean": 988.7304549469965
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "只改尾击为 125 刻",
+        "why": "前六局可取的另一组段距。支付时刻与主检验相同。",
+        "config": "plans/yeming-04.json",
+        "budget": {
+          "known": 27,
+          "total": 33,
+          "min": 4026111,
+          "max": 5219604,
+          "conditional": [
+            4388099,
+            5214925
+          ],
+          "capOnly": 5236045,
+          "nonExFloor": 891861,
+          "lethal": true,
+          "otherObserved": [
+            908302,
+            2101795
+          ],
+          "otherConditional": [
+            912981,
+            1739807
+          ],
+          "ex": 4949948,
+          "other": 929601,
+          "n": 33
+        },
+        "kill": 83.233,
+        "remaining": 270526,
+        "delta": 15.6,
+        "timing": {
+          "n": 33,
+          "strict": 33,
+          "one": 33,
+          "two": 33,
+          "fitTotal": 33,
+          "fit": 33,
+          "fitOne": 33,
+          "fitTwo": 33,
+          "old": 1,
+          "oldOne": 2,
+          "oldTwo": 6
+        },
+        "amount": [
+          27,
+          27
+        ],
+        "hand": [
+          109,
+          109
+        ],
+        "fee": {
+          "idx": 10,
+          "price": 3,
+          "t": 1902,
+          "paid": 1901,
+          "ready": 1767,
+          "sale": 0,
+          "other": 1902,
+          "reason": "手填时间"
+        },
+        "simultaneous": [
+          39986,
+          5879549,
+          124314,
+          658779,
+          0,
+          26846
+        ],
+        "cleanup": {
+          "aa": 254161,
+          "ns": 16365
+        },
+        "effects": [
+          {
+            "id": "base",
+            "label": "原期望",
+            "remain": 270526,
+            "last": 2027,
+            "tailPre": 944581,
+            "tailPost": 270526,
+            "kill": 2497,
+            "substituted": 0,
+            "capped": 0,
+            "over": 13539,
+            "mika": 4949948,
+            "others": 1779526
+          },
+          {
+            "id": "front",
+            "label": "仅代前十段",
+            "remain": 234580,
+            "last": 2027,
+            "tailPre": 905302,
+            "tailPost": 234580,
+            "kill": 2475,
+            "substituted": 24,
+            "capped": 0,
+            "over": 2410,
+            "mika": 4985894,
+            "others": 1779526
+          },
+          {
+            "id": "tail",
+            "label": "仅代尾击",
+            "remain": 82790,
+            "last": 2027,
+            "tailPre": 807505,
+            "tailPost": 82790,
+            "kill": 2267,
+            "substituted": 3,
+            "capped": 0,
+            "over": 740,
+            "mika": 5137684,
+            "others": 1779526
+          },
+          {
+            "id": "read",
+            "label": "代入全部可读段",
+            "remain": 23094,
+            "last": 2027,
+            "tailPre": 747809,
+            "tailPost": 23094,
+            "kill": 2152,
+            "substituted": 27,
+            "capped": 0,
+            "over": 1970,
+            "mika": 5197380,
+            "others": 1779526
+          },
+          {
+            "id": "capped",
+            "label": "再限制混伤上界",
+            "remain": 36014,
+            "last": 2027,
+            "tailPre": 760729,
+            "tailPost": 36014,
+            "kill": 2187,
+            "substituted": 27,
+            "capped": 4,
+            "over": 1858,
+            "mika": 5184460,
+            "others": 1779526
+          },
+          {
+            "id": "narrow",
+            "label": "再扣候选小字",
+            "remain": 49664,
+            "last": 2027,
+            "tailPre": 774379,
+            "tailPost": 49664,
+            "kill": 2195,
+            "substituted": 27,
+            "capped": 5,
+            "over": 201,
+            "mika": 5170810,
+            "others": 1779526
+          }
+        ],
+        "outside": [
+          {
+            "type": "mark",
+            "no": 1,
+            "v0": 50.2323,
+            "t0": 28.6,
+            "h0": 6769829,
+            "v1": 50.3184,
+            "t1": 28.634,
+            "h1": 6769829,
+            "raw": null,
+            "note": "瞄准框遮住图标，首次露出短蓝边。t29.167 才清楚看到完整单盾。蓝边出现时刻仅用作候选，不等于效果开始。",
+            "when": 855,
+            "inside": false,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "akane",
+            "no": 1,
+            "v0": 54.9883,
+            "t0": 31.034,
+            "h0": 6525959,
+            "v1": 55.0209,
+            "t1": 31.067,
+            "h1": 6508205,
+            "raw": 17754,
+            "note": "蓝盾从单层变为 ×2，同窗独立减 17,754。归于茜仅按出手先后推测。",
+            "when": 932,
+            "inside": true,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 17754
+          },
+          {
+            "type": "mark",
+            "no": 2,
+            "v0": 76.67,
+            "t0": 53.8,
+            "h0": 4015529,
+            "v1": 76.691,
+            "t1": 53.834,
+            "h1": 4015529,
+            "raw": null,
+            "note": "一层蓝盾变为两层。漆弹横幅先前出现，图标未直接标明来源。",
+            "when": 1605,
+            "inside": false,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "meteor",
+            "no": 3,
+            "v0": 86.152,
+            "t0": 63.3,
+            "h0": 1762630,
+            "v1": 86.224,
+            "t1": 63.367,
+            "h1": 1510982,
+            "raw": null,
+            "note": "多字重叠。此时费用 3，尚未扣除第三发 EX。按窗口合计记上界。",
+            "when": 1900,
+            "inside": true,
+            "high": 312141,
+            "low": 211983,
+            "amountOk": null,
+            "dealt": 262062,
+            "drop": 251648
+          }
+        ],
+        "trial": {
+          "count": 100000,
+          "seed": 39,
+          "wins": 3775,
+          "atEnd": {
+            "n": 100000,
+            "p05": 17120,
+            "median": 261088,
+            "p95": 531985,
+            "mean": 273142.64232
+          },
+          "killTicks": {
+            "n": 100000,
+            "p05": 2150,
+            "median": 2497,
+            "p95": 2834,
+            "mean": 2507.04887
+          },
+          "extraTicks": {
+            "at": 2027,
+            "serial": 3,
+            "direct": 3775,
+            "delay": {
+              "n": 96225,
+              "p05": 201,
+              "median": 470,
+              "p95": 813,
+              "mean": 498.88165237724087
+            },
+            "bins": [
+              {
+                "upper": 0,
+                "n": 3775,
+                "delay": {
+                  "n": 3775,
+                  "p05": 0,
+                  "median": 0,
+                  "p95": 0,
+                  "mean": 0
+                }
+              },
+              {
+                "upper": 50000,
+                "n": 4233,
+                "delay": {
+                  "n": 4233,
+                  "p05": 33,
+                  "median": 151,
+                  "p95": 168,
+                  "mean": 129.79777935270494
+                }
+              },
+              {
+                "upper": 150000,
+                "n": 15802,
+                "delay": {
+                  "n": 15802,
+                  "p05": 215,
+                  "median": 307,
+                  "p95": 370,
+                  "mean": 306.600050626503
+                }
+              },
+              {
+                "upper": 300000,
+                "n": 35908,
+                "delay": {
+                  "n": 35908,
+                  "p05": 379,
+                  "median": 445,
+                  "p95": 509,
+                  "mean": 441.49749359474214
+                }
+              },
+              {
+                "upper": 500000,
+                "n": 33155,
+                "delay": {
+                  "n": 33155,
+                  "p05": 509,
+                  "median": 548,
+                  "p95": 700,
+                  "mean": 574.9236012667773
+                }
+              },
+              {
+                "upper": null,
+                "n": 7127,
+                "delay": {
+                  "n": 7127,
+                  "p05": 756,
+                  "median": 891,
+                  "p95": 1937,
+                  "mean": 1079.791637435106
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "改回 08 等间隔",
+        "why": "相同出手比较。本对照不改变逐枪动作与练度。",
+        "config": "plans/yeming-05.json",
+        "budget": {
+          "known": 27,
+          "total": 33,
+          "min": 4026111,
+          "max": 5219604,
+          "conditional": null,
+          "capOnly": 5236045,
+          "nonExFloor": 891861,
+          "lethal": true,
+          "otherObserved": [
+            908302,
+            2101795
+          ],
+          "otherConditional": null,
+          "ex": 4337055,
+          "other": 929601,
+          "n": 32
+        },
+        "kill": 81.933,
+        "remaining": 883419,
+        "delta": 14.3,
+        "timing": {
+          "n": 33,
+          "strict": 0,
+          "one": 1,
+          "two": 5,
+          "fitTotal": 33,
+          "fit": 1,
+          "fitOne": 2,
+          "fitTwo": 6,
+          "old": 1,
+          "oldOne": 2,
+          "oldTwo": 6
+        },
+        "amount": [
+          23,
+          27
+        ],
+        "hand": [
+          109,
+          109
+        ],
+        "fee": {
+          "idx": 10,
+          "price": 3,
+          "t": 1902,
+          "paid": 1901,
+          "ready": 1767,
+          "sale": 0,
+          "other": 1902,
+          "reason": "手填时间"
+        },
+        "simultaneous": [
+          39986,
+          5266656,
+          124314,
+          658779,
+          0,
+          26846
+        ],
+        "cleanup": {
+          "mika": 668866,
+          "aa": 214553
+        },
+        "effects": [
+          {
+            "id": "base",
+            "label": "原期望",
+            "remain": 883419,
+            "last": 2030,
+            "tailPre": 883419,
+            "tailPost": 214553,
+            "kill": 2458,
+            "substituted": 0,
+            "capped": 0,
+            "over": 2261,
+            "mika": 4337055,
+            "others": 1779526
+          },
+          {
+            "id": "front",
+            "label": "仅代前十段",
+            "remain": 868148,
+            "last": 2030,
+            "tailPre": 868148,
+            "tailPost": 200578,
+            "kill": 2458,
+            "substituted": 24,
+            "capped": 0,
+            "over": 16236,
+            "mika": 4352326,
+            "others": 1779526
+          },
+          {
+            "id": "tail",
+            "label": "仅代尾击",
+            "remain": 740459,
+            "last": 2030,
+            "tailPre": 740459,
+            "tailPost": 15744,
+            "kill": 2148,
+            "substituted": 2,
+            "capped": 0,
+            "over": 456,
+            "mika": 4480015,
+            "others": 1779526
+          },
+          {
+            "id": "read",
+            "label": "代入全部可读段",
+            "remain": 703519,
+            "last": 2030,
+            "tailPre": 703519,
+            "tailPost": 0,
+            "kill": 2030,
+            "substituted": 26,
+            "capped": 0,
+            "over": 21196,
+            "mika": 4516955,
+            "others": 1779526
+          },
+          {
+            "id": "capped",
+            "label": "再限制混伤上界",
+            "remain": 760701,
+            "last": 2030,
+            "tailPre": 760701,
+            "tailPost": 35986,
+            "kill": 2187,
+            "substituted": 26,
+            "capped": 4,
+            "over": 1886,
+            "mika": 4459773,
+            "others": 1779526
+          },
+          {
+            "id": "narrow",
+            "label": "再扣候选小字",
+            "remain": 774379,
+            "last": 2030,
+            "tailPre": 774379,
+            "tailPost": 49664,
+            "kill": 2195,
+            "substituted": 26,
+            "capped": 5,
+            "over": 201,
+            "mika": 4446095,
+            "others": 1779526
+          }
+        ],
+        "outside": [
+          {
+            "type": "mark",
+            "no": 1,
+            "v0": 50.2323,
+            "t0": 28.6,
+            "h0": 6769829,
+            "v1": 50.3184,
+            "t1": 28.634,
+            "h1": 6769829,
+            "raw": null,
+            "note": "瞄准框遮住图标，首次露出短蓝边。t29.167 才清楚看到完整单盾。蓝边出现时刻仅用作候选，不等于效果开始。",
+            "when": 855,
+            "inside": false,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "akane",
+            "no": 1,
+            "v0": 54.9883,
+            "t0": 31.034,
+            "h0": 6525959,
+            "v1": 55.0209,
+            "t1": 31.067,
+            "h1": 6508205,
+            "raw": 17754,
+            "note": "蓝盾从单层变为 ×2，同窗独立减 17,754。归于茜仅按出手先后推测。",
+            "when": 932,
+            "inside": true,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 17754
+          },
+          {
+            "type": "mark",
+            "no": 2,
+            "v0": 76.67,
+            "t0": 53.8,
+            "h0": 4015529,
+            "v1": 76.691,
+            "t1": 53.834,
+            "h1": 4015529,
+            "raw": null,
+            "note": "一层蓝盾变为两层。漆弹横幅先前出现，图标未直接标明来源。",
+            "when": 1605,
+            "inside": false,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "meteor",
+            "no": 3,
+            "v0": 86.152,
+            "t0": 63.3,
+            "h0": 1762630,
+            "v1": 86.224,
+            "t1": 63.367,
+            "h1": 1510982,
+            "raw": null,
+            "note": "多字重叠。此时费用 3，尚未扣除第三发 EX。按窗口合计记上界。",
+            "when": 1900,
+            "inside": true,
+            "high": 312141,
+            "low": 211983,
+            "amountOk": null,
+            "dealt": 262062,
+            "drop": 251648
+          }
+        ],
+        "trial": {
+          "count": 100000,
+          "seed": 39,
+          "wins": 0,
+          "atEnd": {
+            "n": 100000,
+            "p05": 641369,
+            "median": 871730,
+            "p95": 1125104,
+            "mean": 882888.45276
+          },
+          "killTicks": {
+            "n": 100000,
+            "p05": 2030,
+            "median": 2458,
+            "p95": 2696,
+            "mean": 2435.79017
+          },
+          "extraTicks": {
+            "at": 2030,
+            "serial": 3,
+            "direct": 8598,
+            "delay": {
+              "n": 91402,
+              "p05": 157,
+              "median": 436,
+              "p95": 732,
+              "mean": 443.9620249009869
+            },
+            "bins": [
+              {
+                "upper": 0,
+                "n": 8598,
+                "delay": {
+                  "n": 8598,
+                  "p05": 0,
+                  "median": 0,
+                  "p95": 0,
+                  "mean": 0
+                }
+              },
+              {
+                "upper": 50000,
+                "n": 6864,
+                "delay": {
+                  "n": 6864,
+                  "p05": 24,
+                  "median": 148,
+                  "p95": 165,
+                  "mean": 127.21153846153847
+                }
+              },
+              {
+                "upper": 150000,
+                "n": 20825,
+                "delay": {
+                  "n": 20825,
+                  "p05": 198,
+                  "median": 301,
+                  "p95": 367,
+                  "mean": 299.05829531812725
+                }
+              },
+              {
+                "upper": 300000,
+                "n": 36414,
+                "delay": {
+                  "n": 36414,
+                  "p05": 373,
+                  "median": 439,
+                  "p95": 506,
+                  "mean": 434.76300324051186
+                }
+              },
+              {
+                "upper": 500000,
+                "n": 23536,
+                "delay": {
+                  "n": 23536,
+                  "p05": 506,
+                  "median": 545,
+                  "p95": 669,
+                  "mean": 564.7208531611149
+                }
+              },
+              {
+                "upper": null,
+                "n": 3763,
+                "delay": {
+                  "n": 3763,
+                  "p05": 753,
+                  "median": 960,
+                  "p95": 1909,
+                  "mean": 1157.3792187084773
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "name": "窗口内取最晚出手",
+        "why": "每一步取录像费用和牌槽都允许的最迟组合。具体分段时刻见实测伤害。",
+        "config": "plans/yeming-06.json",
+        "budget": {
+          "known": 27,
+          "total": 33,
+          "min": 4026111,
+          "max": 5219604,
+          "conditional": null,
+          "capOnly": 5236045,
+          "nonExFloor": 891861,
+          "lethal": true,
+          "otherObserved": [
+            908302,
+            2101795
+          ],
+          "otherConditional": null,
+          "ex": 4964450,
+          "other": 927892,
+          "n": 33
+        },
+        "kill": 83.233,
+        "remaining": 257733,
+        "delta": 15.6,
+        "timing": {
+          "n": 33,
+          "strict": 12,
+          "one": 27,
+          "two": 32,
+          "fitTotal": 33,
+          "fit": 32,
+          "fitOne": 33,
+          "fitTwo": 33,
+          "old": 1,
+          "oldOne": 2,
+          "oldTwo": 6
+        },
+        "amount": [
+          27,
+          27
+        ],
+        "hand": [
+          109,
+          109
+        ],
+        "fee": {
+          "idx": 10,
+          "price": 3,
+          "t": 1903,
+          "paid": 1901,
+          "ready": 1767,
+          "sale": 0,
+          "other": 1903,
+          "reason": "手填时间"
+        },
+        "simultaneous": [
+          39986,
+          5892342,
+          124314,
+          658779,
+          0,
+          26846
+        ],
+        "cleanup": {
+          "aa": 241368,
+          "ns": 16365
+        },
+        "effects": [
+          {
+            "id": "base",
+            "label": "原期望",
+            "remain": 257733,
+            "last": 2029,
+            "tailPre": 930602,
+            "tailPost": 257733,
+            "kill": 2497,
+            "substituted": 0,
+            "capped": 0,
+            "over": 25152,
+            "mika": 4964450,
+            "others": 1777817
+          },
+          {
+            "id": "front",
+            "label": "仅代前十段",
+            "remain": 219013,
+            "last": 2029,
+            "tailPre": 888292,
+            "tailPost": 219013,
+            "kill": 2467,
+            "substituted": 24,
+            "capped": 0,
+            "over": 1665,
+            "mika": 5003170,
+            "others": 1777817
+          },
+          {
+            "id": "tail",
+            "label": "仅代尾击",
+            "remain": 65948,
+            "last": 2029,
+            "tailPre": 790663,
+            "tailPost": 65948,
+            "kill": 2254,
+            "substituted": 3,
+            "capped": 0,
+            "over": 57,
+            "mika": 5156235,
+            "others": 1777817
+          },
+          {
+            "id": "read",
+            "label": "代入全部可读段",
+            "remain": 2653,
+            "last": 2029,
+            "tailPre": 727368,
+            "tailPost": 2653,
+            "kill": 2060,
+            "substituted": 27,
+            "capped": 0,
+            "over": 1524,
+            "mika": 5219530,
+            "others": 1777817
+          },
+          {
+            "id": "capped",
+            "label": "再限制混伤上界",
+            "remain": 37709,
+            "last": 2029,
+            "tailPre": 762424,
+            "tailPost": 37709,
+            "kill": 2189,
+            "substituted": 27,
+            "capped": 4,
+            "over": 5722,
+            "mika": 5184474,
+            "others": 1777817
+          },
+          {
+            "id": "narrow",
+            "label": "再扣候选小字",
+            "remain": 51373,
+            "last": 2029,
+            "tailPre": 776088,
+            "tailPost": 51373,
+            "kill": 2228,
+            "substituted": 27,
+            "capped": 5,
+            "over": 4051,
+            "mika": 5170810,
+            "others": 1777817
+          }
+        ],
+        "outside": [
+          {
+            "type": "mark",
+            "no": 1,
+            "v0": 50.2323,
+            "t0": 28.6,
+            "h0": 6769829,
+            "v1": 50.3184,
+            "t1": 28.634,
+            "h1": 6769829,
+            "raw": null,
+            "note": "瞄准框遮住图标，首次露出短蓝边。t29.167 才清楚看到完整单盾。蓝边出现时刻仅用作候选，不等于效果开始。",
+            "when": 855,
+            "inside": false,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "akane",
+            "no": 1,
+            "v0": 54.9883,
+            "t0": 31.034,
+            "h0": 6525959,
+            "v1": 55.0209,
+            "t1": 31.067,
+            "h1": 6508205,
+            "raw": 17754,
+            "note": "蓝盾从单层变为 ×2，同窗独立减 17,754。归于茜仅按出手先后推测。",
+            "when": 932,
+            "inside": true,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 17754
+          },
+          {
+            "type": "mark",
+            "no": 2,
+            "v0": 76.67,
+            "t0": 53.8,
+            "h0": 4015529,
+            "v1": 76.691,
+            "t1": 53.834,
+            "h1": 4015529,
+            "raw": null,
+            "note": "一层蓝盾变为两层。漆弹横幅先前出现，图标未直接标明来源。",
+            "when": 1605,
+            "inside": false,
+            "high": null,
+            "low": null,
+            "amountOk": null,
+            "dealt": null,
+            "drop": 0
+          },
+          {
+            "type": "meteor",
+            "no": 3,
+            "v0": 86.152,
+            "t0": 63.3,
+            "h0": 1762630,
+            "v1": 86.224,
+            "t1": 63.367,
+            "h1": 1510982,
+            "raw": null,
+            "note": "多字重叠。此时费用 3，尚未扣除第三发 EX。按窗口合计记上界。",
+            "when": 1900,
+            "inside": true,
+            "high": 312141,
+            "low": 211983,
+            "amountOk": null,
+            "dealt": 262062,
+            "drop": 251648
+          }
+        ],
+        "trial": {
+          "count": 100000,
+          "seed": 39,
+          "wins": 4698,
+          "atEnd": {
+            "n": 100000,
+            "p05": 3683,
+            "median": 246968,
+            "p95": 520380,
+            "mean": 260201.27784
+          },
+          "killTicks": {
+            "n": 100000,
+            "p05": 2060,
+            "median": 2490,
+            "p95": 2790,
+            "mean": 2492.28567
+          },
+          "extraTicks": {
+            "at": 2029,
+            "serial": 3,
+            "direct": 4698,
+            "delay": {
+              "n": 95302,
+              "p05": 199,
+              "median": 461,
+              "p95": 793,
+              "mean": 486.12376445405135
+            },
+            "bins": [
+              {
+                "upper": 0,
+                "n": 4698,
+                "delay": {
+                  "n": 4698,
+                  "p05": 0,
+                  "median": 0,
+                  "p95": 0,
+                  "mean": 0
+                }
+              },
+              {
+                "upper": 50000,
+                "n": 4745,
+                "delay": {
+                  "n": 4745,
+                  "p05": 31,
+                  "median": 153,
+                  "p95": 168,
+                  "mean": 131.71991570073763
+                }
+              },
+              {
+                "upper": 150000,
+                "n": 17048,
+                "delay": {
+                  "n": 17048,
+                  "p05": 215,
+                  "median": 307,
+                  "p95": 369,
+                  "mean": 306.1345025809479
+                }
+              },
+              {
+                "upper": 300000,
+                "n": 36582,
+                "delay": {
+                  "n": 36582,
+                  "p05": 378,
+                  "median": 444,
+                  "p95": 507,
+                  "mean": 439.7518178339074
+                }
+              },
+              {
+                "upper": 500000,
+                "n": 30739,
+                "delay": {
+                  "n": 30739,
+                  "p05": 507,
+                  "median": 546,
+                  "p95": 698,
+                  "mean": 573.3662448355509
+                }
+              },
+              {
+                "upper": null,
+                "n": 6188,
+                "delay": {
+                  "n": 6188,
+                  "p05": 754,
+                  "median": 910,
+                  "p95": 1929,
+                  "mean": 1094.5166451195862
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
