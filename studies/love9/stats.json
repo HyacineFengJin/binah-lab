@@ -1,0 +1,517 @@
+{
+ "source": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/98fc5f8a15e20e90a3ceec33aeb23195e3d6dcb9/data/en/",
+ "stats": [
+  "MaxHP",
+  "AttackPower",
+  "DefensePower",
+  "HealPower"
+ ],
+ "students": {
+  "Maki": {
+   "Id": 10007,
+   "Equipment": [
+    "Gloves",
+    "Hairpin",
+    "Watch"
+   ],
+   "AmmoCount": 45,
+   "AmmoCost": 3,
+   "StabilityPoint": 1424,
+   "CriticalDamageRate": 20000,
+   "OutdoorBattleAdaptation": 4,
+   "CriticalPoint": 245,
+   "AccuracyPoint": 98,
+   "RegenCost": 700,
+   "base": [
+    [
+     2288,
+     19840
+    ],
+    [
+     226,
+     2265
+    ],
+    [
+     81,
+     488
+    ],
+    [
+     1375,
+     4127
+    ]
+   ],
+   "weapon": [
+    [
+     574,
+     5737
+    ],
+    [
+     100,
+     996
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "weaponTerrain": "Outdoor",
+   "favor": {
+    "AttackPower": [
+     2,
+     3,
+     5,
+     6,
+     1,
+     2,
+     4
+    ],
+    "MaxHP": [
+     0,
+     0,
+     50,
+     60,
+     10,
+     16,
+     26
+    ]
+   },
+   "frames": [
+    20,
+    20,
+    40,
+    30,
+    52
+   ]
+  },
+  "Akane": {
+   "Id": 13000,
+   "Equipment": [
+    "Shoes",
+    "Hairpin",
+    "Necklace"
+   ],
+   "AmmoCount": 6,
+   "AmmoCost": 1,
+   "StabilityPoint": 980,
+   "CriticalDamageRate": 20000,
+   "OutdoorBattleAdaptation": 3,
+   "CriticalPoint": 203,
+   "AccuracyPoint": 101,
+   "RegenCost": 700,
+   "base": [
+    [
+     2208,
+     25590
+    ],
+    [
+     98,
+     983
+    ],
+    [
+     19,
+     117
+    ],
+    [
+     1425,
+     4276
+    ]
+   ],
+   "weapon": [
+    [
+     659,
+     6590
+    ],
+    [
+     39,
+     389
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "weaponTerrain": "Indoor",
+   "favor": {
+    "AttackPower": [
+     1,
+     1,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "MaxHP": [
+     0,
+     0,
+     64,
+     77,
+     13,
+     20,
+     34
+    ]
+   },
+   "frames": [
+    20,
+    20,
+    20,
+    16,
+    56
+   ]
+  },
+  "Ako": {
+   "Id": 20008,
+   "Equipment": [
+    "Gloves",
+    "Badge",
+    "Necklace"
+   ],
+   "AmmoCount": 8,
+   "AmmoCost": 1,
+   "StabilityPoint": 1086,
+   "CriticalDamageRate": 20000,
+   "OutdoorBattleAdaptation": 2,
+   "CriticalPoint": 211,
+   "AccuracyPoint": 105,
+   "RegenCost": 700,
+   "base": [
+    [
+     2124,
+     15882
+    ],
+    [
+     147,
+     1477
+    ],
+    [
+     18,
+     113
+    ],
+    [
+     1699,
+     5097
+    ]
+   ],
+   "weapon": [
+    [
+     462,
+     4622
+    ],
+    [
+     65,
+     649
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     200,
+     1997
+    ]
+   ],
+   "weaponTerrain": "Indoor",
+   "favor": {
+    "AttackPower": [
+     1,
+     2,
+     3,
+     4,
+     1,
+     1,
+     2
+    ],
+    "MaxHP": [
+     0,
+     0,
+     40,
+     48,
+     8,
+     13,
+     21
+    ]
+   }
+  },
+  "Ui": {
+   "Id": 10035,
+   "Equipment": [
+    "Gloves",
+    "Hairpin",
+    "Charm"
+   ],
+   "AmmoCount": 7,
+   "AmmoCost": 1,
+   "StabilityPoint": 1908,
+   "CriticalDamageRate": 20000,
+   "OutdoorBattleAdaptation": 4,
+   "CriticalPoint": 209,
+   "AccuracyPoint": 941,
+   "RegenCost": 700,
+   "base": [
+    [
+     2146,
+     18610
+    ],
+    [
+     238,
+     2388
+    ],
+    [
+     19,
+     114
+    ],
+    [
+     1464,
+     4392
+    ]
+   ],
+   "weapon": [
+    [
+     538,
+     5381
+    ],
+    [
+     105,
+     1049
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "weaponTerrain": "Outdoor",
+   "favor": {
+    "MaxHP": [
+     19,
+     28,
+     37,
+     47,
+     12,
+     18,
+     30
+    ],
+    "AttackPower": [
+     0,
+     0,
+     6,
+     7,
+     1,
+     2,
+     3
+    ]
+   },
+   "frames": [
+    15,
+    42,
+    40,
+    16,
+    74
+   ]
+  },
+  "Himari": {
+   "Id": 20020,
+   "Equipment": [
+    "Shoes",
+    "Hairpin",
+    "Watch"
+   ],
+   "AmmoCount": 5,
+   "AmmoCost": 1,
+   "StabilityPoint": 1201,
+   "CriticalDamageRate": 20000,
+   "OutdoorBattleAdaptation": 2,
+   "CriticalPoint": 238,
+   "AccuracyPoint": 714,
+   "RegenCost": 700,
+   "base": [
+    [
+     3271,
+     24449
+    ],
+    [
+     219,
+     2197
+    ],
+    [
+     109,
+     654
+    ],
+    [
+     1534,
+     4602
+    ]
+   ],
+   "weapon": [
+    [
+     712,
+     7116
+    ],
+    [
+     97,
+     965
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     180,
+     1803
+    ]
+   ],
+   "weaponTerrain": "Street",
+   "favor": {
+    "AttackPower": [
+     2,
+     4,
+     5,
+     6,
+     2,
+     2,
+     4
+    ],
+    "MaxHP": [
+     0,
+     0,
+     56,
+     67,
+     12,
+     18,
+     29
+    ]
+   }
+  },
+  "Mika": {
+   "Id": 10059,
+   "Equipment": [
+    "Hat",
+    "Badge",
+    "Watch"
+   ],
+   "AmmoCount": 25,
+   "AmmoCost": 5,
+   "StabilityPoint": 1376,
+   "CriticalDamageRate": 20000,
+   "OutdoorBattleAdaptation": 3,
+   "CriticalPoint": 25,
+   "AccuracyPoint": 111,
+   "RegenCost": 700,
+   "base": [
+    [
+     2461,
+     34110
+    ],
+    [
+     247,
+     2477
+    ],
+    [
+     22,
+     132
+    ],
+    [
+     1421,
+     4265
+    ]
+   ],
+   "weapon": [
+    [
+     971,
+     9709
+    ],
+    [
+     109,
+     1088
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "weaponTerrain": "Indoor",
+   "favor": {
+    "AttackPower": [
+     3,
+     4,
+     5,
+     7,
+     2,
+     3,
+     4
+    ],
+    "MaxHP": [
+     0,
+     0,
+     85,
+     102,
+     18,
+     27,
+     44
+    ]
+   },
+   "frames": [
+    20,
+    32,
+    40,
+    16,
+    66
+   ]
+  }
+ },
+ "gearT7": {
+  "Hat": {
+   "AttackPower_Coefficient": 4000,
+   "CriticalDamageRate_Base": 1800
+  },
+  "Gloves": {
+   "AttackPower_Coefficient": 3500,
+   "CriticalPoint_Base": 350,
+   "AccuracyPoint_Base": 200
+  },
+  "Shoes": {
+   "AttackPower_Coefficient": 3000,
+   "MaxHP_Coefficient": 1350
+  },
+  "Badge": {
+   "MaxHP_Base": 9500,
+   "HealEffectivenessRate_Base": 3200,
+   "MaxHP_Coefficient": 2200,
+   "DodgePoint_Base": 400
+  },
+  "Hairpin": {
+   "MaxHP_Base": 6500,
+   "OppressionResist_Coefficient": 2800
+  },
+  "Charm": {
+   "CriticalChanceResistPoint_Base": 360,
+   "CriticalDamageResistRate_Base": 2100,
+   "CriticalPoint_Base": 180
+  },
+  "Watch": {
+   "CriticalPoint_Base": 360,
+   "CriticalDamageRate_Base": 2100,
+   "MaxHP_Coefficient": 900
+  },
+  "Necklace": {
+   "HealPower_Coefficient": 3500,
+   "OppressionPower_Coefficient": 3500,
+   "AttackPower_Coefficient": 800
+  }
+ }
+}

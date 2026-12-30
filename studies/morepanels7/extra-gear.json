@@ -1,0 +1,36 @@
+{
+  "Gloves5": {
+    "id": 2004,
+    "max": {
+      "AttackPower_Coefficient": 2500,
+      "CriticalPoint_Base": 200
+    }
+  },
+  "Shoes6": {
+    "id": 3005,
+    "max": {
+      "AttackPower_Coefficient": 2500,
+      "MaxHP_Coefficient": 1200
+    }
+  },
+  "Hairpin5": {
+    "id": 6004,
+    "max": {
+      "MaxHP_Base": 3000,
+      "OppressionResist_Coefficient": 2000
+    }
+  },
+  "Hairpin6": {
+    "id": 6005,
+    "max": {
+      "MaxHP_Base": 4500,
+      "OppressionResist_Coefficient": 2400
+    }
+  },
+  "Watch1": {
+    "id": 8000,
+    "max": {
+      "CriticalPoint_Base": 80
+    }
+  }
+}

@@ -1,0 +1,7 @@
+draw_ticks,eligible_cost_only,eligible_model,kill_min_tick,kill_max_tick,third_mika_min_tick,third_mika_max_tick,left_after_mika_min,left_after_mika_max,left_at_finish_min,left_at_finish_max,mika1_buff_min,mika1_buff_max,mika2_buff_min,mika2_buff_max,mika3_buff_min,mika3_buff_max
+0,216,216,2421,2438,1919,1919,240992,283056,179062,221126,8,8,10,11,11,11
+3,216,216,2421,2438,1919,1919,240992,283056,179062,221126,8,8,10,11,11,11
+4,162,162,2421,2438,1919,1919,262445,283056,200515,221126,8,8,10,10,11,11
+5,54,54,2438,2438,1919,1919,283028,283056,221098,221126,8,8,10,10,11,11
+6,0,0,,,,,,,,,,,,,,
+9,0,0,,,,,,,,,,,,,,

@@ -1,0 +1,40 @@
+{
+  "atk": [
+    3837,
+    5565,
+    2122,
+    4863,
+    2547,
+    4407
+  ],
+  "gear": [
+    35,
+    40,
+    38,
+    35,
+    43,
+    30
+  ],
+  "support": 694,
+  "tier": 7,
+  "critBase": 239,
+  "ue2": true,
+  "himari2": true,
+  "markLv": 10,
+  "makiEx": 5,
+  "akaneNs": 7,
+  "panelStats": {
+    "uiGlove": 7,
+    "uiCharm": 7,
+    "uiPS": 7,
+    "uiNS": 10,
+    "makiGlove": 7,
+    "makiWatch": 7,
+    "himariWatch": 7,
+    "himariNS": 8,
+    "makiPS": 8,
+    "makiSS": 7,
+    "uiSS": 10,
+    "akaneSS": 4
+  }
+}

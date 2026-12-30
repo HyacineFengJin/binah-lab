@@ -1,0 +1,6 @@
+﻿run,volley,firstActive,channels,feeFirst,feeLast,lastHitFirst,lastHitLast,nextHitFirst,nextHitLast,feasibleLo,feasibleHi,robustLo,robustHi
+hestia,2,3,HC,1614,1615,1643,1644,1647,1650,30,35,31,32
+city,2,5,H,1730,1730,1760,1760,1768,1771,31,41,31,38
+city,1,4,H,1114,1115,1142,1142,1146,1148,28,34,29,31
+snow,1,5,A,934,935,969,970,980,981,35,47,37,45
+hestia,1,5,A,951,953,989,990,998,1000,37,49,40,45

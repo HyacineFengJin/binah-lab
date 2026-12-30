@@ -1,0 +1,849 @@
+{
+ "url": "https://raw.githubusercontent.com/SchaleDB/SchaleDB/98fc5f8a15e20e90a3ceec33aeb23195e3d6dcb9/",
+ "commit_utc": "2023-09-19T09:20:49Z",
+ "sha256": {
+  "data/en/students.json": "be34e25cb8bd36ed75bc15c9f055980ffab3d80fa3cf9d82f5c8f8ca95010bea",
+  "data/en/equipment.json": "5b2116c64dd97ba3eb894389294467cbc21599ecf3641d4bbe5229390ad8d12f",
+  "data/en/raids.json": "d08a3b8dda331dcbf299efdab4c6b990a20ed80c3fd1172509d892406edd11cb",
+  "data/en/enemies.json": "c533663f70e29109fc0b34e1effcac5e7dfa22f2951d72058ef575a3965611e1",
+  "data/config.json": "14cc5fa074d5ba20d0742d43f2ad0d13b6938610ae9bb74323654c608287d450",
+  "js/common.js": "7828c02ce2f8693aa061a3aa130bbab3f7771811f9903ba02931d432bf7f4808",
+  "data/common.json": "11aa1b81b4c4c0183d8e60ef9b96f79ae5b5b82c3a42d1111fd1b41ce9791fd3"
+ },
+ "season": {
+  "Season": 45,
+  "RaidId": 1,
+  "Terrain": "Outdoor",
+  "Start": 1695088800,
+  "End": 1695668400,
+  "RewardSet": 2400,
+  "RewardSetMax": 48
+ },
+ "boss": {
+  "Id": 7300600,
+  "DevName": "Binah_default_Insane",
+  "ArmorType": "HeavyArmor",
+  "MaxHP1": 7000000,
+  "DefensePower1": 5000,
+  "CriticalDamageResistRate": 8000,
+  "DamagedRatio": 10000
+ },
+ "PierceHeavy": 20000,
+ "video": "https://www.bilibili.com/video/BV1VF411S7ZT/",
+ "hit": [
+  87.472,
+  64.634,
+  1376373,
+  87.482,
+  64.667,
+  1317380,
+  58993
+ ],
+ "order": [
+  "AttackPower",
+  "MaxHP",
+  "DefensePower",
+  "HealPower"
+ ],
+ "characters": {
+  "Akane": {
+   "name": "茜",
+   "id": 13000,
+   "categories": [
+    "Shoes",
+    "Hairpin",
+    "Necklace"
+   ],
+   "base": [
+    [
+     98,
+     983
+    ],
+    [
+     2208,
+     25590
+    ],
+    [
+     19,
+     117
+    ],
+    [
+     1425,
+     4276
+    ]
+   ],
+   "weapon": [
+    [
+     39,
+     389
+    ],
+    [
+     659,
+     6590
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "bond": {
+    "AttackPower": [
+     1,
+     1,
+     2,
+     2,
+     1,
+     1,
+     1
+    ],
+    "MaxHP": [
+     0,
+     0,
+     64,
+     77,
+     13,
+     20,
+     34
+    ]
+   },
+   "level": 85,
+   "affection": 17,
+   "video_sec": 116.0,
+   "observed": [
+    1960,
+    44502,
+    102,
+    5999
+   ],
+   "stars": 5,
+   "weapon_lv": 30,
+   "gear": "771",
+   "gear_lv": [
+    55,
+    55,
+    10
+   ],
+   "skills": "5477"
+  },
+  "Mika": {
+   "name": "未花",
+   "id": 10059,
+   "categories": [
+    "Hat",
+    "Badge",
+    "Watch"
+   ],
+   "base": [
+    [
+     247,
+     2477
+    ],
+    [
+     2461,
+     34110
+    ],
+    [
+     22,
+     132
+    ],
+    [
+     1421,
+     4265
+    ]
+   ],
+   "weapon": [
+    [
+     109,
+     1088
+    ],
+    [
+     971,
+     9709
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "bond": {
+    "AttackPower": [
+     3,
+     4,
+     5,
+     7,
+     2,
+     3,
+     4
+    ],
+    "MaxHP": [
+     0,
+     0,
+     85,
+     102,
+     18,
+     27,
+     44
+    ]
+   },
+   "level": 85,
+   "affection": 50,
+   "video_sec": 108.5,
+   "StabilityPoint": 1376,
+   "CriticalDamageRate": 20000,
+   "OutdoorBattleAdaptation": 3,
+   "weapon_adaptation": "Indoor"
+  },
+  "Ui": {
+   "name": "忧",
+   "id": 10035,
+   "categories": [
+    "Gloves",
+    "Hairpin",
+    "Charm"
+   ],
+   "base": [
+    [
+     238,
+     2388
+    ],
+    [
+     2146,
+     18610
+    ],
+    [
+     19,
+     114
+    ],
+    [
+     1464,
+     4392
+    ]
+   ],
+   "weapon": [
+    [
+     105,
+     1049
+    ],
+    [
+     538,
+     5381
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "bond": {
+    "MaxHP": [
+     19,
+     28,
+     37,
+     47,
+     12,
+     18,
+     30
+    ],
+    "AttackPower": [
+     0,
+     0,
+     6,
+     7,
+     1,
+     2,
+     3
+    ]
+   },
+   "level": 85,
+   "affection": 17,
+   "video_sec": 117.5,
+   "observed": [
+    3456,
+    25045,
+    100,
+    4639
+   ],
+   "stars": 3,
+   "weapon_lv": 0,
+   "gear": "774",
+   "gear_lv": [
+    55,
+    55,
+    40
+   ],
+   "skills": "5744"
+  },
+  "Maki": {
+   "name": "真纪",
+   "id": 10007,
+   "categories": [
+    "Gloves",
+    "Hairpin",
+    "Watch"
+   ],
+   "base": [
+    [
+     226,
+     2265
+    ],
+    [
+     2288,
+     19840
+    ],
+    [
+     81,
+     488
+    ],
+    [
+     1375,
+     4127
+    ]
+   ],
+   "weapon": [
+    [
+     100,
+     996
+    ],
+    [
+     574,
+     5737
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "bond": {
+    "AttackPower": [
+     2,
+     3,
+     5,
+     6,
+     1,
+     2,
+     4
+    ],
+    "MaxHP": [
+     0,
+     0,
+     50,
+     60,
+     10,
+     16,
+     26
+    ]
+   },
+   "level": 85,
+   "affection": 16,
+   "video_sec": 118.0,
+   "observed": [
+    4847,
+    36116,
+    426,
+    5361
+   ],
+   "stars": 5,
+   "weapon_lv": 50,
+   "gear": "777",
+   "gear_lv": [
+    55,
+    55,
+    55
+   ],
+   "skills": "3MMM"
+  },
+  "Ako": {
+   "name": "亚子",
+   "id": 20008,
+   "categories": [
+    "Gloves",
+    "Badge",
+    "Necklace"
+   ],
+   "base": [
+    [
+     147,
+     1477
+    ],
+    [
+     2124,
+     15882
+    ],
+    [
+     18,
+     113
+    ],
+    [
+     1699,
+     5097
+    ]
+   ],
+   "weapon": [
+    [
+     65,
+     649
+    ],
+    [
+     462,
+     4622
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     200,
+     1997
+    ]
+   ],
+   "bond": {
+    "AttackPower": [
+     1,
+     2,
+     3,
+     4,
+     1,
+     1,
+     2
+    ],
+    "MaxHP": [
+     0,
+     0,
+     40,
+     48,
+     8,
+     13,
+     21
+    ]
+   },
+   "level": 85,
+   "affection": 18,
+   "video_sec": 119.0,
+   "observed": [
+    3189,
+    36785,
+    99,
+    9918
+   ],
+   "stars": 5,
+   "weapon_lv": 30,
+   "gear": "777",
+   "gear_lv": [
+    55,
+    55,
+    55
+   ],
+   "skills": "5M9M"
+  },
+  "Himari": {
+   "name": "日鞠",
+   "id": 20020,
+   "categories": [
+    "Shoes",
+    "Hairpin",
+    "Watch"
+   ],
+   "base": [
+    [
+     219,
+     2197
+    ],
+    [
+     3271,
+     24449
+    ],
+    [
+     109,
+     654
+    ],
+    [
+     1534,
+     4602
+    ]
+   ],
+   "weapon": [
+    [
+     97,
+     965
+    ],
+    [
+     712,
+     7116
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     180,
+     1803
+    ]
+   ],
+   "bond": {
+    "AttackPower": [
+     2,
+     4,
+     5,
+     6,
+     2,
+     2,
+     4
+    ],
+    "MaxHP": [
+     0,
+     0,
+     56,
+     67,
+     12,
+     18,
+     29
+    ]
+   },
+   "level": 85,
+   "affection": 14,
+   "video_sec": 120.0,
+   "observed": [
+    4407,
+    47328,
+    571,
+    6797
+   ],
+   "stars": 5,
+   "weapon_lv": 40,
+   "gear": "777",
+   "gear_lv": [
+    55,
+    55,
+    55
+   ],
+   "skills": "54MM"
+  }
+ },
+ "gear": {
+  "Hat7": {
+   "id": 1006,
+   "global": true,
+   "max": {
+    "AttackPower_Coefficient": 4000,
+    "CriticalDamageRate_Base": 1800
+   }
+  },
+  "Hat8": {
+   "id": 1007,
+   "global": false,
+   "max": {
+    "AttackPower_Coefficient": 4500,
+    "CriticalDamageRate_Base": 2000
+   }
+  },
+  "Gloves7": {
+   "id": 2006,
+   "global": true,
+   "max": {
+    "AttackPower_Coefficient": 3500,
+    "CriticalPoint_Base": 350,
+    "AccuracyPoint_Base": 200
+   }
+  },
+  "Shoes7": {
+   "id": 3006,
+   "global": true,
+   "max": {
+    "AttackPower_Coefficient": 3000,
+    "MaxHP_Coefficient": 1350
+   }
+  },
+  "Badge7": {
+   "id": 5006,
+   "global": true,
+   "max": {
+    "MaxHP_Base": 9500,
+    "HealEffectivenessRate_Base": 3200,
+    "MaxHP_Coefficient": 2200,
+    "DodgePoint_Base": 400
+   }
+  },
+  "Hairpin7": {
+   "id": 6006,
+   "global": true,
+   "max": {
+    "MaxHP_Base": 6500,
+    "OppressionResist_Coefficient": 2800
+   }
+  },
+  "Charm1": {
+   "id": 7000,
+   "global": true,
+   "max": {
+    "CriticalChanceResistPoint_Base": 80
+   }
+  },
+  "Charm2": {
+   "id": 7001,
+   "global": true,
+   "max": {
+    "CriticalChanceResistPoint_Base": 130
+   }
+  },
+  "Charm3": {
+   "id": 7002,
+   "global": true,
+   "max": {
+    "CriticalChanceResistPoint_Base": 180
+   }
+  },
+  "Charm4": {
+   "id": 7003,
+   "global": true,
+   "max": {
+    "CriticalChanceResistPoint_Base": 250,
+    "CriticalDamageResistRate_Base": 1000
+   }
+  },
+  "Charm5": {
+   "id": 7004,
+   "global": true,
+   "max": {
+    "CriticalChanceResistPoint_Base": 280,
+    "CriticalDamageResistRate_Base": 1500,
+    "CriticalPoint_Base": 120
+   }
+  },
+  "Charm6": {
+   "id": 7005,
+   "global": true,
+   "max": {
+    "CriticalChanceResistPoint_Base": 320,
+    "CriticalDamageResistRate_Base": 1800,
+    "CriticalPoint_Base": 150
+   }
+  },
+  "Charm7": {
+   "id": 7006,
+   "global": true,
+   "max": {
+    "CriticalChanceResistPoint_Base": 360,
+    "CriticalDamageResistRate_Base": 2100,
+    "CriticalPoint_Base": 180
+   }
+  },
+  "Watch7": {
+   "id": 8006,
+   "global": true,
+   "max": {
+    "CriticalPoint_Base": 360,
+    "CriticalDamageRate_Base": 2100,
+    "MaxHP_Coefficient": 900
+   }
+  },
+  "Necklace1": {
+   "id": 9000,
+   "global": true,
+   "max": {
+    "HealPower_Coefficient": 800,
+    "OppressionPower_Coefficient": 800
+   },
+   "min": {
+    "HealPower_Coefficient": 500,
+    "OppressionPower_Coefficient": 500
+   }
+  },
+  "Necklace2": {
+   "id": 9001,
+   "global": true,
+   "max": {
+    "HealPower_Coefficient": 1300,
+    "OppressionPower_Coefficient": 1300
+   }
+  },
+  "Necklace3": {
+   "id": 9002,
+   "global": true,
+   "max": {
+    "HealPower_Coefficient": 1800,
+    "OppressionPower_Coefficient": 1800
+   }
+  },
+  "Necklace4": {
+   "id": 9003,
+   "global": true,
+   "max": {
+    "HealPower_Coefficient": 2500,
+    "OppressionPower_Coefficient": 2500
+   }
+  },
+  "Necklace5": {
+   "id": 9004,
+   "global": true,
+   "max": {
+    "HealPower_Coefficient": 2800,
+    "OppressionPower_Coefficient": 2800,
+    "AttackPower_Coefficient": 400
+   }
+  },
+  "Necklace6": {
+   "id": 9005,
+   "global": true,
+   "max": {
+    "HealPower_Coefficient": 3200,
+    "OppressionPower_Coefficient": 3200,
+    "AttackPower_Coefficient": 600
+   }
+  },
+  "Necklace7": {
+   "id": 9006,
+   "global": true,
+   "max": {
+    "HealPower_Coefficient": 3500,
+    "OppressionPower_Coefficient": 3500,
+    "AttackPower_Coefficient": 800
+   }
+  }
+ },
+ "effects": {
+  "MikaEX": 154036,
+  "MikaHits": [
+   500,
+   500,
+   500,
+   500,
+   500,
+   500,
+   500,
+   500,
+   500,
+   500,
+   5000
+  ],
+  "MikaAttack": [
+   1400,
+   1470,
+   1540,
+   1820,
+   1890,
+   1960,
+   2240,
+   2310,
+   2380,
+   2660
+  ],
+  "MikaPierce": [
+   2600,
+   2730,
+   2860,
+   3380,
+   3510,
+   3640,
+   4160,
+   4290,
+   4420,
+   4940
+  ],
+  "MikaRatio": [
+   1277,
+   1341,
+   1405,
+   1660,
+   1724,
+   1788,
+   2043,
+   2107,
+   2171,
+   2426
+  ],
+  "AkaneEX": -3775,
+  "MakiNS": -3489,
+  "HimariEX": 10503,
+  "AkoEX": 7336,
+  "AkoSS": 1732,
+  "DefaultStabilityRate": 2000,
+  "BinahInsanePassive01_StabilityRate_Coefficient": -5000,
+  "UiEX": 1613
+ },
+ "alternates": {
+  "Akane (Bunny)": {
+   "id": 20019,
+   "base": [
+    13000
+   ],
+   "global_open": true,
+   "bond": {
+    "AttackPower": [
+     3,
+     4,
+     6,
+     7,
+     2,
+     3,
+     5
+    ],
+    "MaxHP": [
+     0,
+     0,
+     37,
+     45,
+     8,
+     12,
+     20
+    ]
+   }
+  },
+  "Ui (Swimsuit)": {
+   "id": 10073,
+   "base": [
+    10035
+   ],
+   "global_open": false,
+   "bond": {
+    "AttackPower": [
+     3,
+     4,
+     5,
+     6,
+     2,
+     2,
+     4
+    ],
+    "MaxHP": [
+     0,
+     0,
+     44,
+     53,
+     9,
+     13,
+     22
+    ]
+   }
+  }
+ },
+ "region1": {
+  "name": "Global",
+  "studentlevel_max": 85,
+  "weaponlevel_max": 50,
+  "bondlevel_max": 50,
+  "gear1_max": 7,
+  "gear2_max": 7,
+  "gear3_max": 7,
+  "campaign_max": 21,
+  "event_701_max": 10,
+  "event_701_challenge_max": 4,
+  "commission_max": 12,
+  "bounty_max": 9,
+  "schooldungeon_max": 4
+ }
+}

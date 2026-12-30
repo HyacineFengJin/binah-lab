@@ -1,6 +1,6 @@
 # Binah Lab
 
-[在线计算器](https://ba.littleica.com) · [离线单文件](BinahLab09.html) · [实战逐段复核](逐段核对.md) · [单击拆解](单击拆解.csv) · [全队差额](分段差额.csv)
+[在线计算器](https://ba.littleica.com) · [离线单文件](BinahLab09.html) · [实战逐段复核](逐段核对.md) · [计算与读数档案](studies/README.md) · [单击拆解](单击拆解.csv) · [全队差额](分段差额.csv)
 
 一款研究《蔚蓝档案》历史版本比纳 INS 的非官方工具。输入六人编队、练度和起手牌，可以重放技能轴、搜索整场出牌顺序、比较剩余 HP 与补刀时间。网页在浏览器本地计算，导入方案无需上传。下载 HTML 后双击即可离线使用。
 
@@ -21,6 +21,8 @@ Python 3.9+ 和 Node.js 20+ 即可，无需安装运行依赖。
 python3 build.py
 node verify.cjs
 node verify9.cjs --artifacts
+node verify7.cjs --artifacts
+python3 -B studies/check_snapshots.py
 node cli.cjs field replay
 node cli.cjs yeming replay
 ```

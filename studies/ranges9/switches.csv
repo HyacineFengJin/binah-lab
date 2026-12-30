@@ -1,0 +1,14 @@
+﻿run,gear,volley,main,mixIfLanded,directOnly,halfStat
+city,888,1,H1–4 N11/12,H4 N11/12,H1–4 N6–12,H1–4 N1–12
+city,888,2,H5,H5,H5,H5
+city,888,3,AMHFWN,AMHFWN,AMHFWN,AMHFWN
+city,888,4,AMHFN,AMHFN,AMHFN,AMHFN
+hestia,777,1,A4/5,A5,A4–6,A4/5
+hestia,777,2,H3 C3,H3 C3,H1–3 C1–3,H3 C3
+hestia,777,3,AMHC,AMHC,AMHC,AMHC
+snow,777,1,A5,A5,A5,A5
+snow,777,2,H2 C2,H2 C2,H1/2 C1/2,H2 C2
+snow,777,3,AMHC,AMHC,无对应金额,AMHC
+snow,877,1,A5,A5,A5,A5
+snow,877,2,H2 C2,H2 C2,H1/2 C1/2,H2 C2
+snow,877,3,AMHC,AMHC,无对应金额,AMHC

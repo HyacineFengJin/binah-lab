@@ -1,0 +1,20 @@
+{
+ "source": {
+  "model.js": "ea0fb76b67082b6b35454e4e1adeaac5e6af39ef8015902ecbcf75868e97b539",
+  "evidence.js": "1cfdc7c78fe8fd320f492d0749915a5b56b316e46a418ed688df1eeddf294861"
+ },
+ "score": [
+  {
+   "n": 117,
+   "yes": 117
+  },
+  {
+   "n": 48,
+   "yes": 48
+  },
+  {
+   "n": 68,
+   "yes": 68
+  }
+ ]
+}
