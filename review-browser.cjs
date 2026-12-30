@@ -92,6 +92,8 @@ fs.mkdirSync(out, { recursive: true })
           A.equal(await get('#scopeBody .diff9').count(),clips.length*3+1)
           if(id==='field'){
             await save('late')
+            A.match(await text('#ceiling9'),/45,478/)
+            A.match(await text('#ceiling9'),/1,026,057/)
             await download('#ledgerCsv','ledger',10)
           }
           if(id==='yeming'){

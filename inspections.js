@@ -331,3 +331,14 @@ function explainHit9(q, o, list){
  }))+
  '<p>分位范围另按可能的先后顺序和向下取整计算。50 约在浮动中间，100 接近当前面板能打出的上限。金额超界、未分离或没有模型落点的段留空。击杀行按飘字比较，实际扣掉的血量可能更少。</p><p>最后一列每次只代入一段实读原伤，其他段随新的血量重算，显示录像结束时的模拟余血。固定行动日历，逐行独立检验，不能直接相加。出手顺序不符、动态转场或该段还未结算时留空。</p></details>'
 }
+
+function ceiling9(o,list){
+ const g=secondTailBound9(L,LIVE,o,list)
+ if(!g)return ''
+ const z=list.find(d=>d.serial===2).hits[10]
+ const verdict=!g.compatible?'当前参数无法同时达到第二发尾击原伤和录像用时。':g.cap<g.target?'即便时限容许，当前面板仍打不出这个窗口的金额。':'只看这两项，当前参数仍有可能。'
+ return '<section id="ceiling9" class="highlight9"><h3>第二发尾击够高，还来得及清场吗</h3><p><b>'+verdict+'</b> '+link9(z[3],'实读尾击 '+fmt(g.target))+'。如果从窗口开始的 '+fmt(g.h0)+' HP 起算，这击最高 '+fmt(g.cap)+'。下方再放宽一次，暂时不限制第二发尾击前的血量。</p>'+
+ grid9([['打出实读值至少要',g.need===null?'超出满血':fmt(g.need)+' HP'],['按时清场最多容许',fmt(g.limit)+' HP'],['兼顾时限时的伤害上限',fmt(g.bound)],['满足实读后最少剩血',g.remaining===null?'无解':fmt(g.remaining)]])+
+ '<p>把第二发尾击前的剩血当成一个未知数。血越多，未花这一击越高，后面也越难收掉。让从 '+jump(g.at,sec9(g.at/30))+' 到 '+sec9(g.T/30)+' 秒的 '+g.events+' 个伤害事件全部命中、暴击并取上限，未花每段随剩血重算。'+
+ (g.compatible?'两段范围有交集，只说明这项检验没有排除当前参数。':'两个条件不能同时成立。')+'固定本次行动、增益和转场时刻，未检验前半场能否走到相应血量。</p></section>'
+}

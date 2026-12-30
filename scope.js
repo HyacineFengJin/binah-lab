@@ -370,7 +370,7 @@ function late9(o, info, list) {
       '，相差 ' +
       delta(a.before[1] - o.totals[1]) +
       '。这里包括普攻、自动技能和 EX。</p>'
-  html += factorLayout9() + ledger9(o, list) + attribution9(o, list) + budget9(o, list)
+  html += ceiling9(o,list) + factorLayout9() + ledger9(o, list) + attribution9(o, list) + budget9(o, list)
   if (best && a.h)
     html +=
       '<p>只把 ' +

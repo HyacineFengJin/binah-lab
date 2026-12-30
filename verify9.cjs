@@ -43,6 +43,10 @@ for (const [id, [t, h]] of Object.entries(old)) {
   A.deepEqual([b.kill, e.h], [t, h], id)
   A.equal(totals(Object.values(e.cleanup)), e.h)
 }
+const joint = config => M.secondTailBound9(L,L.compile(config),O.field,R.bursts.filter(d=>d.run==='field'))
+const ceiling = joint(L.defaults('field'))
+A.deepEqual([ceiling.need,ceiling.limit,ceiling.cap,ceiling.bound,ceiling.remaining,ceiling.compatible],[3499889,3438147,998789,1026057,45478,false])
+A.equal(joint({...L.defaults('field'),hp:6900000}), null)
 const oldField = L.compile(L.defaults('field')),
   end = M.endAudit(L, oldField, O.field)
 A.deepEqual(

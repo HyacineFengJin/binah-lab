@@ -4499,6 +4499,39 @@ function onlyThisHit9(L,b,o,clips,q,row){
 }
 if(typeof module!=='undefined'&&module.exports)Object.assign(module.exports,{onlyThisHit9})
 
+// Necessary conditions for the second tail amount and a clear by the
+// observed deadline. The incoming HP is free, so no prefix fit is needed.
+// At maximal damage, each residual HP function is monotone on integer HP.
+// First find the HP required by the raw amount, then the largest HP the
+// entire remaining schedule could clear. Intersecting is necessary only.
+function secondTailBound9(L,b,o,clips) {
+ if(!clips?.length||!o||b.p.hp!==7000000||b.p.phaseMode!=='fixed'||b.p.limit<L.f(o.duration))return null
+ const c=L.defaults(b.p.id), ops=L.parse(c)
+ const d=clips.find(d=>d.run===b.p.id&&d.serial===2)
+ const tail=b.groups[1]
+ if(!tail||c.team!==b.p.team||c.terrain!==b.p.terrain||!d)return null
+ if(!ops.slice(0,ops.findLastIndex(e=>e.x===1)+1).every((e,i)=>b.ops[i]?.x===e.x&&b.ops[i].target===e.target))return null
+ const target=d.hits[10][6],h0=d.hits[10][2],H=b.p.hp,T=L.f(o.duration)
+ if(!Number.isInteger(target)||target<=0||h0>H)return null
+ const at=b.events.findIndex(e=>e.kind==='mika'&&e.group===tail.cast&&e.part===11)
+ if(at<0||b.events[at].t>T)return null
+ const costs=b.events.slice(at).filter(e=>e.scale&&e.t<=T).map(e=>({base:e.base*(e.scale+e.bonus*e.segments)*e.cm,byHP:e.kind==='mika'}))
+ if(!costs.length||costs.some(e=>!Number.isFinite(e.base)||e.base<0||(e.byHP&&e.base>=H)))return null
+ const raw=(e,h)=>Math.floor(e.base*(e.byHP?1+h/H:1)+1e-7)
+ const first=h=>raw(costs[0],h)
+ const after=h=>costs.reduce((hp,e)=>Math.max(0,hp-raw(e,hp)),h)
+ const lastTrue=f=>{
+  let lo=0,hi=H+1
+  while(hi>lo+1){let m=Math.floor((lo+hi)/2);if(f(m))lo=m;else hi=m}
+  return lo
+ }
+ const need=first(H)<target?null:first(1)>=target?1:lastTrue(h=>first(h)<target)+1
+ const limit=lastTrue(h=>after(h)===0)
+ const bound=limit?first(limit):0
+ return {target,h0,at:b.events[at].t,T,need,limit,bound,cap:first(h0),remaining:need===null?null:after(need),events:costs.length,compatible:need!==null&&need<=limit}
+}
+if(typeof module!=='undefined'&&module.exports)Object.assign(module.exports,{secondTailBound9})
+
 // All scenarios are ordinary inputs. The model does not receive expected HP.
 function individual9(L, id) {
   const r = L.defaults(id),
@@ -5163,6 +5196,17 @@ function explainHit9(q, o, list){
    return row
  }))+
  '<p>分位范围另按可能的先后顺序和向下取整计算。50 约在浮动中间，100 接近当前面板能打出的上限。金额超界、未分离或没有模型落点的段留空。击杀行按飘字比较，实际扣掉的血量可能更少。</p><p>最后一列每次只代入一段实读原伤，其他段随新的血量重算，显示录像结束时的模拟余血。固定行动日历，逐行独立检验，不能直接相加。出手顺序不符、动态转场或该段还未结算时留空。</p></details>'
+}
+
+function ceiling9(o,list){
+ const g=secondTailBound9(L,LIVE,o,list)
+ if(!g)return ''
+ const z=list.find(d=>d.serial===2).hits[10]
+ const verdict=!g.compatible?'当前参数无法同时达到第二发尾击原伤和录像用时。':g.cap<g.target?'即便时限容许，当前面板仍打不出这个窗口的金额。':'只看这两项，当前参数仍有可能。'
+ return '<section id="ceiling9" class="highlight9"><h3>第二发尾击够高，还来得及清场吗</h3><p><b>'+verdict+'</b> '+link9(z[3],'实读尾击 '+fmt(g.target))+'。如果从窗口开始的 '+fmt(g.h0)+' HP 起算，这击最高 '+fmt(g.cap)+'。下方再放宽一次，暂时不限制第二发尾击前的血量。</p>'+
+ grid9([['打出实读值至少要',g.need===null?'超出满血':fmt(g.need)+' HP'],['按时清场最多容许',fmt(g.limit)+' HP'],['兼顾时限时的伤害上限',fmt(g.bound)],['满足实读后最少剩血',g.remaining===null?'无解':fmt(g.remaining)]])+
+ '<p>把第二发尾击前的剩血当成一个未知数。血越多，未花这一击越高，后面也越难收掉。让从 '+jump(g.at,sec9(g.at/30))+' 到 '+sec9(g.T/30)+' 秒的 '+g.events+' 个伤害事件全部命中、暴击并取上限，未花每段随剩血重算。'+
+ (g.compatible?'两段范围有交集，只说明这项检验没有排除当前参数。':'两个条件不能同时成立。')+'固定本次行动、增益和转场时刻，未检验前半场能否走到相应血量。</p></section>'
 }
 
 // The reference grid is read-only. No labels are sent to the planning worker.
@@ -6015,7 +6059,7 @@ function late9(o, info, list) {
       '，相差 ' +
       delta(a.before[1] - o.totals[1]) +
       '。这里包括普攻、自动技能和 EX。</p>'
-  html += factorLayout9() + ledger9(o, list) + attribution9(o, list) + budget9(o, list)
+  html += ceiling9(o,list) + factorLayout9() + ledger9(o, list) + attribution9(o, list) + budget9(o, list)
   if (best && a.h)
     html +=
       '<p>只把 ' +

@@ -658,3 +658,36 @@ function onlyThisHit9(L,b,o,clips,q,row){
  return single?.substituted===1?single:null
 }
 if(typeof module!=='undefined'&&module.exports)Object.assign(module.exports,{onlyThisHit9})
+
+// Necessary conditions for the second tail amount and a clear by the
+// observed deadline. The incoming HP is free, so no prefix fit is needed.
+// At maximal damage, each residual HP function is monotone on integer HP.
+// First find the HP required by the raw amount, then the largest HP the
+// entire remaining schedule could clear. Intersecting is necessary only.
+function secondTailBound9(L,b,o,clips) {
+ if(!clips?.length||!o||b.p.hp!==7000000||b.p.phaseMode!=='fixed'||b.p.limit<L.f(o.duration))return null
+ const c=L.defaults(b.p.id), ops=L.parse(c)
+ const d=clips.find(d=>d.run===b.p.id&&d.serial===2)
+ const tail=b.groups[1]
+ if(!tail||c.team!==b.p.team||c.terrain!==b.p.terrain||!d)return null
+ if(!ops.slice(0,ops.findLastIndex(e=>e.x===1)+1).every((e,i)=>b.ops[i]?.x===e.x&&b.ops[i].target===e.target))return null
+ const target=d.hits[10][6],h0=d.hits[10][2],H=b.p.hp,T=L.f(o.duration)
+ if(!Number.isInteger(target)||target<=0||h0>H)return null
+ const at=b.events.findIndex(e=>e.kind==='mika'&&e.group===tail.cast&&e.part===11)
+ if(at<0||b.events[at].t>T)return null
+ const costs=b.events.slice(at).filter(e=>e.scale&&e.t<=T).map(e=>({base:e.base*(e.scale+e.bonus*e.segments)*e.cm,byHP:e.kind==='mika'}))
+ if(!costs.length||costs.some(e=>!Number.isFinite(e.base)||e.base<0||(e.byHP&&e.base>=H)))return null
+ const raw=(e,h)=>Math.floor(e.base*(e.byHP?1+h/H:1)+1e-7)
+ const first=h=>raw(costs[0],h)
+ const after=h=>costs.reduce((hp,e)=>Math.max(0,hp-raw(e,hp)),h)
+ const lastTrue=f=>{
+  let lo=0,hi=H+1
+  while(hi>lo+1){let m=Math.floor((lo+hi)/2);if(f(m))lo=m;else hi=m}
+  return lo
+ }
+ const need=first(H)<target?null:first(1)>=target?1:lastTrue(h=>first(h)<target)+1
+ const limit=lastTrue(h=>after(h)===0)
+ const bound=limit?first(limit):0
+ return {target,h0,at:b.events[at].t,T,need,limit,bound,cap:first(h0),remaining:need===null?null:after(need),events:costs.length,compatible:need!==null&&need<=limit}
+}
+if(typeof module!=='undefined'&&module.exports)Object.assign(module.exports,{secondTailBound9})
