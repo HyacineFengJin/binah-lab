@@ -9,3 +9,6 @@ ui-checks/
 .env.*
 .DS_Store
 *.log
+studio/avatars/previews/
+studio/poster/previews/
+pages.zip

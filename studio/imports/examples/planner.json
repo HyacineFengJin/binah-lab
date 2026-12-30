@@ -1,0 +1,18 @@
+{
+  "exportVersion": 2,
+  "characters": [
+    {
+      "id": "10059",
+      "name": "Mika",
+      "current": {
+        "level": "85", "star": 5, "ue": 2, "ue_level": "40", "bond": "25",
+        "ex": "5", "basic": "10", "passive": "9", "sub": "7",
+        "gear1": "7", "gear2": "8", "gear3": "7", "bond_gear": "0",
+        "book_hp": "0", "book_atk": "0", "book_heal": "0"
+      },
+      "target": {"level": "90", "star": 5, "ue": 3, "ue_level": "50"},
+      "eleph": {"unlocked": true}
+    },
+    {"id": "10007", "eleph": {"unlocked": false}}
+  ]
+}

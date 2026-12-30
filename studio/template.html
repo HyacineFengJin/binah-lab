@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f3f6fb">
+<meta name="description" content="导入蔚蓝档案学生练度，选择总力战关卡，编辑六人技能轴，检查回费、技能覆盖与逐段伤害，自动搜索可行方案。所有计算在设备上完成。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%23265ff2'/%3E%3Cpath fill='white' d='M8 36 23 9h5L17 36zM22 36l8-20 10 20H32l-2-6z'/%3E%3Cpath stroke='%235ee3ff' fill='none' stroke-width='2.5' d='M9 25 39 14'/%3E%3C/svg%3E">
+<title>BA 排轴器 · 蔚蓝档案技能时间轴</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<a href="#workspace" class="skip-link">跳到排轴区</a>
+<header id="header"></header>
+<main id="workspace" tabindex="-1">
+  <section id="titlebar" aria-label="当前方案"></section>
+  <div class="layout">
+    <section class="panel" id="squad" aria-label="学生编队"></section>
+    <section class="panel" id="stage" aria-label="首领与关卡"></section>
+    <section class="panel" id="sim" aria-label="战斗模拟"></section>
+    <section class="panel" id="sequence" aria-label="技能顺序"></section>
+  </div>
+  <div id="footer"></div>
+</main>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="modal" aria-labelledby="modal-title"></dialog>
+<div id="hint" role="tooltip" hidden></div>
+<noscript>请启用浏览器的 JavaScript，才能在本机计算技能时间和伤害。</noscript>
+<script id="core">/*CORE*/</script>
+<script>
+/*ADDONS*/
+;(function(){
+'use strict'
+/*UI*/
+})()
+</script>
+</body>
+</html>

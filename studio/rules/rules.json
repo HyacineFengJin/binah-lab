@@ -1,0 +1,7587 @@
+{
+  "10000": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "指定一名敌人，爆炸还会波及其周围。",
+    "source": "https://schaledb.com/student/10000"
+  },
+  "10001": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "持续治疗",
+        "kind": "other",
+        "duration": 20.0,
+        "lag": 1.9333333333333333,
+        "period": 1.0,
+        "recipient": "self"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10001"
+  },
+  "10002": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "exLevel"
+    ],
+    "note": "直线穿透。后续目标的伤害递减。",
+    "source": "https://schaledb.com/student/10002"
+  },
+  "10003": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "召唤上限时长",
+        "kind": "other",
+        "duration": 30.0
+      }
+    ],
+    "fee": {
+      "bonus": 1861,
+      "bonusByLevel": [
+        980,
+        1029,
+        1078,
+        1273,
+        1322,
+        1371,
+        1567,
+        1616,
+        1665,
+        1861
+      ],
+      "bonusSkill": "ss",
+      "duration": 5.0
+    },
+    "costTags": [
+      "timedRegen"
+    ],
+    "note": "施放后自己回费加快 5 秒。触发帧未确认，佩洛洛可提前退场。",
+    "source": "https://schaledb.com/student/10003"
+  },
+  "10004": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "扇形范围。",
+    "source": "https://schaledb.com/student/10004"
+  },
+  "10005": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "扇形逐段击退，EX 3 级起每次命中可眩晕。单段时长不等于全程控制时间。",
+    "source": "https://schaledb.com/student/10005"
+  },
+  "10006": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "锁定一名敌人射击 3 次，还会波及目标后方。",
+    "source": "https://schaledb.com/student/10006"
+  },
+  "10007": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "自身加攻",
+        "kind": "atk",
+        "duration": 30.0,
+        "lag": 1.2333333333333334,
+        "recipient": "self",
+        "group": "ex2",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          41.94,
+          41.94,
+          48.23,
+          48.23,
+          54.52
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "EX 加攻只给自己。每 25 秒的普通技能另有 15 秒减防，不随 EX 触发。",
+    "source": "https://schaledb.com/student/10007"
+  },
+  "10008": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10008"
+  },
+  "10009": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 21.0,
+        "lag": 2.066666666666667,
+        "recipient": "self",
+        "group": "ex24",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          0.0,
+          0.0,
+          38.49,
+          38.49,
+          38.49
+        ],
+        "durationByLevel": [
+          0,
+          0,
+          21.0,
+          21.0,
+          21.0
+        ],
+        "minEx": 3
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "self",
+        "lag": 2.066666666666667
+      }
+    ],
+    "note": "治疗自己。EX 3 级起提高攻速。",
+    "source": "https://schaledb.com/student/10009"
+  },
+  "10010": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10010"
+  },
+  "10011": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "暴击值提升",
+        "kind": "crit",
+        "duration": 30.0,
+        "lag": 0.6666666666666666,
+        "recipient": "self",
+        "group": "ex9",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          26.35,
+          30.3,
+          38.2,
+          42.16,
+          50.06
+        ]
+      },
+      {
+        "label": "射程提升",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 0.6666666666666666,
+        "recipient": "self",
+        "group": "ex18",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          24.47,
+          24.47,
+          24.47,
+          24.47,
+          24.47
+        ]
+      },
+      {
+        "label": "攻速降低",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 0.6666666666666666,
+        "recipient": "self",
+        "group": "ex524",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -18.82,
+          -18.82,
+          -18.82,
+          -18.82,
+          -18.82
+        ]
+      }
+    ],
+    "fee": {
+      "initial": 3.8,
+      "initialByLevel": [
+        2.0,
+        2.1,
+        2.2,
+        2.6,
+        2.7,
+        2.8,
+        3.2,
+        3.3,
+        3.4,
+        3.8
+      ],
+      "initialScale": 38344,
+      "initialScaleByLevel": [
+        20182,
+        21190,
+        22200,
+        26236,
+        27244,
+        28254,
+        32290,
+        33298,
+        34308,
+        38344
+      ]
+    },
+    "costTags": [
+      "openingGain"
+    ],
+    "note": "入场只回费一次。EX 另有射程提升和攻速降低。",
+    "source": "https://schaledb.com/student/10011"
+  },
+  "10012": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "扇形范围。",
+    "source": "https://schaledb.com/student/10012"
+  },
+  "10013": {
+    "target": "self",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "立即换弹并强化普攻，持续到指定换弹次数。",
+    "source": "https://schaledb.com/student/10013"
+  },
+  "10014": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 4.333333333333333,
+        "recipient": "self",
+        "group": "ex24",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          27.44,
+          31.55,
+          39.79,
+          43.9,
+          52.13
+        ]
+      }
+    ],
+    "movement": "self",
+    "costTags": [
+      "standard"
+    ],
+    "note": "指定落点位移，攻速只提高本人。",
+    "source": "https://schaledb.com/student/10014"
+  },
+  "10015": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "直线范围，结算时消耗充能。",
+    "source": "https://schaledb.com/student/10015"
+  },
+  "10016": {
+    "target": "none",
+    "effects": [],
+    "conditionalEffects": [
+      {
+        "when": "teammate",
+        "effects": [
+          {
+            "label": "中毒",
+            "kind": "other",
+            "duration": 20.0,
+            "lag": 2.6333333333333333,
+            "period": 4.0,
+            "recipient": "enemy"
+          }
+        ],
+        "character": "Momoi"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "自动分配 5 次射击，至多 5 名敌人。桃井同队才附加 20 秒中毒。",
+    "source": "https://schaledb.com/student/10016"
+  },
+  "10017": {
+    "target": "area",
+    "effects": [],
+    "fee": {
+      "passive": 511,
+      "passiveByLevel": [
+        269,
+        283,
+        296,
+        350,
+        363,
+        377,
+        431,
+        444,
+        457,
+        511
+      ],
+      "passiveByCount": [
+        [
+          269,
+          283,
+          296,
+          350,
+          363,
+          377,
+          431,
+          444,
+          457,
+          511
+        ],
+        [
+          346,
+          363,
+          381,
+          450,
+          467,
+          484,
+          553,
+          571,
+          588,
+          657
+        ],
+        [
+          423,
+          444,
+          465,
+          550,
+          571,
+          592,
+          676,
+          697,
+          719,
+          803
+        ],
+        [
+          500,
+          525,
+          550,
+          649,
+          674,
+          699,
+          799,
+          824,
+          849,
+          949
+        ]
+      ],
+      "passiveLimit": 3,
+      "redWinter": 146,
+      "redWinterByLevel": [
+        77,
+        80,
+        85,
+        100,
+        104,
+        107,
+        122,
+        127,
+        131,
+        146
+      ]
+    },
+    "costTags": [
+      "exLevel",
+      "passiveRegen"
+    ],
+    "note": "本人常驻回费。另按其他红冬队员数加成，最多算 3 名。",
+    "source": "https://schaledb.com/student/10017"
+  },
+  "10018": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "指定一名敌人，以其为圆心。",
+    "source": "https://schaledb.com/student/10018"
+  },
+  "10019": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10019"
+  },
+  "10020": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "同一圆内治疗友方并伤害敌方。",
+    "source": "https://schaledb.com/student/10020"
+  },
+  "10021": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "寒冷",
+        "kind": "other",
+        "duration": 20.0,
+        "lag": 2.2,
+        "period": 4.0,
+        "recipient": "enemy"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10021"
+  },
+  "10022": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "扇形内至多 5 名敌人。",
+    "source": "https://schaledb.com/student/10022"
+  },
+  "10023": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10023"
+  },
+  "10024": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "攻击降低",
+        "kind": "other",
+        "duration": 10.0,
+        "recipient": "enemy",
+        "group": "ex602",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -38.46,
+          -38.46,
+          -44.23,
+          -44.23,
+          -50.0
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "圆内敌人。",
+    "source": "https://schaledb.com/student/10024"
+  },
+  "10025": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10025"
+  },
+  "10026": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "护盾上限时长",
+        "kind": "other",
+        "duration": 20.0,
+        "lag": 0.23333333333333334,
+        "recipient": "self",
+        "extensionKind": "buff"
+      },
+      {
+        "label": "嘲讽",
+        "kind": "other",
+        "duration": 3.0,
+        "lag": 0.4,
+        "durationByLevel": [
+          0.0,
+          0.0,
+          3.0,
+          3.0,
+          3.0
+        ],
+        "recipient": "enemy",
+        "control": true,
+        "minEx": 3
+      }
+    ],
+    "movement": "self",
+    "costTags": [
+      "standard"
+    ],
+    "note": "跳至指定位置，自身获得护盾。EX 3 级起另有范围嘲讽。",
+    "source": "https://schaledb.com/student/10026"
+  },
+  "10027": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10027"
+  },
+  "10028": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 40.0,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -18.96,
+          -18.96,
+          -21.8,
+          -21.8,
+          -24.64
+        ]
+      }
+    ],
+    "conditionalFee": {
+      "kind": "gain",
+      "skill": "ns",
+      "when": "ns",
+      "interval": 35,
+      "requiresItem": 2,
+      "value": 1.35,
+      "byLevel": [
+        1.04,
+        1.04,
+        1.04,
+        1.14,
+        1.14,
+        1.14,
+        1.24,
+        1.24,
+        1.24,
+        1.35
+      ],
+      "scaleByLevel": [
+        10402,
+        10402,
+        10402,
+        11442,
+        11442,
+        11442,
+        12482,
+        12482,
+        12482,
+        13522
+      ]
+    },
+    "costTags": [
+      "triggerGain"
+    ],
+    "note": "爱用品强化后，普通技能每 35 秒回费，满级约 1.35。需手动核对触发。",
+    "source": "https://schaledb.com/student/10028"
+  },
+  "10029": {
+    "target": "self",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "self",
+        "lag": 1.2333333333333334
+      }
+    ],
+    "note": "治疗自己并解除一个弱化状态。",
+    "source": "https://schaledb.com/student/10029"
+  },
+  "10030": {
+    "target": "other",
+    "effects": [
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 1.0333333333333334,
+        "group": "ex124",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          31.59,
+          36.33,
+          45.81,
+          50.54,
+          60.02
+        ]
+      }
+    ],
+    "priority": "attack",
+    "costTags": [
+      "standard"
+    ],
+    "note": "单体，不能指定自己。",
+    "source": "https://schaledb.com/student/10030"
+  },
+  "10031": {
+    "target": "enemy",
+    "effects": [],
+    "conditionalFee": {
+      "kind": "gain",
+      "skill": "ex",
+      "when": "consumeStacks",
+      "killsPerStack": 6,
+      "maxStacksBySs": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6
+      ],
+      "value": 0.7,
+      "byLevel": [
+        0.5,
+        0.5,
+        0.6,
+        0.6,
+        0.7
+      ],
+      "scaleByLevel": [
+        5010,
+        5010,
+        6008,
+        6008,
+        7006
+      ]
+    },
+    "costTags": [
+      "triggerGain"
+    ],
+    "note": "消耗所有层数，满级每层回费约 0.7。请按实际层数手动记录。",
+    "source": "https://schaledb.com/student/10031"
+  },
+  "10032": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "环形扇区，近身有盲区。",
+    "source": "https://schaledb.com/student/10032"
+  },
+  "10033": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "神秘伤害蓄积",
+        "kind": "damage",
+        "duration": 10
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "蓄积结束后追加一次伤害，有攻击力上限且无法暴击。起点需核对命中。",
+    "source": "https://schaledb.com/student/10033"
+  },
+  "10034": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 40.0,
+        "group": "ex124",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          14.75,
+          16.96,
+          21.38,
+          23.59,
+          28.01
+        ]
+      }
+    ],
+    "movement": "allies",
+    "costTags": [
+      "standard"
+    ],
+    "note": "至多 5 名队友位移并提升攻速。",
+    "source": "https://schaledb.com/student/10034"
+  },
+  "10035": {
+    "target": "other",
+    "effects": [
+      {
+        "label": "攻击提升",
+        "kind": "atk",
+        "duration": 46.0,
+        "lag": 2.566666666666667,
+        "group": "ex102",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          10.08,
+          11.6,
+          13.11,
+          14.61,
+          16.13
+        ]
+      }
+    ],
+    "priority": "attack",
+    "fee": {
+      "half": 2,
+      "halfByLevel": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "lag": 2.566666666666667
+    },
+    "costTags": [
+      "exLevel",
+      "half"
+    ],
+    "note": "给其他一名前排下两次 EX 半费。后来的减费覆盖剩余次数，加攻单独计算。",
+    "source": "https://schaledb.com/student/10035"
+  },
+  "10036": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "5 个圆形区域，命中数受敌人位置和体型影响。",
+    "source": "https://schaledb.com/student/10036"
+  },
+  "10037": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "受治疗量降低",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 6.9,
+        "recipient": "enemy",
+        "group": "ex621",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -23.96,
+          -27.55,
+          -34.74,
+          -38.33,
+          -45.52
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "环形扇区，附带击退。",
+    "source": "https://schaledb.com/student/10037"
+  },
+  "10038": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "眩晕",
+        "kind": "other",
+        "duration": 5.5,
+        "lag": 2.1333333333333333,
+        "durationByLevel": [
+          4.2,
+          4.2,
+          4.9,
+          4.9,
+          5.5
+        ],
+        "recipient": "enemy",
+        "control": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10038"
+  },
+  "10039": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "弱点打击",
+        "kind": "damage",
+        "duration": 10.0,
+        "recipient": "enemy"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "至多触发 120 次额外伤害，无法暴击。",
+    "source": "https://schaledb.com/student/10039"
+  },
+  "10040": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "攻击降低",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 0.3333333333333333,
+        "recipient": "self",
+        "group": "ex502",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -28.86,
+          -28.86,
+          -24.53,
+          -24.53,
+          -20.21
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "自身攻击下降，受击时恢复生命，最多触发 100 次。",
+    "source": "https://schaledb.com/student/10040"
+  },
+  "10041": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "持续伤害区",
+        "kind": "other",
+        "duration": 48
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "7 个区域每 4 秒结算一次。重放将移除旧区域。",
+    "source": "https://schaledb.com/student/10041"
+  },
+  "10042": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "范围持续治疗",
+        "kind": "other",
+        "duration": 30
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "area",
+        "lag": 1.2
+      }
+    ],
+    "note": "以本人为中心，每 5 秒治疗一次。",
+    "source": "https://schaledb.com/student/10042"
+  },
+  "10043": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "末段眩晕",
+        "kind": "other",
+        "duration": 4.1,
+        "lag": 3.8333333333333335,
+        "durationByLevel": [
+          3.2,
+          3.2,
+          3.7,
+          3.7,
+          4.1
+        ],
+        "recipient": "enemy",
+        "control": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "仅标末段眩晕。此前各段另有较短眩晕，不能简单加总。",
+    "source": "https://schaledb.com/student/10043"
+  },
+  "10044": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "立即装填。普攻强化持续到消耗 100 发弹药。",
+    "source": "https://schaledb.com/student/10044"
+  },
+  "10045": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "范围加攻",
+        "kind": "atk",
+        "duration": 50.0,
+        "lag": 0.6666666666666666,
+        "group": "ex11002",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          26.57,
+          28.56,
+          32.54,
+          34.54,
+          38.52
+        ],
+        "areaOnly": true
+      },
+      {
+        "label": "爆发特效",
+        "kind": "special",
+        "duration": 50.0,
+        "lag": 0.6666666666666666,
+        "group": "ex11031",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          68.31,
+          73.43,
+          83.67,
+          88.8,
+          99.04
+        ],
+        "areaOnly": true
+      }
+    ],
+    "fee": {
+      "bonus": 684,
+      "bonusByLevel": [
+        360,
+        378,
+        396,
+        468,
+        486,
+        504,
+        576,
+        594,
+        612,
+        684
+      ],
+      "bonusSkill": "ss",
+      "duration": 50.0,
+      "lag": 0.6666666666666666
+    },
+    "costTags": [
+      "exLevel",
+      "timedRegen"
+    ],
+    "note": "队友须留在星野身边。额外回费只算星野本人，重放不叠层。",
+    "source": "https://schaledb.com/student/10045"
+  },
+  "10046": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "集火",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 1.2,
+        "recipient": "enemy"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "集火和普通技能的暴伤抵抗降低分别计算。",
+    "source": "https://schaledb.com/student/10046"
+  },
+  "10047": {
+    "target": "none",
+    "effects": [],
+    "conditionalEffects": [
+      {
+        "when": "controlAbsent",
+        "effects": [
+          {
+            "label": "眩晕",
+            "kind": "other",
+            "duration": 2.7,
+            "durationByLevel": [
+              2.1,
+              2.1,
+              2.4,
+              2.4,
+              2.7
+            ],
+            "recipient": "enemy",
+            "control": true
+          }
+        ]
+      },
+      {
+        "when": "controlPresent",
+        "effects": [
+          {
+            "label": "眩晕",
+            "kind": "other",
+            "duration": 5.3,
+            "durationByLevel": [
+              4.1,
+              4.1,
+              4.7,
+              4.7,
+              5.3
+            ],
+            "recipient": "enemy",
+            "control": true
+          }
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "自动选择至多 3 名敌人。已处于控制状态时的眩晕时长另算。",
+    "source": "https://schaledb.com/student/10047"
+  },
+  "10048": {
+    "target": "enemy",
+    "effects": [],
+    "conditionalFee": {
+      "kind": "flat",
+      "target": "self",
+      "skill": "ns",
+      "when": "ns",
+      "uses": 1,
+      "interval": 25,
+      "limit": 3,
+      "requiresItem": 2,
+      "value": 2,
+      "byLevel": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    "costTags": [
+      "selfCut"
+    ],
+    "note": "爱用品强化后，普通技能可降低本人下次 EX 费用，每场最多 3 次，需手动核对。",
+    "source": "https://schaledb.com/student/10048"
+  },
+  "10049": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "立即装填后射击。",
+    "source": "https://schaledb.com/student/10049"
+  },
+  "10050": {
+    "target": "other",
+    "effects": [],
+    "priority": "heal",
+    "conditionalFee": {
+      "kind": "flat",
+      "target": "otherMembers",
+      "skill": "ss",
+      "when": "stamps",
+      "uses": 1,
+      "count": 5,
+      "perEx": 1,
+      "perNs": 1,
+      "critsToTriggerNs": 100,
+      "value": 1
+    },
+    "costTags": [
+      "teamCut"
+    ],
+    "healTimings": [
+      {
+        "recipient": "ally",
+        "lag": 0.8
+      },
+      {
+        "recipient": "self",
+        "lag": 1.4666666666666666
+      }
+    ],
+    "note": "EX 或队友累计 100 次暴击触发普通技能可获印章。满 5 枚后其他队员下次 EX 减 1，需手动核对。",
+    "source": "https://schaledb.com/student/10050"
+  },
+  "10051": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "炮台强化",
+        "kind": "other",
+        "duration": 90
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "强化雷酱，普通技能触发条件随之改变。",
+    "source": "https://schaledb.com/student/10051"
+  },
+  "10052": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "集火",
+        "kind": "other",
+        "duration": 40.0,
+        "lag": 2.033333333333333,
+        "recipient": "enemy"
+      },
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 40.0,
+        "lag": 2.033333333333333,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -21.33,
+          -24.53,
+          -30.93,
+          -34.13,
+          -40.53
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "普通技能触发后的弱化延长另算。",
+    "source": "https://schaledb.com/student/10052"
+  },
+  "10053": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "护盾上限时长",
+        "kind": "other",
+        "duration": 25.0,
+        "lag": 1.2,
+        "extensionKind": "buff"
+      }
+    ],
+    "movement": "allies",
+    "costTags": [
+      "standard"
+    ],
+    "note": "本人和至多 3 名队友位移，护盾会提前破裂。",
+    "source": "https://schaledb.com/student/10053"
+  },
+  "10054": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "area",
+        "lag": 1.4,
+        "excludeSelf": true
+      }
+    ],
+    "note": "治疗自身周围的其他友方，不能治疗自己。",
+    "source": "https://schaledb.com/student/10054"
+  },
+  "10055": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "灼烧",
+        "kind": "other",
+        "duration": 20.0,
+        "period": 4.0,
+        "recipient": "enemy"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10055"
+  },
+  "10056": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "暴伤提升",
+        "kind": "crit",
+        "duration": 50.0,
+        "lag": 3.433333333333333,
+        "group": "ex111",
+        "extensionKind": "buff",
+        "excludeSelf": true
+      },
+      {
+        "label": "贯穿特效",
+        "kind": "special",
+        "duration": 50.0,
+        "lag": 3.5,
+        "group": "ex133",
+        "extensionKind": "buff",
+        "excludeSelf": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "以自己为中心，不含本人。贯穿特效强度随圣诞层数变化。",
+    "source": "https://schaledb.com/student/10056"
+  },
+  "10057": {
+    "target": "none",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "自动分配 5 次爆炸，至多 5 名敌人，波及各自周围。",
+    "source": "https://schaledb.com/student/10057"
+  },
+  "10058": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "闪避降低",
+        "kind": "other",
+        "duration": 40.0,
+        "lag": 1.4333333333333333,
+        "recipient": "enemy",
+        "group": "ex607",
+        "extensionKind": "debuff"
+      },
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 40.0,
+        "lag": 1.4333333333333333,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff"
+      }
+    ],
+    "movement": "self",
+    "costTags": [
+      "standard"
+    ],
+    "note": "圆内敌人。中型敌人的闪避及防御降幅更高。",
+    "source": "https://schaledb.com/student/10058"
+  },
+  "10059": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "EX 共 11 段，前 10 段各占 5%，尾段占 50%。倍率随目标当前血量变化。",
+    "source": "https://schaledb.com/student/10059"
+  },
+  "10060": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "自身加攻",
+        "kind": "atk",
+        "duration": 30.0,
+        "lag": 1.0,
+        "recipient": "self",
+        "group": "ex2",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          16.73,
+          16.73,
+          16.73,
+          16.73,
+          19.23
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "扇形伤害，随后强化本人的普通攻击。",
+    "source": "https://schaledb.com/student/10060"
+  },
+  "10061": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "集火",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 4.0,
+        "recipient": "enemy"
+      },
+      {
+        "label": "普攻追加伤害",
+        "kind": "damage",
+        "duration": 30,
+        "recipient": "self",
+        "lag": 5.333333333333333
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "另有 30 秒普攻追加伤害，起点与集火不同。",
+    "source": "https://schaledb.com/student/10061"
+  },
+  "10062": {
+    "target": "self",
+    "effects": [],
+    "formTargets": [
+      "self",
+      "enemy"
+    ],
+    "formEffects": {
+      "1": []
+    },
+    "costTags": [
+      "formCost",
+      "redraw"
+    ],
+    "note": "2 费变身，接下来 3 次为 5 费攻击。爱用品强化后另有补牌条件。",
+    "source": "https://schaledb.com/student/10062"
+  },
+  "10063": {
+    "target": "area",
+    "effects": [],
+    "conditionalFee": {
+      "kind": "flat",
+      "target": "self",
+      "skill": "ns",
+      "when": "nsDefeats",
+      "uses": 1,
+      "interval": 30,
+      "count": 6,
+      "requiresItem": 2,
+      "value": 3,
+      "nsLag": 5.5
+    },
+    "costTags": [
+      "selfCut"
+    ],
+    "note": "爱用品强化后，普通技能累计击败 6 名敌人才使本人下次 EX 减 3。",
+    "source": "https://schaledb.com/student/10063"
+  },
+  "10064": {
+    "target": "other",
+    "effects": [
+      {
+        "label": "神秘特效",
+        "kind": "special",
+        "duration": 40.0,
+        "lag": 0.6,
+        "group": "ex134",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          48.87,
+          56.2,
+          70.85,
+          78.18,
+          92.85
+        ]
+      }
+    ],
+    "priority": "attack",
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "单体，不能指定自己。护身符后续触发另算。",
+    "source": "https://schaledb.com/student/10064"
+  },
+  "10065": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10065"
+  },
+  "10066": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10066"
+  },
+  "10067": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10067"
+  },
+  "10068": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "对扇形内敌人造成伤害，并解除自身一个弱化状态。",
+    "source": "https://schaledb.com/student/10068"
+  },
+  "10069": {
+    "target": "other",
+    "effects": [],
+    "priority": "heal",
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "ally",
+        "lag": 1.6666666666666667
+      }
+    ],
+    "note": "首个治疗目标不能选本人。后续按站位弹射，可回到本人，不能重复治疗同一目标。",
+    "source": "https://schaledb.com/student/10069"
+  },
+  "10070": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "攻击降低",
+        "kind": "other",
+        "duration": 50.0,
+        "lag": 2.2333333333333334,
+        "recipient": "enemy",
+        "group": "ex602",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -15.92,
+          -18.3,
+          -23.08,
+          -25.46,
+          -30.23
+        ]
+      },
+      {
+        "label": "闪避降低",
+        "kind": "other",
+        "duration": 50.0,
+        "lag": 2.2333333333333334,
+        "recipient": "enemy",
+        "group": "ex607",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          0.0,
+          0.0,
+          -23.08,
+          -25.46,
+          -30.23
+        ],
+        "durationByLevel": [
+          0,
+          0,
+          50.0,
+          50.0,
+          50.0
+        ],
+        "minEx": 3
+      },
+      {
+        "label": "命中降低",
+        "kind": "other",
+        "duration": 50.0,
+        "lag": 2.2333333333333334,
+        "recipient": "enemy",
+        "group": "ex605",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -30.23
+        ],
+        "durationByLevel": [
+          0,
+          0,
+          0,
+          0,
+          50.0
+        ],
+        "minEx": 5
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "EX 3 级起额外降低闪避，5 级再降低命中。",
+    "source": "https://schaledb.com/student/10070"
+  },
+  "10071": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "暴伤抵抗降低",
+        "kind": "crit",
+        "duration": 50.0,
+        "lag": 1.8333333333333333,
+        "recipient": "enemy",
+        "group": "ex623",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -10.7,
+          -12.3,
+          -15.51,
+          -17.12,
+          -20.33
+        ]
+      }
+    ],
+    "conditionalFee": {
+      "kind": "regen",
+      "when": "evades",
+      "skill": "ss",
+      "target": "self",
+      "duration": 10.0,
+      "value": 630,
+      "byLevel": [
+        332,
+        348,
+        365,
+        431,
+        448,
+        464,
+        530,
+        547,
+        564,
+        630
+      ],
+      "count": 50
+    },
+    "costTags": [
+      "triggerRegen"
+    ],
+    "note": "每成功闪避 50 次，自身回费力提高 630，持续 10 秒，需手动确认。",
+    "source": "https://schaledb.com/student/10071"
+  },
+  "10072": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 50.0,
+        "lag": 1.6666666666666667,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -10.98,
+          -12.63,
+          -15.92,
+          -17.56,
+          -20.85
+        ]
+      },
+      {
+        "label": "攻击降低",
+        "kind": "other",
+        "duration": 50.0,
+        "lag": 1.6666666666666667,
+        "recipient": "enemy",
+        "group": "ex602",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -10.98,
+          -12.63,
+          -15.92,
+          -17.56,
+          -20.85
+        ]
+      },
+      {
+        "label": "暴击抵抗降低",
+        "kind": "crit",
+        "duration": 50.0,
+        "lag": 1.6666666666666667,
+        "recipient": "enemy",
+        "group": "ex622",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -10.98,
+          -12.63,
+          -15.92,
+          -17.56,
+          -20.85
+        ]
+      }
+    ],
+    "weaponExtend": {
+      "kind": "debuff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10072"
+  },
+  "10073": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "贯穿特效",
+        "kind": "special",
+        "duration": 45.0,
+        "lag": 1.6333333333333333,
+        "group": "ex133",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          36.9,
+          42.43,
+          53.5,
+          59.03,
+          70.1
+        ]
+      }
+    ],
+    "movement": "allies",
+    "costTags": [
+      "standard"
+    ],
+    "note": "圆内至多 4 名队友移向忧，按实际选中目标计算。",
+    "source": "https://schaledb.com/student/10073"
+  },
+  "10074": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "redraw"
+    ],
+    "note": "水量至少 1 格时消耗 1 格，立即补回自己的 EX。需核对水量。",
+    "source": "https://schaledb.com/student/10074"
+  },
+  "10075": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "灼烧",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 5.066666666666666,
+        "period": 4.0,
+        "recipient": "enemy"
+      },
+      {
+        "label": "弱点打击",
+        "kind": "damage",
+        "duration": 30.0,
+        "recipient": "enemy"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "灼烧和弱点打击分别生效。弱点打击至多触发 480 次，无法暴击。",
+    "source": "https://schaledb.com/student/10075"
+  },
+  "10076": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "扇形伤害，近处敌人会被击退。",
+    "source": "https://schaledb.com/student/10076"
+  },
+  "10077": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10077"
+  },
+  "10078": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 25.0,
+        "lag": 0.9,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -17.66,
+          -20.3,
+          -25.6,
+          -28.25,
+          -33.54
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "圆内敌人。",
+    "source": "https://schaledb.com/student/10078"
+  },
+  "10079": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "直线范围。",
+    "source": "https://schaledb.com/student/10079"
+  },
+  "10080": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "混乱",
+        "kind": "other",
+        "duration": 7.0,
+        "lag": 0.9666666666666667,
+        "durationByLevel": [
+          5.0,
+          5.0,
+          7.0,
+          7.0,
+          7.0
+        ],
+        "recipient": "enemy",
+        "control": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "指定一名敌人，另影响其附近至多 2 名敌人。",
+    "source": "https://schaledb.com/student/10080"
+  },
+  "10081": {
+    "target": "area",
+    "effects": [],
+    "spentStacks": {
+      "fromMembers": "otherMembers",
+      "perCost": 1,
+      "cap": 50,
+      "consumeMultiple": 10,
+      "consumeOn": "ex",
+      "nsInterval": 40,
+      "nsStacksByLevel": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    "costTags": [
+      "spentStacks"
+    ],
+    "note": "其他队员花费会为本人叠层，最多 50 层。施放时按每 10 层结算一次额外伤害。",
+    "source": "https://schaledb.com/student/10081"
+  },
+  "10082": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "灼烧",
+        "kind": "other",
+        "duration": 20.0,
+        "lag": 1.4333333333333333,
+        "period": 4.0,
+        "recipient": "enemy"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10082"
+  },
+  "10083": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 30.0,
+        "lag": 0.8,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -17.62,
+          -17.62,
+          -22.91,
+          -22.91,
+          -28.19
+        ]
+      }
+    ],
+    "weaponExtend": {
+      "kind": "debuff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "conditionalFee": {
+      "kind": "flat",
+      "target": "otherMembers",
+      "skill": "ss",
+      "when": "exWithStacks",
+      "uses": 1,
+      "count": 3,
+      "interval": 30,
+      "value": 1
+    },
+    "costTags": [
+      "teamCut"
+    ],
+    "note": "十字范围。每 30 秒叠一层，满 3 层后施放 EX 才使其他队员下次 EX 减 1。",
+    "source": "https://schaledb.com/student/10083"
+  },
+  "10084": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "混乱",
+        "kind": "other",
+        "duration": 11.5,
+        "lag": 1.6666666666666667,
+        "durationByLevel": [
+          7.2,
+          7.2,
+          9.4,
+          9.4,
+          11.5
+        ],
+        "recipient": "enemy",
+        "control": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10084"
+  },
+  "10085": {
+    "target": "other",
+    "effects": [
+      {
+        "label": "攻击提升",
+        "kind": "atk",
+        "duration": 26.0,
+        "lag": 2.6,
+        "group": "ex102",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          42.32,
+          48.67,
+          61.36,
+          67.71,
+          80.4
+        ]
+      }
+    ],
+    "priority": "attack",
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "同一目标的日鞠、忧、莉音等 EX 加攻会互相覆盖。",
+    "source": "https://schaledb.com/student/10085"
+  },
+  "10086": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "集中射击",
+        "kind": "other",
+        "duration": 10,
+        "recipient": "self"
+      }
+    ],
+    "formTargets": [
+      "self",
+      "area",
+      "area",
+      "area"
+    ],
+    "stance": {
+      "startForm": 0,
+      "duration": 10,
+      "refreshForms": [
+        1,
+        2
+      ],
+      "endForms": [
+        3
+      ],
+      "cancelOnCC": true
+    },
+    "formEffects": {
+      "1": [
+        {
+          "label": "集中射击",
+          "kind": "other",
+          "duration": 10,
+          "recipient": "self",
+          "refresh": true
+        }
+      ],
+      "2": [
+        {
+          "label": "集中射击",
+          "kind": "other",
+          "duration": 10,
+          "recipient": "self",
+          "refresh": true
+        }
+      ],
+      "3": []
+    },
+    "costTags": [
+      "formCost",
+      "redraw"
+    ],
+    "note": "首牌开启 10 秒姿态，随后 3 次零费直线射击。前两枪各将剩余时间重置为 10 秒，第三枪结束。受控可提前结束。",
+    "source": "https://schaledb.com/student/10086"
+  },
+  "10087": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "暴击值提升",
+        "kind": "crit",
+        "duration": 30.0,
+        "lag": 1.3666666666666667,
+        "group": "ex109",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          11.34,
+          12.19,
+          15.59,
+          16.44,
+          19.84
+        ]
+      },
+      {
+        "label": "暴伤提升",
+        "kind": "crit",
+        "duration": 30.0,
+        "lag": 1.3666666666666667,
+        "group": "ex111",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          32.88,
+          35.35,
+          45.2,
+          47.67,
+          57.53
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "圆内友方。暴击值和暴伤分别判断覆盖。",
+    "source": "https://schaledb.com/student/10087"
+  },
+  "10088": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10088"
+  },
+  "10089": {
+    "target": "other",
+    "effects": [
+      {
+        "label": "暴伤提升",
+        "kind": "crit",
+        "duration": 30.0,
+        "lag": 1.3,
+        "group": "ex111",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          47.7,
+          51.27,
+          65.58,
+          69.16,
+          83.47
+        ]
+      }
+    ],
+    "priority": "attack",
+    "costTags": [
+      "standard"
+    ],
+    "note": "单体，不能指定自己。",
+    "source": "https://schaledb.com/student/10089"
+  },
+  "10090": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "召唤上限时长",
+        "kind": "other",
+        "duration": 50.0
+      }
+    ],
+    "conditionalFee": {
+      "kind": "flat",
+      "target": "self",
+      "skill": "ss",
+      "when": "attacks",
+      "uses": 1,
+      "count": 55,
+      "value": 3
+    },
+    "costTags": [
+      "selfCut"
+    ],
+    "note": "最多同时存在 5 台发射器。每 55 次普攻使本人下次 EX 减 3，需手动核对。",
+    "source": "https://schaledb.com/student/10090"
+  },
+  "10091": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 40.0,
+        "lag": 0.2,
+        "group": "ex124",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          18.91,
+          21.75,
+          27.42,
+          30.26,
+          35.93
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "自身周围友方。",
+    "source": "https://schaledb.com/student/10091"
+  },
+  "10092": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "自身加攻",
+        "kind": "atk",
+        "duration": 50.0,
+        "lag": 4.3,
+        "recipient": "self",
+        "group": "ex2",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          59.18,
+          68.04,
+          85.8,
+          94.67,
+          112.42
+        ]
+      },
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 50.0,
+        "lag": 4.3,
+        "recipient": "self",
+        "group": "ex24",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          59.18,
+          68.04,
+          85.8,
+          94.67,
+          112.42
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10092"
+  },
+  "10093": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "自身加攻",
+        "kind": "atk",
+        "duration": 40.0,
+        "lag": 2.966666666666667,
+        "recipient": "self",
+        "group": "ex2",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          39.6,
+          39.6,
+          45.54,
+          45.54,
+          51.48
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "立即装填并强化普通攻击。",
+    "source": "https://schaledb.com/student/10093"
+  },
+  "10094": {
+    "target": "self",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "立即装填并强化普攻，下一次换弹后结束。",
+    "source": "https://schaledb.com/student/10094"
+  },
+  "10095": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10095"
+  },
+  "10096": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 20.0,
+        "lag": 0.6333333333333333,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -25.17,
+          -28.94,
+          -36.49,
+          -40.26,
+          -47.81
+        ]
+      }
+    ],
+    "weaponExtend": {
+      "kind": "debuff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "按单体减防记录，弹道受站位影响。",
+    "source": "https://schaledb.com/student/10096"
+  },
+  "10097": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "指定一名敌人，并波及周围。",
+    "source": "https://schaledb.com/student/10097"
+  },
+  "10098": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "自身加攻",
+        "kind": "atk",
+        "duration": 40.0,
+        "lag": 0.9333333333333333,
+        "recipient": "self",
+        "group": "ex2",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          82.58,
+          94.97,
+          119.74,
+          132.13,
+          156.9
+        ]
+      }
+    ],
+    "movement": "self",
+    "costTags": [
+      "standard"
+    ],
+    "note": "防守形态，位移后以盾为掩体。加攻只给自己，与进攻形态择一编入。",
+    "source": "https://schaledb.com/student/10098"
+  },
+  "10099": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "进攻形态，主目标及周围伤害。请与防守形态择一编入。",
+    "source": "https://schaledb.com/student/10099"
+  },
+  "10100": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "暴击值提升",
+        "kind": "crit",
+        "duration": 40.0,
+        "recipient": "self",
+        "group": "ex9",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          42.09,
+          48.4,
+          54.71,
+          61.02,
+          67.34
+        ]
+      },
+      {
+        "label": "暴伤提升",
+        "kind": "crit",
+        "duration": 40.0,
+        "recipient": "self",
+        "group": "ex11",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          71.02,
+          81.67,
+          102.97,
+          113.63,
+          134.93
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "无人机存在时生效。",
+    "source": "https://schaledb.com/student/10100"
+  },
+  "10101": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "寒冷",
+        "kind": "other",
+        "duration": 40.0,
+        "period": 4.0,
+        "recipient": "enemy"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "锁定一名敌人并附加寒冷，另有扇形伤害。",
+    "source": "https://schaledb.com/student/10101"
+  },
+  "10102": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "redraw"
+    ],
+    "note": "指定射击方向。有充能时消耗 1 格并立即补回。五发命中同一目标才有追加伤害。",
+    "source": "https://schaledb.com/student/10102"
+  },
+  "10103": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "中毒",
+        "kind": "other",
+        "duration": 32.0,
+        "lag": 0.6333333333333333,
+        "period": 4.0,
+        "recipient": "enemy"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10103"
+  },
+  "10104": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "寒冷中毒强化",
+        "kind": "damage",
+        "duration": 15
+      }
+    ],
+    "fee": {
+      "bonus": 1861,
+      "bonusByLevel": [
+        980,
+        1029,
+        1078,
+        1273,
+        1322,
+        1371,
+        1567,
+        1616,
+        1665,
+        1861
+      ],
+      "bonusSkill": "ss",
+      "duration": 5.0
+    },
+    "costTags": [
+      "timedRegen"
+    ],
+    "note": "寒冷和中毒强化 15 秒。自身回费加快 5 秒，触发帧未确认。",
+    "source": "https://schaledb.com/student/10104"
+  },
+  "10105": {
+    "target": "other",
+    "effects": [],
+    "priority": "heal",
+    "conditionalFee": {
+      "kind": "flat",
+      "target": "otherMembers",
+      "skill": "ss",
+      "when": "exStacks",
+      "uses": 1,
+      "count": 3,
+      "perEx": 1,
+      "value": 1
+    },
+    "costTags": [
+      "teamCut"
+    ],
+    "healTimings": [
+      {
+        "recipient": "ally",
+        "lag": 1.8666666666666667
+      },
+      {
+        "recipient": "self",
+        "lag": 1.8666666666666667
+      }
+    ],
+    "note": "每次 EX 获一层，满 3 层后其他队员下次 EX 减 1。触发时点需核对。",
+    "source": "https://schaledb.com/student/10105"
+  },
+  "10106": {
+    "target": "team",
+    "effects": [
+      {
+        "label": "暴击值提升",
+        "kind": "crit",
+        "duration": 17.0,
+        "lag": 0.43333333333333335,
+        "recipient": "back",
+        "group": "ex109",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          16.73,
+          17.99,
+          20.49,
+          21.75,
+          24.26
+        ]
+      },
+      {
+        "label": "暴伤提升",
+        "kind": "crit",
+        "duration": 17.0,
+        "lag": 0.43333333333333335,
+        "recipient": "back",
+        "group": "ex111",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          31.07,
+          33.39,
+          38.06,
+          40.39,
+          45.04
+        ]
+      },
+      {
+        "label": "暴击值提升",
+        "kind": "crit",
+        "duration": 17.0,
+        "lag": 0.43333333333333335,
+        "recipient": "self",
+        "group": "ex9",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          16.73,
+          17.99,
+          20.49,
+          21.75,
+          24.26
+        ]
+      },
+      {
+        "label": "暴伤提升",
+        "kind": "crit",
+        "duration": 17.0,
+        "lag": 0.43333333333333335,
+        "recipient": "self",
+        "group": "ex11",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          31.07,
+          33.39,
+          38.06,
+          40.39,
+          45.04
+        ]
+      }
+    ],
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "仅本人和后排生效，按各自的覆盖组处理。",
+    "source": "https://schaledb.com/student/10106"
+  },
+  "10107": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "本次 EX 无法暴击。",
+    "source": "https://schaledb.com/student/10107"
+  },
+  "10108": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 25.0,
+        "lag": 1.6666666666666667,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff"
+      }
+    ],
+    "weaponExtend": {
+      "kind": "debuff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "observedFrames": {
+      "defenseDown": 59
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "note": "对轻装甲的防御降幅更高，飞行时间受站位影响。",
+    "source": "https://schaledb.com/student/10108"
+  },
+  "10109": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "弱点打击",
+        "kind": "damage",
+        "duration": 20.0,
+        "recipient": "enemy"
+      }
+    ],
+    "formTargets": [
+      "enemy",
+      "enemy"
+    ],
+    "formEffects": {
+      "1": [
+        {
+          "label": "弱点打击",
+          "kind": "damage",
+          "duration": 20.0,
+          "recipient": "enemy"
+        }
+      ]
+    },
+    "fee": {
+      "onSecondBase": {
+        "bonus": 803,
+        "bonusByLevel": [
+          423,
+          444,
+          465,
+          550,
+          571,
+          592,
+          676,
+          697,
+          719,
+          803
+        ],
+        "bonusSkill": "ns",
+        "duration": 30.0,
+        "nsLag": 3.066666666666667
+      }
+    },
+    "costTags": [
+      "timedRegen",
+      "formCost"
+    ],
+    "note": "常规 EX 两次后，由普通技能提升自身回费 30 秒，并将下一张换为 3 费。需核对普通技能是否触发。",
+    "source": "https://schaledb.com/student/10109"
+  },
+  "10110": {
+    "target": "other",
+    "effects": [],
+    "priority": "attack",
+    "fee": {
+      "half": 2,
+      "halfByLevel": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "lag": 3.2333333333333334,
+      "bonus": 718,
+      "bonusByLevel": [
+        378,
+        435,
+        548,
+        604,
+        718
+      ],
+      "bonusSkill": "ex",
+      "duration": 15.0,
+      "extendBonus": true
+    },
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "half",
+      "timedRegen"
+    ],
+    "note": "EX 5 级半费 2 次，较低等级仅 1 次。回费提升只给圣娅本人。",
+    "source": "https://schaledb.com/student/10110"
+  },
+  "10111": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "锁定对手",
+        "kind": "other",
+        "duration": 70
+      }
+    ],
+    "formTargets": [
+      "enemy",
+      "enemy"
+    ],
+    "formEffects": {
+      "1": []
+    },
+    "costTags": [
+      "formCost",
+      "redraw"
+    ],
+    "note": "首牌 1 费，立即补回一次。锁定时改用 4 费攻击，换目标需核对。",
+    "source": "https://schaledb.com/student/10111"
+  },
+  "10112": {
+    "target": "team",
+    "effects": [
+      {
+        "label": "攻击提升",
+        "kind": "atk",
+        "duration": 19.0,
+        "lag": 1.6666666666666667,
+        "recipient": "back",
+        "group": "ex102",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          33.44,
+          38.46,
+          48.49,
+          53.51,
+          63.54
+        ]
+      },
+      {
+        "label": "自身加攻",
+        "kind": "atk",
+        "duration": 19.0,
+        "lag": 1.6333333333333333,
+        "recipient": "self",
+        "group": "ex2",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          33.44,
+          38.46,
+          48.49,
+          53.51,
+          63.54
+        ]
+      }
+    ],
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "仅本人和后排生效。本人和后排的起效相差一帧。",
+    "source": "https://schaledb.com/student/10112"
+  },
+  "10113": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "持续治疗",
+        "kind": "other",
+        "duration": 32.0,
+        "period": 4.0
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "圆内友方。",
+    "source": "https://schaledb.com/student/10113"
+  },
+  "10114": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "寒冷",
+        "kind": "other",
+        "duration": 16.0,
+        "lag": 0.6666666666666666,
+        "period": 4.0,
+        "recipient": "enemy"
+      },
+      {
+        "label": "恐惧",
+        "kind": "other",
+        "duration": 3.1,
+        "lag": 0.6666666666666666,
+        "durationByLevel": [
+          2.0,
+          2.0,
+          2.6,
+          2.6,
+          3.1
+        ],
+        "recipient": "enemy",
+        "control": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10114"
+  },
+  "10115": {
+    "target": "area",
+    "effects": [],
+    "conditionalFee": {
+      "kind": "flat",
+      "target": "self",
+      "skill": "ss",
+      "when": "nsStacks",
+      "uses": 1,
+      "count": 3,
+      "killsPerStack": 4,
+      "cooldown": 10,
+      "value": 3,
+      "byLevel": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3
+      ]
+    },
+    "costTags": [
+      "selfCut"
+    ],
+    "note": "击败敌人触发普通技能可叠层。满 3 层后本人下次 EX 减 3，需手动核对。",
+    "source": "https://schaledb.com/student/10115"
+  },
+  "10116": {
+    "target": "area",
+    "effects": [],
+    "conditionalFee": {
+      "kind": "gain",
+      "skill": "ns",
+      "when": "defeats",
+      "count": 8,
+      "limit": 3,
+      "value": 2.17,
+      "byLevel": [
+        1.58,
+        1.6,
+        1.62,
+        1.77,
+        1.79,
+        1.81,
+        1.97,
+        1.99,
+        2.01,
+        2.17
+      ],
+      "scaleByLevel": [
+        15816,
+        16014,
+        16212,
+        17792,
+        17990,
+        18188,
+        19770,
+        19968,
+        20164,
+        21746
+      ]
+    },
+    "costTags": [
+      "triggerGain"
+    ],
+    "note": "每击败 8 名敌人回费约 2.17，每场至多 3 次，按实际击败数记录。",
+    "source": "https://schaledb.com/student/10116"
+  },
+  "10117": {
+    "target": "other",
+    "effects": [
+      {
+        "label": "振动特效",
+        "kind": "special",
+        "duration": 32.0,
+        "lag": 3.2,
+        "group": "ex140",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          48.8,
+          56.13,
+          70.76,
+          78.07,
+          92.72
+        ]
+      }
+    ],
+    "priority": "attack",
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "conditionalFee": {
+      "kind": "extraCut",
+      "when": "ex",
+      "skill": "ex",
+      "target": "other",
+      "value": 2,
+      "byLevel": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "uses": 1,
+      "lag": 3.2
+    },
+    "costTags": [
+      "extraCut"
+    ],
+    "note": "只减一次额外费用，EX 5 级减 2，较低等级减 1。基础费用不变。",
+    "source": "https://schaledb.com/student/10117"
+  },
+  "10118": {
+    "target": "enemy",
+    "effects": [],
+    "conditionalFee": {
+      "kind": "extraSpend",
+      "when": "ex",
+      "skill": "ex",
+      "limit": 2,
+      "pctPerUnit": 25
+    },
+    "costTags": [
+      "extraSpend"
+    ],
+    "note": "最多额外消耗 2 费。常规减费仅改基础费，额外部分需另算。",
+    "source": "https://schaledb.com/student/10118"
+  },
+  "10119": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "目标当前生命越高，倍率越高。",
+    "source": "https://schaledb.com/student/10119"
+  },
+  "10120": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "范围持续治疗",
+        "kind": "other",
+        "duration": 24
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "area",
+        "lag": 0.16666666666666666
+      }
+    ],
+    "note": "自身周围每 2 秒治疗一次，持续 24 秒。另有 25 秒叠层状态。",
+    "source": "https://schaledb.com/student/10120"
+  },
+  "10121": {
+    "target": "area",
+    "effects": [],
+    "conditionalFee": {
+      "kind": "regen",
+      "when": "everyEx",
+      "skill": "ss",
+      "target": "self",
+      "duration": 10.0,
+      "value": 1259,
+      "byLevel": [
+        663,
+        696,
+        729,
+        862,
+        895,
+        928,
+        1060,
+        1093,
+        1127,
+        1259
+      ],
+      "count": 2
+    },
+    "costTags": [
+      "triggerRegen"
+    ],
+    "note": "每第 2 次 EX 自身回费力提高 1259，持续 10 秒，需核对次数。",
+    "source": "https://schaledb.com/student/10121"
+  },
+  "10122": {
+    "target": "enemy",
+    "effects": [],
+    "targetOptions": [
+      "enemy",
+      "self"
+    ],
+    "formTargets": [
+      "enemy",
+      "self",
+      "self",
+      "enemy"
+    ],
+    "stance": {
+      "startForm": 1,
+      "duration": 30,
+      "refreshForms": [],
+      "endForms": [
+        2
+      ]
+    },
+    "formEffects": {
+      "1": [
+        {
+          "label": "速射姿态",
+          "kind": "other",
+          "duration": 30,
+          "recipient": "self"
+        }
+      ],
+      "2": [],
+      "3": []
+    },
+    "costTags": [
+      "formCost",
+      "redraw"
+    ],
+    "note": "2 费进入 30 秒速射并补牌。速射时攻击依次为 4、4、6、6、10 费，之后维持 10。0 费退出重置。",
+    "source": "https://schaledb.com/student/10122"
+  },
+  "10123": {
+    "target": "other",
+    "effects": [
+      {
+        "label": "EX增伤",
+        "kind": "damage",
+        "duration": 25.0,
+        "lag": 0.7,
+        "group": "ex141",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          39.03,
+          44.88,
+          56.59,
+          62.44,
+          74.15
+        ]
+      }
+    ],
+    "priority": "attack",
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "只强化另一名队友。数据的范围标记与单体描述不一致，按单体处理。",
+    "source": "https://schaledb.com/student/10123"
+  },
+  "10124": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10124"
+  },
+  "10125": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10125"
+  },
+  "10126": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "持续治疗",
+        "kind": "other",
+        "duration": 20.0,
+        "lag": 2.2,
+        "period": 4.0,
+        "recipient": "self"
+      }
+    ],
+    "fee": {
+      "passive": 342,
+      "passiveByLevel": [
+        180,
+        189,
+        198,
+        234,
+        243,
+        252,
+        288,
+        297,
+        306,
+        342
+      ],
+      "passiveByCount": [
+        [
+          180,
+          189,
+          198,
+          234,
+          243,
+          252,
+          288,
+          297,
+          306,
+          342
+        ],
+        [
+          224,
+          235,
+          246,
+          291,
+          302,
+          313,
+          358,
+          369,
+          380,
+          427
+        ],
+        [
+          268,
+          281,
+          294,
+          348,
+          361,
+          374,
+          428,
+          441,
+          454,
+          512
+        ],
+        [
+          312,
+          327,
+          342,
+          405,
+          420,
+          435,
+          498,
+          513,
+          528,
+          597
+        ]
+      ],
+      "passiveLimit": 3,
+      "heavyStriker": 85,
+      "heavyStrikerByLevel": [
+        44,
+        46,
+        48,
+        57,
+        59,
+        61,
+        70,
+        72,
+        74,
+        85
+      ]
+    },
+    "costTags": [
+      "passiveRegen"
+    ],
+    "note": "按其他重装甲前排人数提高本人回费，最多算 3 名。",
+    "source": "https://schaledb.com/student/10126"
+  },
+  "10127": {
+    "target": "team",
+    "effects": [
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 18.0,
+        "lag": 0.4,
+        "group": "ex124",
+        "extensionKind": "buff",
+        "excludeSelf": true,
+        "maxTargets": 3
+      },
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 18.0,
+        "lag": 0.4,
+        "recipient": "self",
+        "group": "ex24",
+        "extensionKind": "buff"
+      }
+    ],
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "本人及最近 3 名其他友方，提升比例不同。消耗 2 层可额外强化。",
+    "source": "https://schaledb.com/student/10127"
+  },
+  "10128": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 22.0,
+        "lag": 1.5666666666666667,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -24.84,
+          -28.57,
+          -36.02,
+          -39.74,
+          -47.2
+        ]
+      }
+    ],
+    "weaponExtend": {
+      "kind": "debuff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "按单体减防记录，弹道受站位影响。",
+    "source": "https://schaledb.com/student/10128"
+  },
+  "10129": {
+    "target": "team",
+    "effects": [
+      {
+        "label": "攻击提升",
+        "kind": "atk",
+        "duration": 41.0,
+        "lag": 2.3,
+        "group": "ex102",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          27.06,
+          31.12,
+          39.23,
+          43.29,
+          51.41
+        ]
+      },
+      {
+        "label": "普攻增伤",
+        "kind": "damage",
+        "duration": 41.0,
+        "lag": 2.3,
+        "group": "ex143",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          13.66,
+          15.71,
+          19.81,
+          21.86,
+          25.95
+        ]
+      }
+    ],
+    "fee": {
+      "bonus": 690,
+      "bonusByLevel": [
+        363,
+        382,
+        400,
+        472,
+        490,
+        509,
+        581,
+        599,
+        617,
+        690
+      ],
+      "bonusSkill": "ss",
+      "duration": 35.0,
+      "extendBonus": true
+    },
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "timedRegen"
+    ],
+    "note": "提升前排和召唤物。本人回费基础 35 秒，专二满级 41.65 秒。触发帧未确认。",
+    "source": "https://schaledb.com/student/10129"
+  },
+  "10130": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "自身加攻",
+        "kind": "atk",
+        "duration": 10.0,
+        "lag": 1.3,
+        "recipient": "self",
+        "group": "ex2",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          13.84,
+          13.84,
+          15.92,
+          15.92,
+          17.99
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "立即装填并切换全自动射击。",
+    "source": "https://schaledb.com/student/10130"
+  },
+  "10131": {
+    "target": "other",
+    "effects": [
+      {
+        "label": "自身追击状态",
+        "kind": "other",
+        "duration": 30,
+        "recipient": "self"
+      }
+    ],
+    "priority": "heal",
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "ally",
+        "lag": 0.8
+      },
+      {
+        "recipient": "self",
+        "lag": 2.466666666666667
+      }
+    ],
+    "note": "首选其他队友，另行治疗自己。本人获得 30 秒追加伤害状态。",
+    "source": "https://schaledb.com/student/10131"
+  },
+  "10132": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 2.433333333333333,
+        "recipient": "self",
+        "group": "ex24",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          22.8,
+          26.22,
+          33.06,
+          36.48,
+          43.32
+        ]
+      },
+      {
+        "label": "掩护状态上限",
+        "kind": "other",
+        "duration": 40,
+        "recipient": "self"
+      }
+    ],
+    "movement": "self",
+    "costTags": [
+      "standard"
+    ],
+    "note": "位移至指定位置，自身掩护状态 40 秒，攻速提升 30 秒。",
+    "source": "https://schaledb.com/student/10132"
+  },
+  "10133": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10133"
+  },
+  "10134": {
+    "target": "enemy",
+    "effects": [],
+    "targetOptions": [
+      "enemy",
+      "self"
+    ],
+    "formTargets": [
+      "enemy",
+      "enemy",
+      "self"
+    ],
+    "formEffects": {
+      "1": [],
+      "2": []
+    },
+    "costTags": [
+      "redraw"
+    ],
+    "note": "攻击与充能都是 4 费。充能后立即补回，最多 2 层，攻击清空。",
+    "source": "https://schaledb.com/student/10134"
+  },
+  "10135": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "范围加攻",
+        "kind": "atk",
+        "duration": 25.0,
+        "group": "ex11002",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          26.86,
+          30.88,
+          38.93,
+          42.96,
+          51.01
+        ],
+        "areaOnly": true
+      },
+      {
+        "label": "神秘特效",
+        "kind": "special",
+        "duration": 25.0,
+        "group": "ex11033",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          44.14,
+          50.76,
+          64.01,
+          70.64,
+          83.87
+        ],
+        "areaOnly": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "observedFrames": {
+      "manualField": 73,
+      "autoField": 60
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "note": "以装置为中心，仅在范围内生效。",
+    "source": "https://schaledb.com/student/10135"
+  },
+  "10136": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "精确瞄准上限",
+        "kind": "other",
+        "duration": 30,
+        "recipient": "self"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "指定优先攻击的敌人。自身姿态最多 30 秒，普通技能触发后结束。",
+    "source": "https://schaledb.com/student/10136"
+  },
+  "10137": {
+    "target": "area",
+    "effects": [],
+    "conditionalFee": {
+      "kind": "flat",
+      "target": "self",
+      "skill": "ss",
+      "when": "healedDuringEx",
+      "uses": 1,
+      "count": 25,
+      "value": 2,
+      "byLevel": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    },
+    "costTags": [
+      "selfCut"
+    ],
+    "note": "维持 EX 时受治疗 25 次才使本人下次 EX 减 2。",
+    "source": "https://schaledb.com/student/10137"
+  },
+  "10138": {
+    "target": "other",
+    "effects": [
+      {
+        "label": "防御提升",
+        "kind": "other",
+        "duration": 18.0,
+        "lag": 1.5666666666666667,
+        "group": "ex103",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          6.28,
+          7.22,
+          9.1,
+          10.04,
+          11.93
+        ]
+      },
+      {
+        "label": "暴伤提升",
+        "kind": "crit",
+        "duration": 18.0,
+        "lag": 1.5666666666666667,
+        "recipient": "back",
+        "group": "ex111",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          18.34,
+          21.09,
+          26.59,
+          29.34,
+          34.84
+        ]
+      },
+      {
+        "label": "攻击提升",
+        "kind": "atk",
+        "duration": 18.0,
+        "lag": 1.5666666666666667,
+        "recipient": "back",
+        "group": "ex102",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          20.83,
+          23.95,
+          30.2,
+          33.32,
+          39.57
+        ]
+      }
+    ],
+    "priority": "cleanse",
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "前排单体解弱化并加防。后排另加攻击及暴伤 18 秒。",
+    "source": "https://schaledb.com/student/10138"
+  },
+  "10139": {
+    "target": "ally",
+    "effects": [
+      {
+        "label": "EX增伤",
+        "kind": "damage",
+        "duration": 35.0,
+        "group": "ex141",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          25.55,
+          29.38,
+          37.05,
+          40.88,
+          48.54
+        ],
+        "recipient": "area"
+      }
+    ],
+    "priority": "cleanse",
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "observedFrames": {
+      "cleanse": 63,
+      "areaBuff": 89
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "note": "选一名前排解除弱化，可选本人。随后强化本人周围。资料帧偏差较大，起点需复核。",
+    "source": "https://schaledb.com/student/10139"
+  },
+  "10140": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "战术盾上限时长",
+        "kind": "other",
+        "duration": 10.0,
+        "recipient": "self"
+      }
+    ],
+    "fee": {
+      "passive": 183,
+      "passiveByLevel": [
+        96,
+        101,
+        106,
+        125,
+        130,
+        135,
+        154,
+        159,
+        164,
+        183
+      ]
+    },
+    "conditionalFee": {
+      "kind": "regen",
+      "when": "tacticalShield",
+      "skill": "ss",
+      "target": "self",
+      "duration": 10.0,
+      "value": 854,
+      "byLevel": [
+        450,
+        472,
+        495,
+        585,
+        607,
+        629,
+        719,
+        742,
+        764,
+        854
+      ],
+      "endOnBreak": true
+    },
+    "costTags": [
+      "passiveRegen",
+      "triggerRegen"
+    ],
+    "note": "只计常驻回费。战术盾存在时额外提高 854，持续至多 10 秒，需核对破盾时刻。",
+    "source": "https://schaledb.com/student/10140"
+  },
+  "10141": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "攻击消耗本人部分生命。",
+    "source": "https://schaledb.com/student/10141"
+  },
+  "10142": {
+    "target": "team",
+    "effects": [
+      {
+        "label": "爆发特效",
+        "kind": "special",
+        "duration": 20.0,
+        "lag": 0.6666666666666666,
+        "recipient": "back",
+        "group": "ex132",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          53.61,
+          61.65,
+          77.73,
+          85.76,
+          101.85
+        ]
+      },
+      {
+        "label": "爆发特效",
+        "kind": "special",
+        "duration": 20.0,
+        "lag": 0.6666666666666666,
+        "recipient": "self",
+        "group": "ex32",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          53.61,
+          61.65,
+          77.73,
+          85.76,
+          101.85
+        ]
+      }
+    ],
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "仅本人和后排生效，按各自的覆盖组处理。",
+    "source": "https://schaledb.com/student/10142"
+  },
+  "10143": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "换牌状态",
+        "kind": "other",
+        "duration": 9,
+        "recipient": "self"
+      }
+    ],
+    "formTargets": [
+      "enemy",
+      "enemy"
+    ],
+    "stance": {
+      "startForm": 0,
+      "duration": 9,
+      "refreshForms": [],
+      "endForms": [
+        1
+      ]
+    },
+    "formEffects": {
+      "1": []
+    },
+    "costTags": [
+      "redraw"
+    ],
+    "note": "施放后立即补回。9 秒内变为另一张 3 费牌，和另一形态择一编入。",
+    "source": "https://schaledb.com/student/10143"
+  },
+  "10144": {
+    "target": "enemy",
+    "effects": [],
+    "fee": {
+      "initialPerMember": 0.71,
+      "initialPerMemberByLevel": [
+        0.37,
+        0.39,
+        0.41,
+        0.48,
+        0.5,
+        0.52,
+        0.6,
+        0.61,
+        0.63,
+        0.71
+      ],
+      "initialPerMemberScale": 7138,
+      "initialPerMemberScaleByLevel": [
+        3756,
+        3944,
+        4132,
+        4884,
+        5072,
+        5260,
+        6010,
+        6198,
+        6386,
+        7138
+      ],
+      "initialLimit": 6,
+      "initialExclusive": true
+    },
+    "costTags": [
+      "openingGain"
+    ],
+    "note": "开场按出战人数回费，含本人，最多 6 名。有其他开场回费角色时不触发。",
+    "source": "https://schaledb.com/student/10144"
+  },
+  "10145": {
+    "target": "team",
+    "effects": [],
+    "formTargets": [
+      "team",
+      "self"
+    ],
+    "formEffects": {
+      "1": []
+    },
+    "fee": {
+      "bonus": 1625,
+      "bonusByLevel": [
+        856,
+        984,
+        1240,
+        1369,
+        1625
+      ],
+      "bonusSkill": "ex",
+      "duration": 5.0,
+      "lag": 1.2333333333333334,
+      "extendBonus": true,
+      "nearestOthers": 1,
+      "nearestLimit": 3,
+      "nearestLag": 1.9,
+      "form1": {
+        "bonus": 2500,
+        "bonusByLevel": [
+          1316,
+          1513,
+          1908,
+          2105,
+          2500
+        ],
+        "bonusSkill": "ex",
+        "duration": 5.0,
+        "extendBonus": true,
+        "lag": 1.2333333333333334
+      }
+    },
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "timedRegen",
+      "frontCut",
+      "formCost"
+    ],
+    "observedFrames": {
+      "form0Regen": 37,
+      "form1Regen": 37
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "note": "首牌使最近 3 名其他前排下次减 1，后两张 0 费。自身加速每次 5 秒，专二满级 5.95 秒。",
+    "source": "https://schaledb.com/student/10145"
+  },
+  "10146": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "指定一名敌人，周围伤害视范围内敌人数变化。",
+    "source": "https://schaledb.com/student/10146"
+  },
+  "10147": {
+    "target": "other",
+    "effects": [],
+    "priority": "heal",
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "ally",
+        "lag": 0.5
+      },
+      {
+        "recipient": "self",
+        "lag": 2.566666666666667
+      }
+    ],
+    "note": "先治疗另一名前排，再治疗本人。",
+    "source": "https://schaledb.com/student/10147"
+  },
+  "10148": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "个人伤害蓄积",
+        "kind": "damage",
+        "duration": 15
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "只蓄积本人特定副技能造成的伤害，不能套用全队蓄积。",
+    "source": "https://schaledb.com/student/10148"
+  },
+  "10149": {
+    "target": "other",
+    "effects": [
+      {
+        "label": "EX增伤",
+        "kind": "damage",
+        "duration": 15.0,
+        "lag": 1.5,
+        "group": "ex141",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          36.44,
+          41.91,
+          52.84,
+          58.3,
+          69.23
+        ]
+      }
+    ],
+    "priority": "attack",
+    "formTargets": [
+      "other",
+      "other"
+    ],
+    "formEffects": {
+      "1": [
+        {
+          "label": "普攻增伤",
+          "kind": "damage",
+          "duration": 15.0,
+          "group": "ex143",
+          "extensionKind": "buff",
+          "pctByLevel": [
+            36.44,
+            41.91,
+            52.84,
+            58.3,
+            69.23
+          ]
+        }
+      ]
+    },
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "observedFrames": {
+      "form0Buff": 48,
+      "form1Buff": 60
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "note": "轮换强化 EX 和普攻，基础各 15 秒。同目标的另一形态增益会被移除。选中未持专属标记的输出时持续 3 倍。",
+    "source": "https://schaledb.com/student/10149"
+  },
+  "10150": {
+    "target": "self",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "self",
+        "lag": 1.3666666666666667
+      }
+    ],
+    "note": "治疗自己并装填，普通攻击强化到下次换弹。",
+    "source": "https://schaledb.com/student/10150"
+  },
+  "10151": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10151"
+  },
+  "10152": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "混乱",
+        "kind": "other",
+        "duration": 5.0,
+        "lag": 0.5333333333333333,
+        "durationByLevel": [
+          2.9,
+          3.1,
+          3.9,
+          4.1,
+          5.0
+        ],
+        "recipient": "enemy",
+        "control": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10152"
+  },
+  "10153": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10153"
+  },
+  "10154": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "防御提升",
+        "kind": "other",
+        "duration": 18.0,
+        "recipient": "self",
+        "group": "ex3",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          9.97,
+          10.71,
+          11.46,
+          12.21,
+          12.95
+        ]
+      },
+      {
+        "label": "振动伤害蓄积",
+        "kind": "damage",
+        "duration": 10
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "消耗全部剩余弹药。敌方蓄积伤害，自身提高防御。",
+    "source": "https://schaledb.com/student/10154"
+  },
+  "10155": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/10155"
+  },
+  "10156": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "防御穿透提升",
+        "kind": "other",
+        "duration": 42.0,
+        "lag": 1.0,
+        "recipient": "self",
+        "group": "ex31",
+        "extensionKind": "buff",
+        "flatByLevel": [
+          527,
+          606,
+          764,
+          843,
+          1001
+        ]
+      },
+      {
+        "label": "普攻增伤",
+        "kind": "damage",
+        "duration": 42.0,
+        "lag": 1.0,
+        "recipient": "self",
+        "group": "ex47",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          27.82,
+          32.0,
+          40.34,
+          44.51,
+          52.86
+        ]
+      },
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 42.0,
+        "lag": 1.0,
+        "recipient": "self",
+        "group": "ex24",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          33.88,
+          38.97,
+          49.13,
+          54.21,
+          64.38
+        ]
+      }
+    ],
+    "weaponExtend": {
+      "kind": "debuff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "穿透提升为固定数值。",
+    "source": "https://schaledb.com/student/10156"
+  },
+  "13000": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 30.0,
+        "lag": 1.2333333333333334,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -29.04,
+          -29.04,
+          -33.39,
+          -33.39,
+          -37.75
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "单体减防。同目标的 EX 减防以较晚生效的一次为准。",
+    "source": "https://schaledb.com/student/13000"
+  },
+  "13001": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "持续伤害区",
+        "kind": "other",
+        "duration": 10
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "区域内每秒结算一次。",
+    "source": "https://schaledb.com/student/13001"
+  },
+  "13002": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/13002"
+  },
+  "13003": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/13003"
+  },
+  "13004": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/13004"
+  },
+  "13005": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "恐惧",
+        "kind": "other",
+        "duration": 5.1,
+        "lag": 2.2666666666666666,
+        "durationByLevel": [
+          3.9,
+          3.9,
+          4.5,
+          4.5,
+          5.1
+        ],
+        "recipient": "enemy",
+        "control": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "自身周围敌方。",
+    "source": "https://schaledb.com/student/13005"
+  },
+  "13006": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "3 个圆形区域，实际命中数受位置影响。",
+    "source": "https://schaledb.com/student/13006"
+  },
+  "13007": {
+    "target": "area",
+    "effects": [],
+    "conditionalFee": {
+      "kind": "flat",
+      "target": "self",
+      "skill": "ns",
+      "when": "hpBelow",
+      "uses": 2,
+      "threshold": 0.2,
+      "limit": 1,
+      "requiresItem": 2,
+      "value": 4,
+      "nsLag": 1.0
+    },
+    "costTags": [
+      "selfCut"
+    ],
+    "note": "爱用品强化后，首次低于 20% 血量时本人下两次 EX 各减 4。",
+    "source": "https://schaledb.com/student/13007"
+  },
+  "13008": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "自身加攻",
+        "kind": "atk",
+        "duration": 30.0,
+        "lag": 1.4666666666666666,
+        "recipient": "self",
+        "group": "ex2",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          35.65,
+          41.0,
+          51.69,
+          57.03,
+          67.73
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "立即装填。",
+    "source": "https://schaledb.com/student/13008"
+  },
+  "13009": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "防御提升",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 0.8333333333333334,
+        "recipient": "self",
+        "group": "ex3",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          28.11,
+          32.32,
+          36.54,
+          40.75,
+          44.97
+        ]
+      },
+      {
+        "label": "嘲讽",
+        "kind": "other",
+        "duration": 6.2,
+        "lag": 1.0333333333333334,
+        "durationByLevel": [
+          4.7,
+          4.7,
+          5.4,
+          5.4,
+          6.2
+        ],
+        "recipient": "enemy",
+        "control": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "自身提高防御，周围敌人受到嘲讽。",
+    "source": "https://schaledb.com/student/13009"
+  },
+  "13010": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "护盾上限时长",
+        "kind": "other",
+        "duration": 25.0,
+        "lag": 1.4,
+        "recipient": "self",
+        "extensionKind": "buff",
+        "durationByLevel": [
+          15,
+          15,
+          20,
+          20,
+          25
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "EX 1 至 2 级至多 15 秒，3 至 4 级 20 秒，5 级 25 秒。",
+    "source": "https://schaledb.com/student/13010"
+  },
+  "13011": {
+    "target": "area",
+    "effects": [],
+    "conditionalEffects": [
+      {
+        "when": "teammate",
+        "effects": [
+          {
+            "label": "灼烧",
+            "kind": "other",
+            "duration": 20.0,
+            "lag": 2.3666666666666667,
+            "period": 4.0,
+            "recipient": "enemy"
+          }
+        ],
+        "character": "Midori"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "扇形范围。绿同队才附加 20 秒灼烧。",
+    "source": "https://schaledb.com/student/13011"
+  },
+  "13012": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "命中降低",
+        "kind": "other",
+        "duration": 20.0,
+        "recipient": "enemy",
+        "group": "ex11505",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -26.1,
+          -26.1,
+          -30.01,
+          -30.01,
+          -30.01
+        ],
+        "areaOnly": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "烟幕内的敌人降低命中，离开后不再生效。",
+    "source": "https://schaledb.com/student/13012"
+  },
+  "13013": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/13013"
+  },
+  "13014": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/13014"
+  },
+  "16000": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/16000"
+  },
+  "16001": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 2.6333333333333333,
+        "recipient": "self",
+        "group": "ex24",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          30.2,
+          34.73,
+          43.78,
+          48.31,
+          57.37
+        ]
+      }
+    ],
+    "movement": "self",
+    "costTags": [
+      "standard"
+    ],
+    "note": "指定方向突进，攻速提升只给本人。",
+    "source": "https://schaledb.com/student/16001"
+  },
+  "16002": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "护盾上限时长",
+        "kind": "other",
+        "duration": 13.0,
+        "extensionKind": "buff"
+      }
+    ],
+    "movement": "allies",
+    "costTags": [
+      "standard"
+    ],
+    "note": "至多 4 名队友位移后获得护盾。",
+    "source": "https://schaledb.com/student/16002"
+  },
+  "16003": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "眩晕",
+        "kind": "other",
+        "duration": 4.1,
+        "durationByLevel": [
+          0.0,
+          0.0,
+          3.6,
+          3.6,
+          4.1
+        ],
+        "recipient": "enemy",
+        "control": true,
+        "minEx": 3
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "EX 3 级起附加眩晕。",
+    "source": "https://schaledb.com/student/16003"
+  },
+  "16004": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "自身加攻",
+        "kind": "atk",
+        "duration": 30.0,
+        "lag": 1.9666666666666666,
+        "recipient": "self",
+        "group": "ex2",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          29.12,
+          33.49,
+          37.86,
+          42.23,
+          46.6
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "立即装填并强化普通攻击。",
+    "source": "https://schaledb.com/student/16004"
+  },
+  "16005": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "普攻强化",
+        "kind": "other",
+        "recipient": "self",
+        "duration": 30,
+        "durationByLevel": [
+          20,
+          20,
+          25,
+          25,
+          30
+        ],
+        "lag": 1.6666666666666667
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "普通攻击变为两段并附加伤害。",
+    "source": "https://schaledb.com/student/16005"
+  },
+  "16006": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "眩晕",
+        "kind": "other",
+        "duration": 3.1,
+        "lag": 0.6666666666666666,
+        "durationByLevel": [
+          2.4,
+          2.4,
+          2.8,
+          2.8,
+          3.1
+        ],
+        "recipient": "enemy",
+        "control": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "从指定敌人开始弹射，后续目标的眩晕时间可能错开。",
+    "source": "https://schaledb.com/student/16006"
+  },
+  "16007": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "暴伤提升",
+        "kind": "crit",
+        "duration": 30.0,
+        "lag": 4.266666666666667,
+        "group": "ex111",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          13.9,
+          14.94,
+          17.02,
+          18.06,
+          20.14
+        ]
+      },
+      {
+        "label": "暴击值提升",
+        "kind": "crit",
+        "duration": 30.0,
+        "lag": 4.266666666666667,
+        "group": "ex109",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          13.9,
+          14.94,
+          17.02,
+          18.06,
+          20.14
+        ]
+      },
+      {
+        "label": "射程降低",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 4.266666666666667,
+        "group": "ex618",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -38.59,
+          -38.59,
+          -38.59,
+          -38.59,
+          -38.59
+        ]
+      },
+      {
+        "label": "移速提升",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 4.266666666666667,
+        "group": "ex112",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          30.87,
+          30.87,
+          30.87,
+          30.87,
+          30.87
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "本人周围友方。同时提高移速，缩短射程。",
+    "source": "https://schaledb.com/student/16007"
+  },
+  "16008": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "自身加攻",
+        "kind": "atk",
+        "duration": 46.0,
+        "lag": 4.7,
+        "recipient": "self",
+        "group": "ex2",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          36.57,
+          42.05,
+          53.02,
+          58.5,
+          69.47
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/16008"
+  },
+  "16009": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "灼烧",
+        "kind": "other",
+        "duration": 20.0,
+        "lag": 1.0,
+        "period": 4.0,
+        "recipient": "enemy"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "直线上首名命中的敌人。",
+    "source": "https://schaledb.com/student/16009"
+  },
+  "16010": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "应援持续伤害",
+        "kind": "other",
+        "duration": 120.0,
+        "period": 4.0,
+        "recipient": "enemy"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "每 4 秒结算一次持续伤害。",
+    "source": "https://schaledb.com/student/16010"
+  },
+  "16011": {
+    "target": "enemy",
+    "effects": [],
+    "conditionalFee": {
+      "kind": "extraSpend",
+      "when": "ex",
+      "skill": "ex",
+      "limit": 2,
+      "pctPerUnit": 30
+    },
+    "costTags": [
+      "extraSpend"
+    ],
+    "note": "最多额外消耗 2 费。常规减费仅改基础费。",
+    "source": "https://schaledb.com/student/16011"
+  },
+  "16012": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/16012"
+  },
+  "16013": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/16013"
+  },
+  "16014": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "攻击提升",
+        "kind": "atk",
+        "duration": 35.0,
+        "lag": 1.9,
+        "group": "ex102",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          26.46,
+          30.43,
+          38.36,
+          42.33,
+          50.27
+        ],
+        "excludeSelf": true
+      }
+    ],
+    "formTargets": [
+      "area",
+      "area"
+    ],
+    "formEffects": {
+      "1": []
+    },
+    "costTags": [
+      "formCost"
+    ],
+    "note": "不含本人。搭乘虎丸期间换为 5 费攻击。",
+    "source": "https://schaledb.com/student/16014"
+  },
+  "16015": {
+    "target": "self",
+    "effects": [
+      {
+        "label": "爆发特效",
+        "kind": "special",
+        "duration": 30.0,
+        "lag": 1.4,
+        "recipient": "self",
+        "group": "ex32",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          95.82,
+          110.18,
+          138.93,
+          153.29,
+          182.04
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/16015"
+  },
+  "16016": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 1.8666666666666667,
+        "group": "ex124",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          13.04,
+          15.0,
+          18.9,
+          20.86,
+          24.77
+        ],
+        "excludeSelf": true,
+        "maxTargets": 3
+      },
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 1.8666666666666667,
+        "recipient": "self",
+        "group": "ex24",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          13.04,
+          15.0,
+          18.9,
+          20.86,
+          24.77
+        ]
+      }
+    ],
+    "movement": "allies",
+    "spentStacks": {
+      "fromMembers": "otherMembers",
+      "perCost": 1,
+      "cap": 30,
+      "consumeMultiple": 10,
+      "consumeOn": "ns",
+      "nsInterval": 30,
+      "onSelfEx": 5
+    },
+    "costTags": [
+      "spentStacks"
+    ],
+    "note": "本人和至多 3 名其他队友位移并提升攻速。其他队员花费会为本人叠层，最多 30 层。",
+    "source": "https://schaledb.com/student/16016"
+  },
+  "16017": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "自身加攻",
+        "kind": "atk",
+        "duration": 22.0,
+        "lag": 4.233333333333333,
+        "recipient": "self",
+        "group": "ex2",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          14.76,
+          16.98,
+          21.4,
+          23.62,
+          28.05
+        ]
+      },
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 22.0,
+        "lag": 4.233333333333333,
+        "recipient": "self",
+        "group": "ex24",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          35.42,
+          40.73,
+          51.36,
+          56.67,
+          67.3
+        ]
+      }
+    ],
+    "movement": "self",
+    "costTags": [
+      "standard"
+    ],
+    "note": "位移路径上的敌人会被击退，位移结束后强化本人。",
+    "source": "https://schaledb.com/student/16017"
+  },
+  "16018": {
+    "target": "enemy",
+    "effects": [],
+    "targetOptions": [
+      "enemy",
+      "self"
+    ],
+    "formTargets": [
+      "enemy",
+      "enemy",
+      "self"
+    ],
+    "formEffects": {
+      "1": [
+        {
+          "label": "眩晕",
+          "kind": "other",
+          "duration": 6.1,
+          "lag": 1.3666666666666667,
+          "durationByLevel": [
+            3.8,
+            3.8,
+            5.0,
+            5.0,
+            6.1
+          ],
+          "recipient": "enemy",
+          "control": true
+        }
+      ],
+      "2": [
+        {
+          "label": "召唤上限时长",
+          "kind": "other",
+          "duration": 40.0
+        }
+      ]
+    },
+    "costTags": [
+      "formCost"
+    ],
+    "note": "选敌人是 4 费弹射攻击，选自己是 2 费召唤，召唤物最多存在 40 秒。",
+    "source": "https://schaledb.com/student/16018"
+  },
+  "16019": {
+    "target": "enemy",
+    "effects": [],
+    "targetOptions": [
+      "enemy",
+      "other"
+    ],
+    "conditionalEffects": [
+      {
+        "when": "enemyAtCharge",
+        "effects": [
+          {
+            "label": "眩晕",
+            "kind": "other",
+            "duration": 3.0,
+            "durationByLevel": [
+              2.3,
+              2.3,
+              2.7,
+              2.7,
+              3.0
+            ],
+            "recipient": "enemy",
+            "control": true
+          }
+        ],
+        "charge": 0
+      },
+      {
+        "when": "enemyAtCharge",
+        "effects": [
+          {
+            "label": "眩晕",
+            "kind": "other",
+            "duration": 4.3,
+            "durationByLevel": [
+              3.3,
+              3.3,
+              3.8,
+              3.8,
+              4.3
+            ],
+            "recipient": "enemy",
+            "control": true
+          }
+        ],
+        "charge": 1
+      },
+      {
+        "when": "enemyAtCharge",
+        "effects": [
+          {
+            "label": "眩晕",
+            "kind": "other",
+            "duration": 5.6,
+            "durationByLevel": [
+              4.3,
+              4.3,
+              4.9,
+              4.9,
+              5.6
+            ],
+            "recipient": "enemy",
+            "control": true
+          }
+        ],
+        "charge": 2
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "选敌人时造成伤害和眩晕，选其他前排时治疗并净化。充能影响眩晕时长和净化数量。",
+    "source": "https://schaledb.com/student/16019"
+  },
+  "16020": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "自身加攻",
+        "kind": "atk",
+        "duration": 35.0,
+        "lag": 3.8666666666666667,
+        "recipient": "self",
+        "group": "ex2",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          32.69,
+          37.6,
+          47.4,
+          52.31,
+          62.12
+        ]
+      },
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 35.0,
+        "lag": 3.8666666666666667,
+        "recipient": "self",
+        "group": "ex24",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          47.0,
+          54.04,
+          68.14,
+          75.19,
+          89.28
+        ]
+      },
+      {
+        "label": "射程提升",
+        "kind": "other",
+        "duration": 35.0,
+        "lag": 3.8666666666666667,
+        "recipient": "self",
+        "group": "ex18",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          46.04,
+          46.04,
+          46.04,
+          46.04,
+          46.04
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "只改变本人的优先攻击目标，并提高自身能力。",
+    "source": "https://schaledb.com/student/16020"
+  },
+  "20000": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "5 个圆形区域，实际命中数受站位影响。",
+    "source": "https://schaledb.com/student/20000"
+  },
+  "20001": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "对超大型敌人附加伤害。",
+    "source": "https://schaledb.com/student/20001"
+  },
+  "20002": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "持续伤害区",
+        "kind": "other",
+        "duration": 8
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "区域内每秒结算一次。",
+    "source": "https://schaledb.com/student/20002"
+  },
+  "20003": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/20003"
+  },
+  "20004": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "闪避降低",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 1.5,
+        "recipient": "enemy",
+        "group": "ex607",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -30.11,
+          -30.11,
+          -34.63,
+          -34.63,
+          -39.15
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/20004"
+  },
+  "20005": {
+    "target": "none",
+    "effects": [
+      {
+        "label": "召唤上限时长",
+        "kind": "other",
+        "duration": 50.0
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "战术支援载具，同场限一辆。",
+    "source": "https://schaledb.com/student/20005"
+  },
+  "20006": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "持续伤害区",
+        "kind": "other",
+        "duration": 20
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "矩形区域内每秒结算一次。",
+    "source": "https://schaledb.com/student/20006"
+  },
+  "20007": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "范围加攻",
+        "kind": "atk",
+        "duration": 26.0,
+        "group": "summon11002",
+        "extensionKind": "buff",
+        "areaOnly": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "在指定圆内治疗，并在中心召唤。友方要留在范围内才能持续获得攻击提升。",
+    "source": "https://schaledb.com/student/20007"
+  },
+  "20008": {
+    "target": "ally",
+    "effects": [
+      {
+        "label": "暴击值提升",
+        "kind": "crit",
+        "duration": 16.0,
+        "lag": 1.0,
+        "group": "ex109",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          27.25,
+          29.29,
+          33.37,
+          35.42,
+          39.51
+        ]
+      },
+      {
+        "label": "暴伤提升",
+        "kind": "crit",
+        "duration": 16.0,
+        "lag": 1.0,
+        "group": "ex111",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          50.59,
+          54.39,
+          61.98,
+          65.77,
+          73.36
+        ]
+      }
+    ],
+    "priority": "attack",
+    "costTags": [
+      "standard"
+    ],
+    "note": "两个效果分别计算。正月风华只覆盖其中的暴伤。",
+    "source": "https://schaledb.com/student/20008"
+  },
+  "20009": {
+    "target": "none",
+    "effects": [
+      {
+        "label": "召唤上限时长",
+        "kind": "other",
+        "duration": 50.0
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "战术支援载具，同场限一辆。",
+    "source": "https://schaledb.com/student/20009"
+  },
+  "20010": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "召唤上限时长",
+        "kind": "other",
+        "duration": 32
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "指定位置召唤，范围内分次治疗。",
+    "source": "https://schaledb.com/student/20010"
+  },
+  "20011": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "敌方暴伤降低",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 3.8666666666666667,
+        "recipient": "enemy",
+        "group": "ex611",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -21.31,
+          -21.31,
+          -24.5,
+          -24.5,
+          -27.7
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "环形扇区，降低敌人造成的暴击伤害。",
+    "source": "https://schaledb.com/student/20011"
+  },
+  "20012": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "召唤上限时长",
+        "kind": "other",
+        "duration": 50.0
+      }
+    ],
+    "costTags": [
+      "exLevel"
+    ],
+    "note": "同一时间限一辆战术支援载具。",
+    "source": "https://schaledb.com/student/20012"
+  },
+  "20013": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "眩晕",
+        "kind": "other",
+        "duration": 7.5,
+        "lag": 3.7666666666666666,
+        "durationByLevel": [
+          5.7,
+          5.7,
+          6.6,
+          6.6,
+          7.5
+        ],
+        "recipient": "enemy",
+        "control": true,
+        "armor": "HeavyArmor"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "仅重装甲敌人受眩晕影响。",
+    "source": "https://schaledb.com/student/20013"
+  },
+  "20014": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "眩晕",
+        "kind": "other",
+        "duration": 5.1,
+        "lag": 3.533333333333333,
+        "durationByLevel": [
+          3.9,
+          3.9,
+          4.5,
+          4.5,
+          5.1
+        ],
+        "recipient": "enemy",
+        "control": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/20014"
+  },
+  "20015": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "护盾上限时长",
+        "kind": "other",
+        "duration": 16.0,
+        "lag": 1.6666666666666667,
+        "extensionKind": "buff"
+      }
+    ],
+    "conditionalFee": {
+      "kind": "flat",
+      "target": "self",
+      "skill": "ns",
+      "when": "ns",
+      "uses": 1,
+      "interval": 40,
+      "limit": 3,
+      "byActivation": [
+        1,
+        2,
+        3
+      ],
+      "requiresItem": 2
+    },
+    "costTags": [
+      "selfCut"
+    ],
+    "note": "爱用品强化后，普通技能每 40 秒触发。前三次分别使自己下次 EX 减 1、2、3 费。",
+    "source": "https://schaledb.com/student/20015"
+  },
+  "20016": {
+    "target": "none",
+    "effects": [
+      {
+        "label": "召唤上限时长",
+        "kind": "other",
+        "duration": 55.0
+      }
+    ],
+    "costTags": [
+      "exLevel"
+    ],
+    "note": "同一时间限一辆战术支援载具。",
+    "source": "https://schaledb.com/student/20016"
+  },
+  "20017": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 30.0,
+        "lag": 3.033333333333333,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "直线上首个命中目标。队伍中至少 3 名阿里乌斯学生时降幅更高。",
+    "source": "https://schaledb.com/student/20017"
+  },
+  "20018": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "灼烧",
+        "kind": "other",
+        "duration": 20.0,
+        "lag": 4.066666666666666,
+        "period": 4.0,
+        "recipient": "enemy"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/20018"
+  },
+  "20019": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "地雷上限时长",
+        "kind": "other",
+        "duration": 90
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "敌人进入范围后引爆。地雷最多存在 90 秒。",
+    "source": "https://schaledb.com/student/20019"
+  },
+  "20020": {
+    "target": "ally",
+    "effects": [
+      {
+        "label": "攻击提升",
+        "kind": "atk",
+        "duration": 13.0,
+        "lag": 1.0,
+        "group": "ex102",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          55.28,
+          63.57,
+          80.15,
+          88.44,
+          105.03
+        ]
+      }
+    ],
+    "priority": "attack",
+    "fee": {
+      "teamRegen": 0.2029,
+      "teamRegenByLevel": [
+        0.1068,
+        0.1121,
+        0.1175,
+        0.1389,
+        0.1442,
+        0.1495,
+        0.1709,
+        0.1762,
+        0.1815,
+        0.2029
+      ]
+    },
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "teamRegen"
+    ],
+    "note": "基础 13 秒，专二被动满级 15.47 秒。与其他同类全队回费副技能不叠加。",
+    "source": "https://schaledb.com/student/20020"
+  },
+  "20021": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "持续治疗",
+        "kind": "other",
+        "duration": 60.0,
+        "lag": 3.066666666666667,
+        "period": 4.0
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "圆内友方。治疗量与圣诞层数有关。",
+    "source": "https://schaledb.com/student/20021"
+  },
+  "20022": {
+    "target": "ally",
+    "effects": [
+      {
+        "label": "暴伤提升",
+        "kind": "crit",
+        "duration": 35.0,
+        "lag": 2.0,
+        "group": "ex111",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          18.35,
+          21.1,
+          26.61,
+          29.36,
+          32.11
+        ]
+      }
+    ],
+    "priority": "attack",
+    "fee": {
+      "half": 1,
+      "halfByLevel": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "lag": 2.0
+    },
+    "costTags": [
+      "exLevel",
+      "half"
+    ],
+    "note": "目标下次 EX 半费。减费和暴伤分别覆盖，未消耗的旧减费会被替换。",
+    "source": "https://schaledb.com/student/20022"
+  },
+  "20023": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "贯穿伤害蓄积",
+        "kind": "damage",
+        "duration": 15
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "蓄积结束后追加伤害，受攻击力上限限制，无法暴击。",
+    "source": "https://schaledb.com/student/20023"
+  },
+  "20024": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 15.0,
+        "lag": 1.5666666666666667,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff",
+        "armor": "LightArmor"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "仅轻装甲敌人受到减防。",
+    "source": "https://schaledb.com/student/20024"
+  },
+  "20025": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "暴击抵抗降低",
+        "kind": "crit",
+        "duration": 50.0,
+        "lag": 1.4333333333333333,
+        "recipient": "enemy",
+        "group": "ex622",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -21.84,
+          -25.12,
+          -31.67,
+          -34.95,
+          -41.5
+        ]
+      },
+      {
+        "label": "暴伤抵抗降低",
+        "kind": "crit",
+        "duration": 50.0,
+        "lag": 1.4333333333333333,
+        "recipient": "enemy",
+        "group": "ex623",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -21.84,
+          -25.12,
+          -31.67,
+          -34.95,
+          -41.5
+        ]
+      }
+    ],
+    "fee": {
+      "teamRegen": 0.2029,
+      "teamRegenByLevel": [
+        0.1068,
+        0.1121,
+        0.1175,
+        0.1389,
+        0.1442,
+        0.1495,
+        0.1709,
+        0.1762,
+        0.1815,
+        0.2029
+      ]
+    },
+    "weaponExtend": {
+      "kind": "debuff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "teamRegen"
+    ],
+    "note": "全队回费副技能与同类不叠加。",
+    "source": "https://schaledb.com/student/20025"
+  },
+  "20026": {
+    "target": "area",
+    "effects": [],
+    "conditionalFee": {
+      "kind": "extraSpend",
+      "when": "ex",
+      "skill": "ex",
+      "limit": 3,
+      "pctPerUnit": 35
+    },
+    "costTags": [
+      "extraSpend"
+    ],
+    "note": "最多额外消耗 3 费。常规减费仅改基础费。",
+    "source": "https://schaledb.com/student/20026"
+  },
+  "20027": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 30.0,
+        "lag": 1.5333333333333334,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -18.04,
+          -20.75,
+          -26.16,
+          -28.86,
+          -34.27
+        ]
+      }
+    ],
+    "fee": {
+      "teamRegen": 0.2029,
+      "teamRegenByLevel": [
+        0.1068,
+        0.1121,
+        0.1175,
+        0.1389,
+        0.1442,
+        0.1495,
+        0.1709,
+        0.1762,
+        0.1815,
+        0.2029
+      ],
+      "firstOthers": 1,
+      "firstLag": 1.0
+    },
+    "costTags": [
+      "teamRegen",
+      "openingCut"
+    ],
+    "observedFrames": {
+      "defenseDown": 46,
+      "attackHit": 51
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "note": "开场其他队员下次 EX 减 1，同时提高暴击值 60 秒。减防与伤害分开生效。",
+    "source": "https://schaledb.com/student/20027"
+  },
+  "20028": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/20028"
+  },
+  "20029": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 20.0,
+        "group": "ex11023",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          16.66,
+          16.66,
+          21.66,
+          26.65,
+          31.65
+        ],
+        "areaOnly": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "掩体附近的友方。",
+    "source": "https://schaledb.com/student/20029"
+  },
+  "20030": {
+    "target": "area",
+    "effects": [],
+    "movement": "allies",
+    "costTags": [
+      "standard"
+    ],
+    "note": "至多 4 名友方位移并回复生命。",
+    "source": "https://schaledb.com/student/20030"
+  },
+  "20031": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "范围持续治疗",
+        "kind": "other",
+        "duration": 30
+      }
+    ],
+    "costTags": [
+      "exLevel"
+    ],
+    "note": "圆内每 4 秒治疗一次。",
+    "source": "https://schaledb.com/student/20031"
+  },
+  "20032": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "护盾上限时长",
+        "kind": "other",
+        "duration": 30.0,
+        "extensionKind": "buff"
+      },
+      {
+        "label": "攻击提升",
+        "kind": "atk",
+        "duration": 30.0,
+        "group": "ex102",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          0.0,
+          0.0,
+          10.27,
+          10.27,
+          12.64
+        ],
+        "durationByLevel": [
+          0,
+          0,
+          30.0,
+          30.0,
+          30.0
+        ],
+        "minEx": 3
+      }
+    ],
+    "movement": "allies",
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "至多 6 名队友位移。EX 3 级起另加攻 30 秒。",
+    "source": "https://schaledb.com/student/20032"
+  },
+  "20033": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "伤害按区域内敌人数变化。",
+    "source": "https://schaledb.com/student/20033"
+  },
+  "20034": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "召唤上限时长",
+        "kind": "other",
+        "duration": 30.0
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "同一时间限一辆战术支援载具。载具自身技能另算。",
+    "source": "https://schaledb.com/student/20034"
+  },
+  "20035": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "范围加攻",
+        "kind": "atk",
+        "duration": 45.0,
+        "lag": 1.0,
+        "group": "ex11002",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          37.22,
+          42.8,
+          53.97,
+          59.55,
+          70.71
+        ],
+        "areaOnly": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "在圆内才生效，和普通单体加攻属于不同组。",
+    "source": "https://schaledb.com/student/20035"
+  },
+  "20036": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/20036"
+  },
+  "20037": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "三个同心区域的伤害不同。",
+    "source": "https://schaledb.com/student/20037"
+  },
+  "20038": {
+    "target": "area",
+    "effects": [],
+    "movement": "both",
+    "conditionalEffects": [
+      {
+        "when": "allyInRange",
+        "effects": [
+          {
+            "label": "护盾上限时长",
+            "kind": "other",
+            "duration": 25.0,
+            "lag": 0.7,
+            "extensionKind": "buff"
+          }
+        ]
+      },
+      {
+        "when": "enemyInRange",
+        "effects": [
+          {
+            "label": "防御降低",
+            "kind": "def",
+            "duration": 25.0,
+            "lag": 0.7,
+            "recipient": "enemy",
+            "group": "ex603",
+            "extensionKind": "debuff",
+            "pctByLevel": [
+              -13.03,
+              -14.98,
+              -18.89,
+              -20.84,
+              -24.75
+            ]
+          }
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "至多 5 名目标。友方护盾或敌方减防，各 25 秒，需按实际选中目标设置。",
+    "source": "https://schaledb.com/student/20038"
+  },
+  "20039": {
+    "target": "ally",
+    "effects": [
+      {
+        "label": "EX增伤",
+        "kind": "damage",
+        "duration": 15.0,
+        "lag": 1.6333333333333333,
+        "group": "ex141",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          42.48,
+          48.85,
+          61.59,
+          67.96,
+          80.7
+        ]
+      }
+    ],
+    "priority": "attack",
+    "fee": {
+      "teamRegen": 0.2029,
+      "teamRegenByLevel": [
+        0.1068,
+        0.1121,
+        0.1175,
+        0.1389,
+        0.1442,
+        0.1495,
+        0.1709,
+        0.1762,
+        0.1815,
+        0.2029
+      ]
+    },
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "teamRegen"
+    ],
+    "observedFrames": {
+      "exBuff": 50
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "note": "基础 15 秒，专二被动满级 17.85 秒。全队回费副技能与同类不叠加。",
+    "source": "https://schaledb.com/student/20039"
+  },
+  "20040": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "防御穿透提升",
+        "kind": "other",
+        "duration": 7.0,
+        "recipient": "self",
+        "group": "ex31",
+        "extensionKind": "buff",
+        "flatByLevel": [
+          366,
+          421,
+          531,
+          586,
+          696
+        ]
+      }
+    ],
+    "conditionalFee": {
+      "kind": "extraSpend",
+      "when": "ex",
+      "skill": "ex",
+      "limit": 3,
+      "pctPerUnit": 35
+    },
+    "costTags": [
+      "extraSpend"
+    ],
+    "note": "本人穿透提高 7 秒。最多额外消耗 3 费，常规减费只改基础费。",
+    "source": "https://schaledb.com/student/20040"
+  },
+  "20041": {
+    "target": "ally",
+    "effects": [
+      {
+        "label": "攻击提升",
+        "kind": "atk",
+        "duration": 20.0,
+        "lag": 3.7666666666666666,
+        "group": "ex102",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          35.49,
+          38.15,
+          43.47,
+          46.13,
+          51.45
+        ]
+      }
+    ],
+    "priority": "copy",
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "copyCost": {
+      "baseReduction": 1,
+      "floor": 0,
+      "uses": 1
+    },
+    "costTags": [
+      "copy",
+      "redraw"
+    ],
+    "observedFrames": {
+      "attackUp": 114,
+      "copyReady": 115,
+      "autoReady": 116
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "note": "补入目标 EX 的一次性复制牌。先将基础费减 1，最低为 0，再算减费。复制完成和加攻时刻不同。",
+    "source": "https://schaledb.com/student/20041"
+  },
+  "20042": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/20042"
+  },
+  "20043": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "范围加攻",
+        "kind": "atk",
+        "duration": 30.0,
+        "group": "summon11002",
+        "extensionKind": "buff",
+        "areaOnly": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "在指定圆内治疗并召唤，友方要留在范围内才能持续获得攻击提升。",
+    "source": "https://schaledb.com/student/20043"
+  },
+  "20044": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "弱点打击",
+        "kind": "damage",
+        "duration": 20.0,
+        "recipient": "enemy"
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/20044"
+  },
+  "20045": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/20045"
+  },
+  "20046": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "防御降低",
+        "kind": "def",
+        "duration": 26.0,
+        "lag": 1.8666666666666667,
+        "recipient": "enemy",
+        "group": "ex603",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -17.54,
+          -20.17,
+          -25.44,
+          -28.06,
+          -33.32
+        ]
+      }
+    ],
+    "fee": {
+      "teamRegen": 0.2029,
+      "teamRegenByLevel": [
+        0.1068,
+        0.1121,
+        0.1175,
+        0.1389,
+        0.1442,
+        0.1495,
+        0.1709,
+        0.1762,
+        0.1815,
+        0.2029
+      ]
+    },
+    "costTags": [
+      "teamRegen"
+    ],
+    "note": "圆内敌人。全队回费副技能与同类不叠加。",
+    "source": "https://schaledb.com/student/20046"
+  },
+  "20047": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "召唤上限时长",
+        "kind": "other",
+        "duration": 30.0
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "吊床提前损毁会缩短持续时间。",
+    "source": "https://schaledb.com/student/20047"
+  },
+  "20048": {
+    "target": "ally",
+    "effects": [
+      {
+        "label": "暴伤提升",
+        "kind": "crit",
+        "duration": 26.0,
+        "lag": 2.7,
+        "group": "ex111",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          54.25,
+          58.32,
+          66.46,
+          70.52,
+          78.66
+        ]
+      },
+      {
+        "label": "费用透支",
+        "kind": "other",
+        "duration": 26.0,
+        "extensionKind": "buff"
+      }
+    ],
+    "priority": "attack",
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "conditionalFee": {
+      "kind": "overdraft",
+      "when": "fullTeamAlive",
+      "skill": "ex",
+      "target": "ally",
+      "floor": -5,
+      "duration": 26.0,
+      "extend": true
+    },
+    "costTags": [
+      "overdraft"
+    ],
+    "observedFrames": {
+      "exBuff": 81
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "note": "满编且无人退场时，目标最低可透支到负 5 费。手动核对余额。",
+    "source": "https://schaledb.com/student/20048"
+  },
+  "20049": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "各目标伤害随其弱化状态数量变化。",
+    "source": "https://schaledb.com/student/20049"
+  },
+  "20050": {
+    "target": "ally",
+    "effects": [
+      {
+        "label": "攻速提升",
+        "kind": "other",
+        "duration": 24.0,
+        "lag": 1.9333333333333333,
+        "group": "ex124",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          52.97,
+          60.92,
+          76.81,
+          84.75,
+          100.64
+        ]
+      }
+    ],
+    "priority": "attack",
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/20050"
+  },
+  "20051": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "召唤上限时长",
+        "kind": "other",
+        "duration": 22.0
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "observedFrames": {
+      "summon": 85
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "note": "在指定位置变身登场，存在时间上限 22 秒。",
+    "source": "https://schaledb.com/student/20051"
+  },
+  "20052": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "移速降低",
+        "kind": "other",
+        "duration": 13.0,
+        "lag": 0.7,
+        "recipient": "enemy",
+        "group": "ex612",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -16.96,
+          -19.51,
+          -24.59,
+          -27.13,
+          -32.22
+        ]
+      }
+    ],
+    "movement": "enemies",
+    "conditionalEffects": [
+      {
+        "when": "chance",
+        "effects": [
+          {
+            "label": "眩晕",
+            "kind": "other",
+            "duration": 6.1,
+            "lag": 0.6666666666666666,
+            "durationByLevel": [
+              4.4,
+              4.7,
+              5.5,
+              5.6,
+              6.1
+            ],
+            "recipient": "enemy",
+            "control": true
+          }
+        ],
+        "chanceByLevel": [
+          0.122,
+          0.244,
+          0.366,
+          0.488,
+          0.61
+        ]
+      }
+    ],
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "至多 5 名敌人位移并减速。概率眩晕需额外判断。",
+    "source": "https://schaledb.com/student/20052"
+  },
+  "20053": {
+    "target": "ally",
+    "effects": [],
+    "priority": "heal",
+    "fee": {
+      "teamRegen": 0.2029,
+      "teamRegenByLevel": [
+        0.1068,
+        0.1121,
+        0.1175,
+        0.1389,
+        0.1442,
+        0.1495,
+        0.1709,
+        0.1762,
+        0.1815,
+        0.2029
+      ],
+      "firstOthers": 1,
+      "firstLag": 1.0
+    },
+    "costTags": [
+      "teamRegen",
+      "openingCut"
+    ],
+    "observedFrames": {
+      "heal": 63
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "healTimings": [
+      {
+        "recipient": "ally",
+        "lag": 1.9666666666666666
+      }
+    ],
+    "note": "开场其他队员下次 EX 减 1，同时加攻 60 秒。与泳装白子同队时互相减费，其他人只减 1。",
+    "source": "https://schaledb.com/student/20053"
+  },
+  "20054": {
+    "target": "ally",
+    "effects": [
+      {
+        "label": "召唤上限时长",
+        "kind": "other",
+        "duration": 30.0
+      }
+    ],
+    "priority": "attack",
+    "fee": {
+      "teamRegen": 0.2029,
+      "teamRegenByLevel": [
+        0.1068,
+        0.1121,
+        0.1175,
+        0.1389,
+        0.1442,
+        0.1495,
+        0.1709,
+        0.1762,
+        0.1815,
+        0.2029
+      ]
+    },
+    "costTags": [
+      "teamRegen"
+    ],
+    "observedFrames": {
+      "summon": 30
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "healTimings": [
+      {
+        "recipient": "area",
+        "lag": 1.5
+      }
+    ],
+    "note": "指定一名前排，3 秒内治疗其周围 5 次。普通技能优先给该目标加暴伤。载具最多存在 30 秒。",
+    "source": "https://schaledb.com/student/20054"
+  },
+  "20055": {
+    "target": "ally",
+    "effects": [],
+    "priority": "attack",
+    "conditionalEffects": [
+      {
+        "when": "recipientUsesDiscount",
+        "effects": [
+          {
+            "label": "攻击提升",
+            "kind": "atk",
+            "duration": 9.0,
+            "group": "ex102",
+            "extensionKind": "buff",
+            "pctByLevel": [
+              21.96,
+              25.26,
+              31.85,
+              35.14,
+              41.72
+            ]
+          }
+        ]
+      }
+    ],
+    "fee": {
+      "half": 3,
+      "halfByLevel": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "lag": 2.1333333333333333
+    },
+    "costTags": [
+      "half"
+    ],
+    "note": "目标下 3 次 EX 半费。目标每次使用受减费影响的 EX 才加攻 9 秒，需手动对齐。",
+    "source": "https://schaledb.com/student/20055"
+  },
+  "20056": {
+    "target": "ally",
+    "effects": [
+      {
+        "label": "暴伤提升",
+        "kind": "crit",
+        "duration": 30.0,
+        "lag": 1.5,
+        "group": "ex111",
+        "extensionKind": "buff",
+        "recipient": "team"
+      }
+    ],
+    "priority": "cleanse",
+    "costTags": [
+      "standard"
+    ],
+    "note": "选中目标解除弱化，暴伤提升覆盖所有前排。成功解除时提高幅度为 3 倍。",
+    "source": "https://schaledb.com/student/20056"
+  },
+  "20057": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "特效易伤",
+        "kind": "special",
+        "duration": 27.0,
+        "lag": 0.7333333333333333,
+        "recipient": "enemy",
+        "group": "ex646",
+        "extensionKind": "debuff",
+        "armor": "LightArmor"
+      },
+      {
+        "label": "普攻增伤",
+        "kind": "damage",
+        "duration": 10.0,
+        "recipient": "self",
+        "group": "ex47",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          44.2,
+          50.83,
+          64.09,
+          70.72,
+          83.97
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "仅轻装甲敌人的被特效伤害增加。普攻强化给本人。",
+    "source": "https://schaledb.com/student/20057"
+  },
+  "20058": {
+    "target": "ally",
+    "effects": [],
+    "priority": "heal",
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "ally",
+        "lag": 1.0666666666666667
+      }
+    ],
+    "note": "净化并治疗一名前排。",
+    "source": "https://schaledb.com/student/20058"
+  },
+  "20059": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/20059"
+  },
+  "20060": {
+    "target": "ally",
+    "effects": [],
+    "priority": "attack",
+    "targetCount": 2,
+    "formTargets": [
+      "ally",
+      "team"
+    ],
+    "formEffects": {
+      "1": [
+        {
+          "label": "暴伤提升",
+          "kind": "crit",
+          "duration": 28.0,
+          "group": "ex111",
+          "extensionKind": "buff"
+        }
+      ]
+    },
+    "fee": {
+      "teamRegen": 0.2029,
+      "teamRegenByLevel": [
+        0.1068,
+        0.1121,
+        0.1175,
+        0.1389,
+        0.1442,
+        0.1495,
+        0.1709,
+        0.1762,
+        0.1815,
+        0.2029
+      ]
+    },
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "spentStacks": {
+      "fromMembers": "buddies",
+      "perPaidEx": 3,
+      "cap": 12,
+      "permanentAtCap": true
+    },
+    "costTags": [
+      "teamRegen",
+      "spentStacks",
+      "formCost",
+      "redraw"
+    ],
+    "observedFrames": {
+      "form1Buff": 60,
+      "form1FlowerBuff": 54
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "note": "首次 0 费指定 1 至 2 名前排后立即补牌。后续 3 费，只给好友加暴伤 28 秒。好友累计 4 次非零消耗后强化。",
+    "source": "https://schaledb.com/student/20060"
+  },
+  "20061": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "特效易伤",
+        "kind": "special",
+        "duration": 28.0,
+        "lag": 0.7,
+        "recipient": "enemy",
+        "group": "ex646",
+        "extensionKind": "debuff",
+        "armor": "HeavyArmor"
+      }
+    ],
+    "weaponExtend": {
+      "kind": "debuff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "仅重装甲主目标的被特效伤害增加，另有圆形伤害。",
+    "source": "https://schaledb.com/student/20061"
+  },
+  "20062": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "护盾上限时长",
+        "kind": "other",
+        "duration": 25.0,
+        "lag": 0.4,
+        "extensionKind": "buff"
+      }
+    ],
+    "conditionalEffects": [
+      {
+        "when": "recipientShielded",
+        "effects": [
+          {
+            "label": "攻击提升",
+            "kind": "atk",
+            "duration": 35.0,
+            "lag": 0.43333333333333335,
+            "group": "ex90269",
+            "extensionKind": "buff",
+            "pctByLevel": [
+              13.99,
+              16.09,
+              20.28,
+              22.38,
+              26.58
+            ]
+          }
+        ],
+        "afterShield": 10
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "护盾消失后 10 秒，随附的加攻也会消失。",
+    "source": "https://schaledb.com/student/20062"
+  },
+  "20063": {
+    "target": "area",
+    "effects": [],
+    "fee": {
+      "bonus": 986,
+      "bonusByLevel": [
+        519,
+        597,
+        753,
+        831,
+        986
+      ],
+      "bonusSkill": "ex",
+      "duration": 25.0,
+      "lag": 2.9,
+      "extendBonus": true
+    },
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "costTags": [
+      "timedRegen"
+    ],
+    "note": "召唤支援 45 秒，自身回费基础持续 25 秒。召唤物技能需单独核对。",
+    "source": "https://schaledb.com/student/20063"
+  },
+  "20064": {
+    "target": "ally",
+    "effects": [
+      {
+        "label": "攻击提升",
+        "kind": "atk",
+        "duration": 25.0,
+        "lag": 3.3333333333333335,
+        "group": "ex102",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          39.75,
+          45.71,
+          57.64,
+          63.6,
+          75.53
+        ]
+      },
+      {
+        "label": "费用透支",
+        "kind": "other",
+        "duration": 25.0,
+        "extensionKind": "buff"
+      }
+    ],
+    "priority": "attack",
+    "weaponExtend": {
+      "kind": "buff",
+      "rate": 0.19,
+      "byLevel": [
+        0.1,
+        0.105,
+        0.11,
+        0.13,
+        0.135,
+        0.14,
+        0.16,
+        0.165,
+        0.17,
+        0.19
+      ]
+    },
+    "conditionalFee": {
+      "kind": "overdraft",
+      "when": "fullTeamAlive",
+      "skill": "ex",
+      "target": "ally",
+      "floor": -5,
+      "duration": 25.0,
+      "extend": true
+    },
+    "costTags": [
+      "overdraft"
+    ],
+    "observedFrames": {
+      "exBuff": 102
+    },
+    "timingSource": "https://note.com/takoyakiak47/n/nfe0f914f730d",
+    "note": "满编且无人退场时，目标最低可透支到负 5 费。手动核对余额。",
+    "source": "https://schaledb.com/student/20064"
+  },
+  "20065": {
+    "target": "enemy",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/20065"
+  },
+  "23000": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "移速降低",
+        "kind": "other",
+        "duration": 20.0,
+        "recipient": "enemy",
+        "group": "ex11512",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -22.86,
+          -22.86,
+          -22.86,
+          -22.86,
+          -22.86
+        ],
+        "areaOnly": true
+      },
+      {
+        "label": "攻速降低",
+        "kind": "other",
+        "duration": 20.0,
+        "recipient": "enemy",
+        "group": "ex11523",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          0.0,
+          0.0,
+          -26.29,
+          -26.29,
+          -26.29
+        ],
+        "durationByLevel": [
+          0,
+          0,
+          20.0,
+          20.0,
+          20.0
+        ],
+        "areaOnly": true,
+        "minEx": 3
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "圆内敌人减速。EX 3 级起另降攻速，离开范围后失效。",
+    "source": "https://schaledb.com/student/23000"
+  },
+  "23001": {
+    "target": "area",
+    "effects": [],
+    "movement": "allies",
+    "costTags": [
+      "standard"
+    ],
+    "note": "至多 4 名友方位移并回复生命。",
+    "source": "https://schaledb.com/student/23001"
+  },
+  "23002": {
+    "target": "ally",
+    "effects": [
+      {
+        "label": "持续治疗",
+        "kind": "other",
+        "duration": 20.0,
+        "lag": 1.0666666666666667,
+        "period": 4.0
+      }
+    ],
+    "priority": "heal",
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/23002"
+  },
+  "23003": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "眩晕",
+        "kind": "other",
+        "duration": 3.5,
+        "lag": 1.9666666666666666,
+        "durationByLevel": [
+          2.7,
+          2.7,
+          3.1,
+          3.1,
+          3.5
+        ],
+        "recipient": "enemy",
+        "control": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/23003"
+  },
+  "23004": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "召唤上限时长",
+        "kind": "other",
+        "duration": 30.0
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "在选定位置放置炮台。",
+    "source": "https://schaledb.com/student/23004"
+  },
+  "23005": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "area",
+        "lag": 2.0
+      }
+    ],
+    "note": "治疗圆形范围内的友方。",
+    "source": "https://schaledb.com/student/23005"
+  },
+  "23006": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "命中提升",
+        "kind": "other",
+        "duration": 30.0,
+        "group": "ex105",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          16.39,
+          16.39,
+          18.85,
+          18.85,
+          21.31
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "部署掩体并提升附近队友命中。",
+    "source": "https://schaledb.com/student/23006"
+  },
+  "23007": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "范围持续治疗",
+        "kind": "other",
+        "duration": 8
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "area",
+        "lag": 1.6
+      }
+    ],
+    "note": "区域内每 1.8 秒治疗一次。",
+    "source": "https://schaledb.com/student/23007"
+  },
+  "23008": {
+    "target": "ally",
+    "effects": [
+      {
+        "label": "护盾上限时长",
+        "kind": "other",
+        "duration": 20.0,
+        "lag": 1.5,
+        "extensionKind": "buff"
+      }
+    ],
+    "priority": "cleanse",
+    "costTags": [
+      "standard"
+    ],
+    "note": "同时解除一个弱化状态。",
+    "source": "https://schaledb.com/student/23008"
+  },
+  "26000": {
+    "target": "ally",
+    "effects": [],
+    "priority": "heal",
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "ally",
+        "lag": 0.5
+      }
+    ],
+    "note": "单体治疗。EX 3 级起还可解除一个弱化状态。",
+    "source": "https://schaledb.com/student/26000"
+  },
+  "26001": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "攻击提升",
+        "kind": "atk",
+        "duration": 30.0,
+        "lag": 0.5333333333333333,
+        "group": "ex102",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          24.97,
+          28.71,
+          36.2,
+          39.95,
+          47.44
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "圆内友方，与日鞠等普通 EX 加攻同组。",
+    "source": "https://schaledb.com/student/26001"
+  },
+  "26002": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "中毒",
+        "kind": "other",
+        "duration": 20.0,
+        "period": 4.0,
+        "recipient": "enemy"
+      }
+    ],
+    "movement": "enemies",
+    "costTags": [
+      "standard"
+    ],
+    "note": "让至多 4 名敌人位移并中毒。",
+    "source": "https://schaledb.com/student/26002"
+  },
+  "26003": {
+    "target": "area",
+    "effects": [],
+    "movement": "nearest",
+    "priority": "heal",
+    "costTags": [
+      "standard"
+    ],
+    "note": "选落点，距落点最近的友方移动并获得治疗。须按站位确认受益者。",
+    "source": "https://schaledb.com/student/26003"
+  },
+  "26004": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "防御提升",
+        "kind": "other",
+        "duration": 30.0,
+        "group": "ex103",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          16.39,
+          18.85,
+          21.31,
+          23.77,
+          26.23
+        ]
+      }
+    ],
+    "conditionalFee": {
+      "kind": "flat",
+      "target": "self",
+      "skill": "ns",
+      "when": "ns",
+      "uses": 1,
+      "interval": 35,
+      "requiresItem": 2,
+      "value": 1
+    },
+    "costTags": [
+      "selfCut"
+    ],
+    "note": "爱用品强化后，每 35 秒普通技能可使本人下次 EX 减 1。",
+    "source": "https://schaledb.com/student/26004"
+  },
+  "26005": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "眩晕",
+        "kind": "other",
+        "duration": 2.9,
+        "lag": 1.4,
+        "durationByLevel": [
+          2.2,
+          2.2,
+          2.5,
+          2.5,
+          2.9
+        ],
+        "recipient": "enemy",
+        "control": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "范围击退并眩晕。",
+    "source": "https://schaledb.com/student/26005"
+  },
+  "26006": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "命中提升",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 1.0333333333333334,
+        "group": "ex105",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          25.23,
+          29.01,
+          36.57,
+          40.36,
+          47.93
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/26006"
+  },
+  "26007": {
+    "target": "none",
+    "effects": [
+      {
+        "label": "召唤上限时长",
+        "kind": "other",
+        "duration": 30.0
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "战术支援载具，同场限一辆。",
+    "source": "https://schaledb.com/student/26007"
+  },
+  "26008": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "护盾上限时长",
+        "kind": "other",
+        "duration": 30.0,
+        "extensionKind": "buff"
+      }
+    ],
+    "movement": "allies",
+    "costTags": [
+      "standard"
+    ],
+    "note": "至多 4 名队友位移后获得护盾。",
+    "source": "https://schaledb.com/student/26008"
+  },
+  "26009": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "先攻击内圈，再攻击外围环形区域。",
+    "source": "https://schaledb.com/student/26009"
+  },
+  "26010": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "矩形范围，必定暴击。",
+    "source": "https://schaledb.com/student/26010"
+  },
+  "26011": {
+    "target": "area",
+    "effects": [],
+    "costTags": [
+      "exLevel"
+    ],
+    "source": "https://schaledb.com/student/26011"
+  },
+  "26012": {
+    "target": "area",
+    "effects": [
+      {
+        "label": "范围加攻",
+        "kind": "atk",
+        "duration": 45.0,
+        "group": "ex11002",
+        "extensionKind": "buff",
+        "pctByLevel": [
+          14.09,
+          16.2,
+          20.43,
+          22.54,
+          26.77
+        ],
+        "areaOnly": true
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "在掩体周围的区域内生效。",
+    "source": "https://schaledb.com/student/26012"
+  },
+  "26013": {
+    "target": "ally",
+    "effects": [],
+    "priority": "heal",
+    "costTags": [
+      "standard"
+    ],
+    "healTimings": [
+      {
+        "recipient": "ally",
+        "lag": 1.0333333333333334
+      }
+    ],
+    "note": "治疗一名前排。",
+    "source": "https://schaledb.com/student/26013"
+  },
+  "26014": {
+    "target": "enemy",
+    "effects": [],
+    "conditionalEffects": [
+      {
+        "when": "enemyHpBelowAtCast",
+        "effects": [
+          {
+            "label": "暴伤提升",
+            "kind": "crit",
+            "duration": 30.0,
+            "recipient": "self",
+            "group": "ex11",
+            "extensionKind": "buff",
+            "pctByLevel": [
+              21.18,
+              24.36,
+              30.71,
+              33.88,
+              40.24
+            ]
+          },
+          {
+            "label": "自身加攻",
+            "kind": "atk",
+            "duration": 30.0,
+            "recipient": "self",
+            "group": "ex2",
+            "extensionKind": "buff",
+            "pctByLevel": [
+              11.11,
+              12.77,
+              16.1,
+              17.76,
+              21.1
+            ]
+          },
+          {
+            "label": "防御穿透提升",
+            "kind": "other",
+            "duration": 30.0,
+            "recipient": "self",
+            "group": "ex31",
+            "extensionKind": "buff",
+            "flatByLevel": [
+              396,
+              455,
+              574,
+              633,
+              751
+            ]
+          }
+        ],
+        "threshold": 0.2
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "note": "施放时目标生命低于 20% 才强化本人 30 秒，不默认套用。",
+    "source": "https://schaledb.com/student/26014"
+  },
+  "26015": {
+    "target": "enemy",
+    "effects": [
+      {
+        "label": "集火",
+        "kind": "other",
+        "duration": 30.0,
+        "lag": 2.1,
+        "recipient": "enemy"
+      },
+      {
+        "label": "暴伤抵抗降低",
+        "kind": "crit",
+        "duration": 30.0,
+        "lag": 2.1,
+        "recipient": "enemy",
+        "group": "ex623",
+        "extensionKind": "debuff",
+        "pctByLevel": [
+          -18.62,
+          -21.4,
+          -26.99,
+          -29.78,
+          -35.36
+        ]
+      }
+    ],
+    "costTags": [
+      "standard"
+    ],
+    "source": "https://schaledb.com/student/26015"
+  },
+  "26016": {
+    "target": "none",
+    "effects": [],
+    "costTags": [
+      "standard"
+    ],
+    "note": "自动攻击最近的敌人，不能自由切换目标。",
+    "source": "https://schaledb.com/student/26016"
+  },
+  "26017": {
+    "target": "enemy",
+    "effects": [],
+    "formTargets": [
+      "enemy",
+      "none"
+    ],
+    "formEffects": {
+      "1": []
+    },
+    "costTags": [
+      "standard"
+    ],
+    "note": "搭档在场时换为至多 8 名敌人的多段攻击，重复命中伤害降低。",
+    "source": "https://schaledb.com/student/26017"
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "title": "轻甲比纳 · 礼服日奈两轮六连射",
+  "stage": "比纳",
+  "terrain": "outdoor",
+  "difficulty": "TORMENT",
+  "duration": 180,
+  "team": [
+    {
+      "id": 10086,
+      "level": 90,
+      "stars": 5,
+      "weapon": 50,
+      "bond": 20,
+      "gear": [
+        10,
+        9,
+        9
+      ],
+      "ex": 5,
+      "ns": 10,
+      "ps": 10,
+      "ss": 10,
+      "item": 0
+    },
+    {
+      "id": 10045,
+      "level": 90,
+      "stars": 5,
+      "weapon": 50,
+      "bond": 20,
+      "gear": [
+        10,
+        9,
+        9
+      ],
+      "ex": 5,
+      "ns": 10,
+      "ps": 10,
+      "ss": 10,
+      "item": 0
+    },
+    {
+      "id": 10089,
+      "level": 90,
+      "stars": 5,
+      "weapon": 50,
+      "bond": 20,
+      "gear": [
+        10,
+        9,
+        9
+      ],
+      "ex": 5,
+      "ns": 10,
+      "ps": 10,
+      "ss": 10,
+      "item": 0
+    },
+    {
+      "id": 10096,
+      "level": 90,
+      "stars": 5,
+      "weapon": 40,
+      "bond": 20,
+      "gear": [
+        10,
+        9,
+        9
+      ],
+      "ex": 5,
+      "ns": 10,
+      "ps": 10,
+      "ss": 10,
+      "item": 0
+    },
+    {
+      "id": 20041,
+      "level": 90,
+      "stars": 5,
+      "weapon": 30,
+      "bond": 20,
+      "gear": [
+        10,
+        9,
+        9
+      ],
+      "ex": 5,
+      "ns": 10,
+      "ps": 10,
+      "ss": 10,
+      "item": 0
+    },
+    {
+      "id": 20039,
+      "level": 90,
+      "stars": 5,
+      "weapon": 40,
+      "bond": 20,
+      "gear": [
+        10,
+        9,
+        9
+      ],
+      "ex": 5,
+      "ns": 10,
+      "ps": 10,
+      "ss": 10,
+      "item": 0
+    }
+  ],
+  "deck": [
+    1,
+    2,
+    4,
+    3,
+    0,
+    5
+  ],
+  "rate": null,
+  "startCost": 0,
+  "opening": 2,
+  "gap": 0.2,
+  "refill": 0.3,
+  "autoEffects": true,
+  "steps": [
+    {
+      "actor": 1,
+      "minCost": 5
+    },
+    {
+      "actor": 2,
+      "minCost": 10,
+      "target": 0
+    },
+    {
+      "actor": 4,
+      "target": 0
+    },
+    {
+      "actor": 3,
+      "minCost": 9
+    },
+    {
+      "actor": 0,
+      "minCost": 8
+    },
+    {
+      "actor": 5,
+      "minCost": 3,
+      "target": 0
+    },
+    {
+      "actor": 0,
+      "form": 1,
+      "wait": 1.7
+    },
+    {
+      "actor": 0,
+      "form": 2
+    },
+    {
+      "actor": 0,
+      "form": 3
+    },
+    {
+      "actor": 0,
+      "minCost": 6,
+      "source": 4,
+      "form": 0
+    },
+    {
+      "actor": 0,
+      "form": 1
+    },
+    {
+      "actor": 0,
+      "form": 2
+    },
+    {
+      "actor": 0,
+      "form": 3
+    },
+    {
+      "actor": 1,
+      "minCost": 8
+    },
+    {
+      "actor": 5,
+      "minCost": 10,
+      "target": 0
+    },
+    {
+      "actor": 2,
+      "minCost": 10,
+      "target": 0
+    },
+    {
+      "actor": 4,
+      "minCost": 8,
+      "target": 0
+    },
+    {
+      "actor": 0,
+      "minCost": 7
+    },
+    {
+      "actor": 3,
+      "minCost": 2
+    },
+    {
+      "actor": 0,
+      "form": 1
+    },
+    {
+      "actor": 0,
+      "form": 2
+    },
+    {
+      "actor": 0,
+      "form": 3
+    },
+    {
+      "actor": 0,
+      "minCost": 5,
+      "source": 4,
+      "form": 0
+    },
+    {
+      "actor": 0,
+      "form": 1
+    },
+    {
+      "actor": 0,
+      "form": 2
+    },
+    {
+      "actor": 5,
+      "minCost": 3,
+      "target": 0
+    },
+    {
+      "actor": 0,
+      "form": 3
+    }
+  ],
+  "notes": "轻甲比纳牌序核对用。全队 90 级、装备 10/9/9、羁绊 20、起手顺序与等待时间为模拟设定。未核对通关时间、转场和伤害。参考 https://utaneweb.com/2025/03/20/2025-03-20-180000/",
+  "boss": {
+    "id": "binah-torment-outdoor-light",
+    "name": "比纳（轻甲）",
+    "level": 90,
+    "hp": 23000000,
+    "armor": "LightArmor",
+    "bullet": "Pierce",
+    "def": 6800,
+    "attack": 30000,
+    "evade": 100,
+    "critRes": 20,
+    "critDmgRes": 8000,
+    "damagedRatio": 10000,
+    "groggy": 6500000,
+    "groggyTime": 10,
+    "mechanic": "binah",
+    "note": "参考室外比纳 TORMENT 模板替换装甲，转场及伤害未核对。",
+    "phases": [
+      {
+        "hp": 13800000,
+        "warn": 0,
+        "move": 0
+      },
+      {
+        "hp": 5750000,
+        "warn": 0,
+        "move": 0
+      }
+    ]
+  }
+}

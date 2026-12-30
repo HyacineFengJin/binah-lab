@@ -1,0 +1,14 @@
+{
+ "data": {
+   "students":"catalog/catalog.json", "rules":"rules/rules.json", "raids":"raids/raids.json",
+   "stats":"stats/stats.json", "skills":"skills/skills.json",
+   "dress":"chaincards/binah-dress-hina.json"
+ },
+ "core": [
+   "stats/stats.js","skills/skills.js","chaincards/chain.js","engine.js","damage/damage.js",
+   "action/action.js","enemy/enemy.js","boss/boss.js","combat/combat.js","strategy/strategy.js",
+   "sharing/sharing.js","lab.js","solver.js"
+ ],
+ "addons": ["evidence.js","draft/draft.js","avatars/avatars.js","imports/imports.js","notation/notation.js","poster/poster.js"],
+ "ui": ["common.js","timeline.js","team.js","stage.js","editor.js","battle.js","evidence.js","exchange.js","search.js","main.js"]
+}

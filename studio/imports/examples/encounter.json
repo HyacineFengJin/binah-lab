@@ -1,0 +1,35 @@
+{
+  "stage": "训练场",
+  "difficulty": "自定义",
+  "duration": 180,
+  "terrain": "outdoor",
+  "boss": {
+    "id": "custom",
+    "name": "训练靶",
+    "level": 80,
+    "hp": 7000000,
+    "def": 5000,
+    "attack": 0,
+    "armor": "HeavyArmor",
+    "bullet": "Pierce",
+    "evade": 100,
+    "critRes": 100,
+    "critDmgRes": 5000,
+    "damagedRatio": 10000,
+    "groggy": 0,
+    "groggyTime": 0,
+    "mechanic": "custom",
+    "phases": [
+      {"hp": 3500000, "warn": 1.5, "move": 3, "def": 2800}
+    ],
+    "events": [
+      {"time": 5, "kind": "shield", "duration": 10, "value": 200000, "label": "训练靶护盾"},
+      {"time": 12, "kind": "attack", "target": 0, "value": 3000, "label": "第一位前排固定扣血"},
+      {"time": 18.5, "kind": "stun", "target": 2, "duration": 2, "label": "第三位前排眩晕"},
+      {"time": 26, "kind": "vulnerable", "value": 1.2, "duration": 6, "label": "易伤窗口"},
+      {"time": 34, "kind": "invulnerable", "duration": 2, "label": "短暂无敌"},
+      {"time": 40, "kind": "defense", "duration": 5, "value": 500, "label": "防御降至 500"}
+    ],
+    "note": "演示配置，所有数值和触发时间均为自拟。"
+  }
+}

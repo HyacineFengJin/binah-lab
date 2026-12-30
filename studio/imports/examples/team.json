@@ -1,0 +1,110 @@
+{
+  "members": [
+    {
+      "id": 10059,
+      "level": 85,
+      "weaponStars": 3,
+      "weapon": 50,
+      "bond": 50,
+      "attack": 5669,
+      "stars": 5,
+      "item": 0,
+      "gear": [
+        7,
+        7,
+        7
+      ],
+      "ex": 5,
+      "ns": 10,
+      "ps": 10,
+      "ss": 10
+    },
+    {
+      "id": 10007,
+      "level": 85,
+      "weaponStars": 2,
+      "weapon": 40,
+      "bond": 30,
+      "stars": 5,
+      "item": 0,
+      "gear": [
+        7,
+        7,
+        7
+      ],
+      "ex": 5,
+      "ns": 10,
+      "ps": 10,
+      "ss": 10
+    },
+    {
+      "id": 13000,
+      "level": 85,
+      "stars": 4,
+      "bond": 20,
+      "weapon": 0,
+      "item": 0,
+      "gear": [
+        7,
+        8,
+        7
+      ],
+      "ex": 5,
+      "ns": 10,
+      "ps": 7,
+      "ss": 7
+    },
+    {
+      "id": 10035,
+      "level": 85,
+      "stars": 3,
+      "bond": 20,
+      "weapon": 0,
+      "item": 0,
+      "gear": [
+        7,
+        7,
+        7
+      ],
+      "ex": 5,
+      "ns": 7,
+      "ps": 7,
+      "ss": 7
+    },
+    {
+      "id": 20008,
+      "level": 85,
+      "stars": 3,
+      "bond": 20,
+      "weapon": 0,
+      "item": 0,
+      "gear": [
+        7,
+        7,
+        7
+      ],
+      "ex": 5,
+      "ns": 10,
+      "ps": 7,
+      "ss": 10
+    },
+    {
+      "id": 20020,
+      "level": 85,
+      "weaponStars": 2,
+      "weapon": 40,
+      "bond": 30,
+      "stars": 5,
+      "item": 0,
+      "gear": [
+        7,
+        7,
+        7
+      ],
+      "ex": 5,
+      "ns": 10,
+      "ps": 10,
+      "ss": 10
+    }
+  ]
+}
